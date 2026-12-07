@@ -146,12 +146,16 @@ const fil = {
     locateFailed: "Hindi makuha ang location mo ngayon. Pumili na lang ng lugar sa listahan.",
     locatePrivacy: "Ginagamit lang ang location mo para sa ruta, at sa browser mo lang ito naka-save.",
     relocate: "I-update ang location",
-    clearRoads: "Ito ang byahe kapag maluwag ang daan. Kapag weekend ng umaga, maglaan ng dagdag na oras.",
+    clearRoads: (weekend: boolean) =>
+      `Ito ang byahe kapag maluwag ang daan. Kapag ${weekend ? "weekend ng umaga" : "rush hour"}, maglaan ng dagdag na oras.`,
     far: "Malayo ka para sa day trip, kaya tantya lang ang byahe papunta.",
     driveIn: (d: string) => `${d} papunta`,
     backTo: (place: string) => `Uwi sa ${place}`,
     homeBy: (t: string) => `uwi ${t}`,
-    clearRoadsHome: "Ito ang byahe kapag maluwag ang daan. Kapag Linggo ng hapon, mas matagal pababa.",
+    clearRoadsHome: (weekend: boolean): string =>
+      weekend
+        ? "Ito ang byahe kapag maluwag ang daan. Kapag weekend ng hapon, lalo na Linggo, mas matagal pababa."
+        : "Ito ang byahe kapag maluwag ang daan. Kapag rush hour, maglaan ng dagdag na oras pauwi.",
     clear: "I-clear ang trip",
     timeline: "Timeline",
     stops: (n: number) => `${n} stops`,
@@ -322,12 +326,15 @@ const en: Dict = {
     locateFailed: "Couldn't get your location right now. Pick a place from the list instead.",
     locatePrivacy: "Your location is only used for the route, and it's only saved in your browser.",
     relocate: "Update location",
-    clearRoads: "That's the drive on clear roads. On weekend mornings, give yourself extra time.",
+    clearRoads: (weekend) => `That's the drive on clear roads. ${weekend ? "On weekend mornings" : "In rush hour"}, give yourself extra time.`,
     far: "That's far for a day trip, so the drive in is a rough estimate.",
     driveIn: (d) => `${d} to get there`,
     backTo: (place) => `Back to ${place}`,
     homeBy: (t) => `home by ${t}`,
-    clearRoadsHome: "That's the drive on clear roads. Going down on a Sunday afternoon takes longer.",
+    clearRoadsHome: (weekend) =>
+      weekend
+        ? "That's the drive on clear roads. Going down on a weekend afternoon takes longer, Sundays most of all."
+        : "That's the drive on clear roads. In rush hour, give yourself extra time going home.",
     clear: "Clear trip",
     timeline: "Timeline",
     stops: (n) => `${n} ${n === 1 ? "stop" : "stops"}`,

@@ -27,6 +27,7 @@ import {
   estimateLeg,
   formatDuration,
   formatMinutes,
+  isWeekend,
   toMinutes,
   TRIP_DAYS,
   type TripDay,
@@ -373,7 +374,7 @@ export default function Planner() {
                     {t.plan.leaveFrom(originLabel)}
                   </p>
                   {/* the traffic note only matters for the long drive up, not a few minutes across town */}
-                  {(far || !nearby) && <p className="mt-0.5 text-xs text-moss">{far ? t.plan.far : t.plan.clearRoads}</p>}
+                  {(far || !nearby) && <p className="mt-0.5 text-xs text-moss">{far ? t.plan.far : t.plan.clearRoads(isWeekend(trip.day))}</p>}
                 </div>
               </div>
             )}
@@ -399,7 +400,7 @@ export default function Planner() {
                       <span aria-hidden className="h-3 w-3 shrink-0 rounded-full border-2 border-white bg-ink ring-2 ring-ink" />
                       {t.plan.backTo(originLabel)}
                     </p>
-                    {!far && !nearby && <p className="mt-0.5 text-xs text-moss">{t.plan.clearRoadsHome}</p>}
+                    {!far && !nearby && <p className="mt-0.5 text-xs text-moss">{t.plan.clearRoadsHome(isWeekend(trip.day))}</p>}
                   </div>
                 </div>
               </>
