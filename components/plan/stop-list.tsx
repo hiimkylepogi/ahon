@@ -13,7 +13,16 @@ import { arrayMove, SortableContext, sortableKeyboardCoordinates, useSortable, v
 import { CSS } from "@dnd-kit/utilities";
 import { useI18n } from "@/components/i18n-provider";
 import type { Dict } from "@/lib/i18n";
-import { formatDuration, formatMinutes, STAY_MAX, STAY_MIN, STAY_STEP, type ScheduledStop, type Warning } from "@/lib/schedule";
+import {
+  formatDuration,
+  formatMinutes,
+  STAY_MAX,
+  STAY_MIN,
+  STAY_STEP,
+  type Leg,
+  type ScheduledStop,
+  type Warning,
+} from "@/lib/schedule";
 
 export function StopList({
   schedule,
@@ -90,15 +99,7 @@ function SortableStop({
       onMouseEnter={() => onHover(place.id)}
       onMouseLeave={() => onHover(null)}
     >
-      {legBefore && !isDragging && (
-        <p className="flex items-center gap-2 py-1 pl-[5.25rem] text-xs text-moss">
-          <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5 fill-none stroke-current">
-            <path d="M2.5 10.5V8l1.5-3.5h8L13.5 8v2.5M2.5 10.5h11M4.5 12.5v-2M11.5 12.5v-2" strokeWidth="1.3" strokeLinejoin="round" />
-          </svg>
-          {t.plan.leg(formatDuration(legBefore.minutes), legBefore.km.toFixed(1))}
-          {legBefore.estimated && <span className="opacity-70">{t.plan.estimated}</span>}
-        </p>
-      )}
+      {legBefore && !isDragging && <LegLine leg={legBefore} />}
 
       <div className="flex gap-3">
         <div className="w-[4.5rem] shrink-0 pt-3 text-right tabular-nums">
@@ -182,6 +183,20 @@ function SortableStop({
         </div>
       </div>
     </li>
+  );
+}
+
+/** The drive between two rows of the timeline: "13 mins drive · 6.7 km". */
+export function LegLine({ leg }: { leg: Leg }) {
+  const { t } = useI18n();
+  return (
+    <p className="flex items-center gap-2 py-1 pl-[5.25rem] text-xs text-moss">
+      <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5 fill-none stroke-current">
+        <path d="M2.5 10.5V8l1.5-3.5h8L13.5 8v2.5M2.5 10.5h11M4.5 12.5v-2M11.5 12.5v-2" strokeWidth="1.3" strokeLinejoin="round" />
+      </svg>
+      {t.plan.leg(formatDuration(leg.minutes), leg.km.toFixed(1))}
+      {leg.estimated && <span className="opacity-70">{t.plan.estimated}</span>}
+    </p>
   );
 }
 

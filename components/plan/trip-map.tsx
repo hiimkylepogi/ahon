@@ -10,7 +10,13 @@ import type { Route } from "@/lib/route";
 
 /** The starting point. `line` is the road in (null while loading or when routing failed). `nearby`: close enough
  *  to keep in view; a start in Manila would shrink the Tagaytay stops to one dot, so the line just runs off the edge. */
-export type MapOrigin = { point: LatLng; label: string; line: [number, number][] | null; nearby: boolean };
+export type MapOrigin = {
+  point: LatLng;
+  label: string;
+  line: [number, number][] | null;
+  homeLine: [number, number][] | null; // the drive home from the last stop (road only; no straight-line fallback)
+  nearby: boolean;
+};
 
 export default function TripMap({
   stops,
@@ -64,6 +70,9 @@ export default function TripMap({
             pathOptions={{ color: "#5b7263", weight: 3, opacity: 0.6, dashArray: "6 8" }}
           />
         ))}
+      {origin?.homeLine && stops.length > 0 && (
+        <Polyline key="home-road" positions={origin.homeLine} pathOptions={{ color: "#5b7263", weight: 4, opacity: 0.6 }} />
+      )}
       {origin && originPoint && (
         <Marker position={originPoint} icon={startIcon()} zIndexOffset={900} title={origin.label}>
           <Tooltip direction="top">{origin.label}</Tooltip>

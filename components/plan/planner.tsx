@@ -32,7 +32,7 @@ import {
   type TripDay,
 } from "@/lib/schedule";
 import { PlacePicker } from "./place-picker";
-import { StopList } from "./stop-list";
+import { LegLine, StopList } from "./stop-list";
 import type { MapOrigin } from "./trip-map";
 
 const TripMap = dynamic(() => import("./trip-map"), {
@@ -57,6 +57,28 @@ const STORAGE_KEY = "ahon:trip:v1";
 const PICKER_LIMIT = 25;
 const DEFAULT_TRIP: Trip = { stops: [], stays: {}, day: "sabado", start: "07:00", from: "manila", with: "barkada" };
 const byId = new Map(allPlaces.map((p) => [p.id, p]));
+const legCache = new Map<string, Route>(); // drive in / drive home routes, by "from>to" key
+
+/** Road route between two points, cached by `key` (empty key = don't route).
+ *  undefined while loading, null when routing failed. */
+function useLegRoute(key: string, a: LatLng | null, b: LatLng | null): Route | null | undefined {
+  const [result, setResult] = useState<{ key: string; route: Route | null } | null>(null);
+  useEffect(() => {
+    if (!key || !a || !b) return;
+    const cached = legCache.get(key);
+    const ac = new AbortController();
+    (cached ? Promise.resolve(cached) : fetchRoute([a, b], ac.signal))
+      .then((route) => {
+        legCache.set(key, route);
+        setResult({ key, route });
+      })
+      .catch(() => {
+        if (!ac.signal.aborted) setResult({ key, route: null });
+      });
+    return () => ac.abort();
+  }, [key, a, b]);
+  return result?.key === key ? result.route : undefined;
+}
 const isDay = (d: unknown): d is TripDay => TRIP_DAYS.some((day) => day === d);
 
 /** Keep only sane numbers from a saved trip's stays. */
@@ -112,7 +134,6 @@ export default function Planner() {
   const routeCache = useRef(new Map<string, Route>());
   const [pickType, setPickType] = useState<PlaceType | null>(null);
   const [pickQuery, setPickQuery] = useState("");
-  const [approachResult, setApproachResult] = useState<{ key: string; route: Route | null } | null>(null);
   // Came from the home page with "My location" and no saved spot yet: ask right away (they picked it).
   const [locate, setLocate] = useState<LocateState>(() => (trip.from === "here" && !trip.here ? "locating" : "idle"));
 
@@ -128,13 +149,17 @@ export default function Planner() {
   const picks = candidates.slice(0, PICKER_LIMIT); // listed, and shown as dots on the map
   const routeKey = trip.stops.join(",");
 
-  // Where the day starts, and the drive from there to the first stop.
+  // Where the day starts (and ends): the drive from there to the first stop, and from the last stop back home.
   const origin: LatLng | null =
     trip.from === "here" ? (trip.here ?? null) : isPreset(trip.from) ? PRESET_ORIGINS[trip.from] : null;
   const originLabel = trip.from === "here" ? t.plan.yourLocation : t.origins[trip.from];
   const first = stops[0];
   const far = !!(origin && first && distanceKm(origin, first.coords) > FAR_KM); // don't ask the router to cross the sea
-  const approachKey = origin && first ? `${origin.lat},${origin.lng}>${first.id}` : "";
+  const last = stops.at(-1);
+  const approachKey = origin && first && !far ? `${origin.lat},${origin.lng}>${first.id}` : "";
+  const homeKey = origin && last && !far ? `${last.id}>${origin.lat},${origin.lng}` : "";
+  const approachRoute = useLegRoute(approachKey, origin, first?.coords ?? null);
+  const homeRoute = useLegRoute(homeKey, last?.coords ?? null, origin);
 
   /** Ask the browser where we are. On failure, fall back to `fallback` unless an earlier location is saved. */
   const requestLocation = (fallback: OriginId) =>
@@ -196,35 +221,22 @@ export default function Planner() {
     return () => ac.abort();
   }, [routeKey, stops]);
 
-  // Road route for the drive in (same cache; its key can't clash with a stops key).
-  useEffect(() => {
-    if (!approachKey || far || !origin || !first) return;
-    const cached = routeCache.current.get(approachKey);
-    const ac = new AbortController();
-    (cached ? Promise.resolve(cached) : fetchRoute([origin, first.coords], ac.signal))
-      .then((route) => {
-        routeCache.current.set(approachKey, route);
-        setApproachResult({ key: approachKey, route });
-      })
-      .catch(() => {
-        if (!ac.signal.aborted) setApproachResult({ key: approachKey, route: null });
-      });
-    return () => ac.abort();
-  }, [approachKey, far, origin, first]);
-
   const current = routeResult?.key === routeKey ? routeResult : null;
   const routeLoading = stops.length > 1 && !current;
   const legs = stops.slice(1).map((s, i) => current?.route?.legs[i] ?? estimateLeg(stops[i].coords, s.coords));
-  const approachCurrent = approachResult?.key === approachKey ? approachResult : null;
-  const approach = origin && first ? (approachCurrent?.route?.legs[0] ?? estimateLeg(origin, first.coords)) : undefined;
-  const approachLoading = !!approach && !far && !approachCurrent;
+  const approach = origin && first ? (approachRoute?.legs[0] ?? estimateLeg(origin, first.coords)) : undefined;
+  const homeLeg = origin && last ? (homeRoute?.legs[0] ?? estimateLeg(last.coords, origin)) : undefined;
+  const legsLoading = (!!approachKey && approachRoute === undefined) || (!!homeKey && homeRoute === undefined);
   const schedule = buildSchedule(stops, legs, toMinutes(trip.start), trip.day, trip.stays, approach);
+  const homeAt = homeLeg && schedule.length ? schedule.at(-1)!.leave + homeLeg.minutes : null;
+  const nearby = !!approach && approach.km < 25; // a few minutes across town: no traffic note, keep the start in view
   const mapOrigin: MapOrigin | null = origin
     ? {
         point: origin,
         label: t.plan.leaveFrom(originLabel),
-        line: approachCurrent?.route?.line ?? null,
-        nearby: !!approach && approach.km < 25,
+        line: approachRoute?.line ?? null,
+        homeLine: homeRoute?.line ?? null,
+        nearby,
       }
     : null;
   const driveMinutes = legs.reduce((sum, l) => sum + l.minutes, 0);
@@ -334,7 +346,8 @@ export default function Planner() {
                 {t.plan.stops(stops.length)} · {formatMinutes(schedule[0].arrive)}–{formatMinutes(schedule.at(-1)!.leave)}
                 {approach && ` · ${t.plan.driveIn(formatDuration(approach.minutes))}`}
                 {stops.length > 1 && ` · ${t.plan.drive(formatDuration(driveMinutes))}`}
-                {(routeLoading || approachLoading) && ` · ${t.plan.loadingRoute}`}
+                {homeAt !== null && ` · ${t.plan.homeBy(formatMinutes(homeAt))}`}
+                {(routeLoading || legsLoading) && ` · ${t.plan.loadingRoute}`}
               </p>
             )}
           </div>
@@ -360,7 +373,7 @@ export default function Planner() {
                     {t.plan.leaveFrom(originLabel)}
                   </p>
                   {/* the traffic note only matters for the long drive up, not a few minutes across town */}
-                  {(far || !mapOrigin?.nearby) && <p className="mt-0.5 text-xs text-moss">{far ? t.plan.far : t.plan.clearRoads}</p>}
+                  {(far || !nearby) && <p className="mt-0.5 text-xs text-moss">{far ? t.plan.far : t.plan.clearRoads}</p>}
                 </div>
               </div>
             )}
@@ -375,6 +388,21 @@ export default function Planner() {
               />
             ) : (
               <EmptyTrip onPick={(ids) => update({ stops: ids })} />
+            )}
+            {homeLeg && homeAt !== null && (
+              <>
+                <LegLine leg={homeLeg} />
+                <div className="flex gap-3">
+                  <p className="w-[4.5rem] shrink-0 pt-0.5 text-right text-sm font-semibold tabular-nums">{formatMinutes(homeAt)}</p>
+                  <div className="min-w-0 flex-1 pl-3">
+                    <p className="flex items-center gap-2 font-medium">
+                      <span aria-hidden className="h-3 w-3 shrink-0 rounded-full border-2 border-white bg-ink ring-2 ring-ink" />
+                      {t.plan.backTo(originLabel)}
+                    </p>
+                    {!far && !nearby && <p className="mt-0.5 text-xs text-moss">{t.plan.clearRoadsHome}</p>}
+                  </div>
+                </div>
+              </>
             )}
           </div>
         </section>
