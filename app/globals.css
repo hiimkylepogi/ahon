@@ -58,6 +58,36 @@ body {
   transform: scale(0.94);
 }
 
+/* Map pins (components/explore/place-map.tsx): numbered teardrops matching the cards. */
+.ahon-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--color-pine);
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.25);
+  color: #fff;
+  font: 600 12px/1 var(--font-geist-sans), sans-serif;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.ahon-pin > * {
+  transform: rotate(45deg);
+}
+.ahon-pin.is-active {
+  background: var(--color-ember);
+  transform: rotate(-45deg) scale(1.2);
+}
+
+/* Mute the OpenStreetMap tiles so they sit with the fog palette. */
+.leaflet-tile-pane {
+  filter: saturate(0.45) contrast(0.95) brightness(1.03);
+}
+
 /* Hide scrollbars on the card rail but keep it scrollable. */
 .no-scrollbar {
   scrollbar-width: none;

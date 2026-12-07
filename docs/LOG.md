@@ -12,3 +12,6 @@
 - Photos: none yet; `components/ridge-art.tsx` is an original SVG placeholder. Set real photos in `lib/photos.ts` and `lib/sample-trips.ts`
 - Next: real photos, check demo timeline times (5:30 alis, 3:00 PM uwi) against local knowledge, then Explore page
 - Scroll animations: `components/reveal.tsx` fades text and images up out of a blur (or zooms them in), staggered, when they scroll into view. Off for reduced-motion; content stays visible without JS
+- Explore page (`/explore`): type/price/parking/kid-friendly filters kept in the URL, place cards with busy-hour line, Leaflet map with numbered pins (hover/click syncs with cards), OSM tiles (CARTO now needs an API key)
+- 7 SAMPLE places in `lib/places.sample.ts`: real public spots with OSM coordinates, but hours/price/parking/busy are guesses (shown with "Sample data" badges). Replace with the real list.
+- Shared `components/site-header.tsx`; home "Cafes/Viewpoints…" links now open Explore pre-filtered

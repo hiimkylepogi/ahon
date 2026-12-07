@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { Photo } from "@/components/photo";
 import { Reveal } from "@/components/reveal";
+import { Logo, SiteHeader } from "@/components/site-header";
 import { SampleTripsRail } from "@/components/sample-trips-rail";
 import { TripStarter } from "@/components/trip-starter";
 import { photos } from "@/lib/photos";
+import { PLACE_TYPES } from "@/lib/places";
 import { sampleTrips } from "@/lib/sample-trips";
-
-const PLACE_TYPES = ["Cafes", "Viewpoints", "Kainan", "Pasyalan", "Pasalubong"];
 
 export default function Home() {
   return (
@@ -16,17 +16,6 @@ export default function Home() {
       <HowItWorks />
       <Footer />
     </main>
-  );
-}
-
-function Logo({ light }: { light?: boolean }) {
-  return (
-    <Link href="/" className={`flex items-center gap-2 text-sm font-semibold tracking-wide ${light ? "text-white" : "text-ink"}`}>
-      <svg aria-hidden viewBox="0 0 20 20" className="h-4 w-4 fill-current">
-        <path d="M1 17 L8 6 L11 10 L13.5 7 L19 17 Z" />
-      </svg>
-      AHON
-    </Link>
   );
 }
 
@@ -46,16 +35,7 @@ function Hero() {
       <div className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-ink/40 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-ink/50 to-transparent" />
 
-      <header className="flex items-center justify-between px-6 pt-6 sm:px-10">
-        <Logo light />
-        <nav className="flex items-center gap-6 text-sm text-white/85">
-          <Link href="/explore" className="hidden hover:text-white sm:inline">Explore</Link>
-          <Link href="/about" className="hidden hover:text-white sm:inline">Bakit Ahon</Link>
-          <Link href="/plan" className="rounded-full bg-white/15 px-4 py-2 font-medium text-white backdrop-blur hover:bg-white/25">
-            Mag-plan
-          </Link>
-        </nav>
-      </header>
+      <SiteHeader light className="px-6 pt-6 sm:px-10" />
 
       <div className="flex flex-1 flex-col justify-center px-6 py-12 sm:px-10">
         <h1 className="animate-lift max-w-3xl font-serif text-5xl leading-[1.02] font-semibold text-white sm:text-7xl">
@@ -70,9 +50,9 @@ function Hero() {
         <Reveal delay={300} className="hidden w-48 md:block">
         <ul className="space-y-1.5 text-sm text-white/90">
           {PLACE_TYPES.map((t) => (
-            <li key={t}>
-              <Link href={`/explore?type=${t.toLowerCase()}`} className="flex justify-between hover:text-white">
-                {t} <span aria-hidden className="text-white/50">→</span>
+            <li key={t.id}>
+              <Link href={`/explore?type=${t.id}`} className="flex justify-between hover:text-white">
+                {t.label} <span aria-hidden className="text-white/50">→</span>
               </Link>
             </li>
           ))}
