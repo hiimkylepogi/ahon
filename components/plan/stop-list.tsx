@@ -11,8 +11,9 @@ import {
 } from "@dnd-kit/core";
 import { arrayMove, SortableContext, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
-import { typeLabel } from "@/lib/places";
-import { formatDuration, formatMinutes, type ScheduledStop } from "@/lib/schedule";
+import { useI18n } from "@/components/i18n-provider";
+import type { Dict } from "@/lib/i18n";
+import { formatDuration, formatMinutes, STAY_MAX, STAY_MIN, STAY_STEP, type ScheduledStop, type Warning } from "@/lib/schedule";
 
 export function StopList({
   schedule,
@@ -20,12 +21,14 @@ export function StopList({
   onHover,
   onReorder,
   onRemove,
+  onStay,
 }: {
   schedule: ScheduledStop[];
   activeId: string | null;
   onHover: (id: string | null) => void;
   onReorder: (ids: string[]) => void;
   onRemove: (id: string) => void;
+  onStay: (id: string, minutes: number | null) => void;
 }) {
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 5 } }),
@@ -50,6 +53,7 @@ export function StopList({
               active={s.place.id === activeId}
               onHover={onHover}
               onRemove={onRemove}
+              onStay={onStay}
             />
           ))}
         </ol>
@@ -64,14 +68,17 @@ function SortableStop({
   active,
   onHover,
   onRemove,
+  onStay,
 }: {
   stop: ScheduledStop;
   number: number;
   active: boolean;
   onHover: (id: string | null) => void;
   onRemove: (id: string) => void;
+  onStay: (id: string, minutes: number | null) => void;
 }) {
-  const { place, arrive, leave, legBefore, warnings } = stop;
+  const { t } = useI18n();
+  const { place, stay, customStay, arrive, leave, legBefore, warnings } = stop;
   const { attributes, listeners, setNodeRef, setActivatorNodeRef, transform, transition, isDragging } = useSortable({ id: place.id });
 
   return (
@@ -88,15 +95,15 @@ function SortableStop({
           <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5 fill-none stroke-current">
             <path d="M2.5 10.5V8l1.5-3.5h8L13.5 8v2.5M2.5 10.5h11M4.5 12.5v-2M11.5 12.5v-2" strokeWidth="1.3" strokeLinejoin="round" />
           </svg>
-          {formatDuration(legBefore.minutes)} byahe · {legBefore.km.toFixed(1)} km
-          {legBefore.estimated && <span className="opacity-70">(tantya)</span>}
+          {t.plan.leg(formatDuration(legBefore.minutes), legBefore.km.toFixed(1))}
+          {legBefore.estimated && <span className="opacity-70">{t.plan.estimated}</span>}
         </p>
       )}
 
       <div className="flex gap-3">
         <div className="w-[4.5rem] shrink-0 pt-3 text-right tabular-nums">
           <p className="text-sm font-semibold">{formatMinutes(arrive)}</p>
-          <p className="text-xs text-moss">hanggang {formatMinutes(leave)}</p>
+          <p className="text-xs text-moss">{t.plan.until(formatMinutes(leave))}</p>
         </div>
 
         <div
@@ -109,7 +116,7 @@ function SortableStop({
             ref={setActivatorNodeRef}
             {...attributes}
             {...listeners}
-            aria-label={`Ilipat ang ${place.name}`}
+            aria-label={t.plan.move(place.name)}
             className="mt-0.5 grid h-8 w-6 shrink-0 cursor-grab touch-none place-items-center rounded-md text-moss hover:bg-fog active:cursor-grabbing"
           >
             <svg aria-hidden viewBox="0 0 10 16" className="h-4 w-2.5 fill-current">
@@ -127,15 +134,37 @@ function SortableStop({
 
           <div className="min-w-0 flex-1">
             <p className="font-medium leading-snug">{place.name}</p>
-            <p className="text-xs text-moss">
-              {typeLabel(place.type)} · ~{place.stayMinutes} mins
-            </p>
+            <p className="text-xs text-moss">{t.types[place.type]}</p>
+            <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+              <span className="text-moss">{t.plan.stayLabel}</span>
+              <div className="inline-flex items-center rounded-full bg-fog" role="group" aria-label={t.plan.stayGroup(place.name)}>
+                <StepButton label={t.plan.stayLess(place.name)} disabled={stay <= STAY_MIN} onClick={() => onStay(place.id, stay - STAY_STEP)}>
+                  −
+                </StepButton>
+                <span className="min-w-14 text-center font-medium tabular-nums" aria-live="polite">
+                  {formatDuration(stay)}
+                </span>
+                <StepButton label={t.plan.stayMore(place.name)} disabled={stay >= STAY_MAX} onClick={() => onStay(place.id, stay + STAY_STEP)}>
+                  +
+                </StepButton>
+              </div>
+              <span className="text-moss">{t.plan.leaveAt(formatMinutes(leave))}</span>
+              {customStay && (
+                <button
+                  type="button"
+                  onClick={() => onStay(place.id, null)}
+                  className="text-moss underline underline-offset-2 hover:text-ink"
+                >
+                  {t.plan.stayReset(formatDuration(place.stayMinutes))}
+                </button>
+              )}
+            </div>
             {warnings.map((w) => (
               <p
-                key={w.text}
+                key={warningText(t, w)}
                 className={`mt-2 rounded-lg px-3 py-1.5 text-xs ${w.kind === "busy" ? "bg-busy/10 text-busy" : "bg-ink/5 text-ink"}`}
               >
-                {w.text}
+                {warningText(t, w)}
               </p>
             ))}
           </div>
@@ -143,7 +172,7 @@ function SortableStop({
           <button
             type="button"
             onClick={() => onRemove(place.id)}
-            aria-label={`Tanggalin ang ${place.name}`}
+            aria-label={t.plan.remove(place.name)}
             className="grid h-8 w-8 shrink-0 place-items-center rounded-full text-moss hover:bg-fog hover:text-ink"
           >
             <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5 fill-none stroke-current">
@@ -154,4 +183,22 @@ function SortableStop({
       </div>
     </li>
   );
+}
+
+function StepButton({ label, disabled, onClick, children }: { label: string; disabled: boolean; onClick: () => void; children: string }) {
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      disabled={disabled}
+      onClick={onClick}
+      className="grid h-7 w-7 place-items-center rounded-full text-base leading-none text-ink hover:bg-mist disabled:opacity-30 disabled:hover:bg-transparent"
+    >
+      <span aria-hidden>{children}</span>
+    </button>
+  );
+}
+
+function warningText(t: Dict, w: Warning): string {
+  return w.kind === "busy" ? t.warning.busy(w.window, w.weekend) : t.warning[w.reason](w.at);
 }

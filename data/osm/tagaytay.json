@@ -1,0 +1,5635 @@
+{
+ "fetched": "2026-12-07",
+ "license": "© OpenStreetMap contributors, ODbL",
+ "places": [
+  {
+   "osmId": "node/9254779617",
+   "name": "16th Cent Koffie",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.116584,
+   "lng": 120.986223,
+   "id": "16th-cent-koffie"
+  },
+  {
+   "osmId": "way/1474562027",
+   "name": "1999 Coffee",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.125877,
+   "lng": 120.961005,
+   "cuisine": "coffee shop",
+   "id": "1999-coffee"
+  },
+  {
+   "osmId": "node/9209634217",
+   "name": "364 Alpha Bulalohan Tagaytay Curve View",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.144301,
+   "lng": 121.02024,
+   "cuisine": "filipino",
+   "street": "Calamba-Tagaytay Road",
+   "id": "364-alpha-bulalohan-tagaytay-curve-view"
+  },
+  {
+   "osmId": "node/13017397190",
+   "name": "4 Sisters Eatery",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.121204,
+   "lng": 120.935759,
+   "id": "4-sisters-eatery"
+  },
+  {
+   "osmId": "way/91703516",
+   "name": "41st Division PA-USAFFE Shrine",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.09567,
+   "lng": 120.93913,
+   "id": "41st-division-pa-usaffe-shrine"
+  },
+  {
+   "osmId": "node/12720811576",
+   "name": "7Twenty American Diner",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099057,
+   "lng": 120.921946,
+   "id": "7twenty-american-diner"
+  },
+  {
+   "osmId": "relation/2070420",
+   "name": "Adoration Convent of Divine Mercy (Pink Sisters)",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.126482,
+   "lng": 120.962645,
+   "id": "adoration-convent-of-divine-mercy-pink-sisters"
+  },
+  {
+   "osmId": "node/9452096017",
+   "name": "All is Well Eatery",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.146659,
+   "lng": 121.022154,
+   "cuisine": "beef bowl, breakfast, coffee shop, filipino",
+   "street": "Calamba-Tagaytay Road",
+   "id": "all-is-well-eatery"
+  },
+  {
+   "osmId": "node/12809215794",
+   "name": "Alta Ridge Bar",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.094924,
+   "lng": 120.93482,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "alta-ridge-bar"
+  },
+  {
+   "osmId": "node/13871905715",
+   "name": "Amare la Cucina",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.146414,
+   "lng": 121.038791,
+   "cuisine": "pizza",
+   "id": "amare-la-cucina-5715"
+  },
+  {
+   "osmId": "node/3260428794",
+   "name": "Amare La Cucina",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095433,
+   "lng": 120.937111,
+   "id": "amare-la-cucina-8794"
+  },
+  {
+   "osmId": "node/11917601869",
+   "name": "Amira’s",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.125585,
+   "lng": 120.959292,
+   "id": "amira-s"
+  },
+  {
+   "osmId": "way/374821971",
+   "name": "Amira's Buco Tart Haus",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.128118,
+   "lng": 120.958303,
+   "street": "Aguinaldo Highway",
+   "id": "amira-s-buco-tart-haus"
+  },
+  {
+   "osmId": "node/334474209",
+   "name": "Amira's Buko Tart",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.128122,
+   "lng": 120.958282,
+   "id": "amira-s-buko-tart"
+  },
+  {
+   "osmId": "node/409507135",
+   "name": "Amoroma",
+   "category": "hotel",
+   "kind": "restaurant",
+   "lat": 14.1264,
+   "lng": 120.979089,
+   "cuisine": "italian",
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "amoroma"
+  },
+  {
+   "osmId": "way/1416512363",
+   "name": "Anaya Cafe and Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102927,
+   "lng": 120.942014,
+   "id": "anaya-cafe-and-restaurant"
+  },
+  {
+   "osmId": "node/11416187340",
+   "name": "Andok's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097046,
+   "lng": 120.918436,
+   "cuisine": "chicken",
+   "brand": "Andok's",
+   "id": "andok-s"
+  },
+  {
+   "osmId": "node/3791226865",
+   "name": "Ang Dating Daan",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.102836,
+   "lng": 120.931875,
+   "website": "https://www.mcgi.org/",
+   "street": "Mahogany Avenue",
+   "id": "ang-dating-daan"
+  },
+  {
+   "osmId": "node/4406966590",
+   "name": "Angel's Burger",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.123524,
+   "lng": 120.989544,
+   "id": "angel-s-burger-6590"
+  },
+  {
+   "osmId": "node/6357383485",
+   "name": "Angel's Burger",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.103581,
+   "lng": 120.931361,
+   "hours": "24/7",
+   "cuisine": "burger",
+   "brand": "Angel's Burger",
+   "id": "angel-s-burger-3485"
+  },
+  {
+   "osmId": "node/12720811582",
+   "name": "Angels Pizza",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.099166,
+   "lng": 120.922303,
+   "cuisine": "pizza",
+   "id": "angels-pizza"
+  },
+  {
+   "osmId": "node/1675656449",
+   "name": "Antonio's Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.100261,
+   "lng": 120.894478,
+   "id": "antonio-s-restaurant-6449"
+  },
+  {
+   "osmId": "way/318602742",
+   "name": "Antonio's Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.09168,
+   "lng": 120.909037,
+   "id": "antonio-s-restaurant-2742"
+  },
+  {
+   "osmId": "node/12684122104",
+   "name": "Aristocrat",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.126301,
+   "lng": 120.970481,
+   "hours": "Mo-Su 10AM-10PM",
+   "cuisine": "filipino, chinese, spanish",
+   "website": "https://www.facebook.com/TheOriginalAristocrat",
+   "id": "aristocrat"
+  },
+  {
+   "osmId": "node/3369508817",
+   "name": "Asia United Bank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.116363,
+   "lng": 120.961844,
+   "brand": "Asia United Bank",
+   "street": "Silang Crossing Rotonda",
+   "id": "asia-united-bank"
+  },
+  {
+   "osmId": "node/13466629592",
+   "name": "Atoy's Pork Chop",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.116542,
+   "lng": 120.960973,
+   "id": "atoy-s-pork-chop"
+  },
+  {
+   "osmId": "node/403748478",
+   "name": "Augustinian Sisters",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.14004,
+   "lng": 120.997321,
+   "id": "augustinian-sisters"
+  },
+  {
+   "osmId": "node/6418740690",
+   "name": "aunt Gigi's bed and breakfast",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.123102,
+   "lng": 120.960073,
+   "id": "aunt-gigi-s-bed-and-breakfast"
+  },
+  {
+   "osmId": "way/1498949384",
+   "name": "Auntie Anne's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.112683,
+   "lng": 120.959143,
+   "cuisine": "pretzel",
+   "brand": "Auntie Anne's",
+   "id": "auntie-anne-s"
+  },
+  {
+   "osmId": "node/6418740689",
+   "name": "Auntie Gigi's Bed and Breakfast",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.124936,
+   "lng": 120.961428,
+   "id": "auntie-gigi-s-bed-and-breakfast"
+  },
+  {
+   "osmId": "node/2503487797",
+   "name": "Bag of Beans",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.114523,
+   "lng": 120.961814,
+   "id": "bag-of-beans-7797"
+  },
+  {
+   "osmId": "node/4575040090",
+   "name": "Bag of Beans",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.109134,
+   "lng": 120.95697,
+   "id": "bag-of-beans-0090"
+  },
+  {
+   "osmId": "way/211819543",
+   "name": "Bag of Beans",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.09488,
+   "lng": 120.91498,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "bag-of-beans-9543"
+  },
+  {
+   "osmId": "node/11416187361",
+   "name": "Bakery Supply",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.097805,
+   "lng": 120.920162,
+   "id": "bakery-supply"
+  },
+  {
+   "osmId": "way/34906516",
+   "name": "Balai Taal",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.119175,
+   "lng": 120.992936,
+   "id": "balai-taal"
+  },
+  {
+   "osmId": "node/4514947390",
+   "name": "Balay Dako",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.094911,
+   "lng": 120.938336,
+   "id": "balay-dako-7390"
+  },
+  {
+   "osmId": "relation/19073420",
+   "name": "Balay Dako",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102036,
+   "lng": 120.951287,
+   "cuisine": "filipino",
+   "website": "https://www.antoniosrestaurant.ph/balay-dako",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "balay-dako-3420"
+  },
+  {
+   "osmId": "node/384843448",
+   "name": "Bali Seafoods Paluto",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101896,
+   "lng": 120.950176,
+   "id": "bali-seafoods-paluto"
+  },
+  {
+   "osmId": "node/1964615742",
+   "name": "Balinsasayaw Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099499,
+   "lng": 120.92283,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "balinsasayaw-restaurant"
+  },
+  {
+   "osmId": "node/9257723493",
+   "name": "Baliwag",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.098204,
+   "lng": 120.920409,
+   "cuisine": "barbecue, filipino",
+   "brand": "Baliwag",
+   "id": "baliwag"
+  },
+  {
+   "osmId": "node/13017147608",
+   "name": "Barako Pares Atbp",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102989,
+   "lng": 120.941758,
+   "id": "barako-pares-atbp"
+  },
+  {
+   "osmId": "node/6002665588",
+   "name": "Barista Loft",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.101703,
+   "lng": 120.929504,
+   "hours": "Su-Th 09:00-23:00; Fr-Sa 09:00-00:00",
+   "street": "Mahogany Avenue",
+   "id": "barista-loft"
+  },
+  {
+   "osmId": "way/375344953",
+   "name": "Basilisk Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.112352,
+   "lng": 120.959651,
+   "id": "basilisk-hotel"
+  },
+  {
+   "osmId": "node/7266243785",
+   "name": "Bayana Tapsi",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.127203,
+   "lng": 120.980992,
+   "cuisine": "filipino",
+   "id": "bayana-tapsi"
+  },
+  {
+   "osmId": "node/9257723496",
+   "name": "Bayani Tapsi",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098029,
+   "lng": 120.919976,
+   "id": "bayani-tapsi"
+  },
+  {
+   "osmId": "node/1008365086",
+   "name": "BDO",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.116137,
+   "lng": 120.961924,
+   "brand": "BDO",
+   "street": "Aguinaldo Highway",
+   "id": "bdo-5086"
+  },
+  {
+   "osmId": "node/1735527963",
+   "name": "BDO",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.097133,
+   "lng": 120.917626,
+   "brand": "BDO",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "bdo-7963"
+  },
+  {
+   "osmId": "node/3590394679",
+   "name": "BDO",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.099647,
+   "lng": 120.943656,
+   "brand": "BDO",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "bdo-4679"
+  },
+  {
+   "osmId": "node/5872512513",
+   "name": "BDO ATM",
+   "category": "atm",
+   "kind": "atm",
+   "lat": 14.123839,
+   "lng": 120.990798,
+   "brand": "BDO",
+   "id": "bdo-atm"
+  },
+  {
+   "osmId": "way/1416529478",
+   "name": "Beef Pares",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.106421,
+   "lng": 120.940822,
+   "id": "beef-pares"
+  },
+  {
+   "osmId": "node/410805300",
+   "name": "Belga Inn",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.102121,
+   "lng": 120.947148,
+   "id": "belga-inn"
+  },
+  {
+   "osmId": "node/1964564814",
+   "name": "Belize Tagaytay",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.09961,
+   "lng": 120.924474,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "belize-tagaytay"
+  },
+  {
+   "osmId": "node/11368171042",
+   "name": "Bells and Whistles",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103201,
+   "lng": 120.936027,
+   "id": "bells-and-whistles"
+  },
+  {
+   "osmId": "node/2015024555",
+   "name": "Bergamo Suites & Restaurant",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.144231,
+   "lng": 120.991464,
+   "id": "bergamo-suites-and-restaurant"
+  },
+  {
+   "osmId": "node/402287497",
+   "name": "Betania Retreat House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.102932,
+   "lng": 120.946361,
+   "id": "betania-retreat-house"
+  },
+  {
+   "osmId": "way/345401080",
+   "name": "Bethlehem Retreat House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.128515,
+   "lng": 120.953501,
+   "id": "bethlehem-retreat-house"
+  },
+  {
+   "osmId": "node/13017293879",
+   "name": "Big Mummy",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.118365,
+   "lng": 120.936478,
+   "id": "big-mummy"
+  },
+  {
+   "osmId": "node/1065741523",
+   "name": "Binalot sa Dahon",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.117794,
+   "lng": 120.960916,
+   "cuisine": "regional",
+   "street": "Aguinaldo Highway",
+   "id": "binalot-sa-dahon"
+  },
+  {
+   "osmId": "node/1964065874",
+   "name": "Bistro Ibarra",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101487,
+   "lng": 120.947613,
+   "id": "bistro-ibarra"
+  },
+  {
+   "osmId": "node/11005427911",
+   "name": "Blowing In The Wind - Serviced Apartments",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.099163,
+   "lng": 120.943014,
+   "website": "https://www.windtagaytay.com",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "blowing-in-the-wind-serviced-apartments"
+  },
+  {
+   "osmId": "node/9681633684",
+   "name": "Bon Appetea",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.116574,
+   "lng": 120.960976,
+   "street": "Fora Road",
+   "id": "bon-appetea"
+  },
+  {
+   "osmId": "way/1498945102",
+   "name": "Bonchon Chicken",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.116015,
+   "lng": 120.96046,
+   "cuisine": "chicken, korean, sushi",
+   "brand": "Bonchon Chicken",
+   "id": "bonchon-chicken"
+  },
+  {
+   "osmId": "node/11506979820",
+   "name": "BPI",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.097178,
+   "lng": 120.942127,
+   "hours": "Mo-Fr 09:00-16:00",
+   "brand": "BPI",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "bpi-9820"
+  },
+  {
+   "osmId": "node/1986755165",
+   "name": "BPI",
+   "category": "atm",
+   "kind": "atm",
+   "lat": 14.114832,
+   "lng": 120.961505,
+   "brand": "BPI",
+   "street": "Aguinaldo Highway",
+   "id": "bpi-5165"
+  },
+  {
+   "osmId": "node/3260409602",
+   "name": "BPI",
+   "category": "atm",
+   "kind": "atm",
+   "lat": 14.102274,
+   "lng": 120.952082,
+   "brand": "BPI",
+   "id": "bpi-9602"
+  },
+  {
+   "osmId": "node/384843703",
+   "name": "BPI",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.114785,
+   "lng": 120.961917,
+   "brand": "BPI",
+   "street": "Aguinaldo Highway",
+   "id": "bpi-3703"
+  },
+  {
+   "osmId": "node/5078336997",
+   "name": "BPI",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.11263,
+   "lng": 120.958463,
+   "brand": "BPI",
+   "id": "bpi-6997"
+  },
+  {
+   "osmId": "way/211819545",
+   "name": "Breakfast at Antonio's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.088168,
+   "lng": 120.898603,
+   "street": "Aguinaldo Highway",
+   "id": "breakfast-at-antonio-s"
+  },
+  {
+   "osmId": "node/3787127188",
+   "name": "Brewed Awakening",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.113275,
+   "lng": 120.960308,
+   "id": "brewed-awakening"
+  },
+  {
+   "osmId": "node/13017287798",
+   "name": "Buere's Canteen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.104719,
+   "lng": 120.941565,
+   "id": "buere-s-canteen"
+  },
+  {
+   "osmId": "way/1028556426",
+   "name": "Bulalo Capital",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099705,
+   "lng": 120.923467,
+   "id": "bulalo-capital-6426"
+  },
+  {
+   "osmId": "way/1225965857",
+   "name": "Bulalo Capital",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.091321,
+   "lng": 120.91183,
+   "hours": "24/7",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "bulalo-capital-5857"
+  },
+  {
+   "osmId": "node/6219896386",
+   "name": "Bulalo Point",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.097426,
+   "lng": 120.920576,
+   "id": "bulalo-point"
+  },
+  {
+   "osmId": "node/1964615745",
+   "name": "Bulalo Point Turo-Turo Grill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099182,
+   "lng": 120.923591,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "bulalo-point-turo-turo-grill"
+  },
+  {
+   "osmId": "node/6435952242",
+   "name": "Bulaluhan sa Dapdap West",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.145917,
+   "lng": 121.021795,
+   "id": "bulaluhan-sa-dapdap-west"
+  },
+  {
+   "osmId": "node/384843453",
+   "name": "Buon Giorno",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101618,
+   "lng": 120.949758,
+   "id": "buon-giorno"
+  },
+  {
+   "osmId": "node/7026440685",
+   "name": "Burger ahuy",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.099702,
+   "lng": 120.924424,
+   "id": "burger-ahuy"
+  },
+  {
+   "osmId": "node/11016510679",
+   "name": "Burger King",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.11669,
+   "lng": 120.961239,
+   "cuisine": "burger",
+   "brand": "Burger King",
+   "id": "burger-king"
+  },
+  {
+   "osmId": "node/7258330185",
+   "name": "Burgers Ahuy",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.087625,
+   "lng": 120.893896,
+   "id": "burgers-ahuy"
+  },
+  {
+   "osmId": "node/13695017626",
+   "name": "But First, Coffee",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.116043,
+   "lng": 120.960835,
+   "cuisine": "coffee shop",
+   "brand": "But First, Coffee",
+   "id": "but-first-coffee"
+  },
+  {
+   "osmId": "node/384843455",
+   "name": "Cafe Breton",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.101891,
+   "lng": 120.94999,
+   "id": "cafe-breton"
+  },
+  {
+   "osmId": "node/384843486",
+   "name": "Cafe Platito Atbp.",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101724,
+   "lng": 120.949731,
+   "id": "cafe-platito-atbp"
+  },
+  {
+   "osmId": "node/12859850835",
+   "name": "Cafe Severino",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.104112,
+   "lng": 120.94202,
+   "hours": "Tu-Su 15:30-23:00",
+   "street": "Crisanto M. delos Reyes Avenue",
+   "id": "cafe-severino"
+  },
+  {
+   "osmId": "node/4719630690",
+   "name": "Cafe Voila",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.136144,
+   "lng": 121.011117,
+   "id": "cafe-voila"
+  },
+  {
+   "osmId": "node/4632549962",
+   "name": "Caffe Nativo",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.117382,
+   "lng": 120.964023,
+   "id": "caffe-nativo"
+  },
+  {
+   "osmId": "node/10123858653",
+   "name": "Cali Pizza",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095551,
+   "lng": 120.940071,
+   "hours": "Mo-Su 09:00-21:00",
+   "cuisine": "pizza",
+   "street": "Crisanto M. delos Reyes Avenue",
+   "id": "cali-pizza"
+  },
+  {
+   "osmId": "node/13469988677",
+   "name": "Calvary Chapel Tagaytay City",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.108666,
+   "lng": 120.953934,
+   "id": "calvary-chapel-tagaytay-city"
+  },
+  {
+   "osmId": "node/13470017702",
+   "name": "Canossa House of Spirituality",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.107286,
+   "lng": 120.955566,
+   "id": "canossa-house-of-spirituality-7702"
+  },
+  {
+   "osmId": "way/185801939",
+   "name": "Canossa House of Spirituality",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.107329,
+   "lng": 120.955695,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "canossa-house-of-spirituality-1939"
+  },
+  {
+   "osmId": "way/375966882",
+   "name": "Canossa House of Spirituality",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.107193,
+   "lng": 120.955496,
+   "id": "canossa-house-of-spirituality-6882"
+  },
+  {
+   "osmId": "node/9257723958",
+   "name": "Canteen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.092135,
+   "lng": 120.911626,
+   "id": "canteen"
+  },
+  {
+   "osmId": "node/10826290409",
+   "name": "Card SME Bank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.118679,
+   "lng": 120.961279,
+   "id": "card-sme-bank"
+  },
+  {
+   "osmId": "way/1290788025",
+   "name": "Carlo's Pizza",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.105685,
+   "lng": 120.954391,
+   "hours": "Mo-Th 11:00-20:30;Fr 11:00-21:30;Sa 9:30-21:30;Su 9:30-20:30",
+   "brand": "Carlo's Pizza",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "carlo-s-pizza"
+  },
+  {
+   "osmId": "way/185741540",
+   "name": "Carlos Pizza",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102427,
+   "lng": 120.952333,
+   "cuisine": "pizza",
+   "id": "carlos-pizza"
+  },
+  {
+   "osmId": "node/1108906059",
+   "name": "Carmelite Missionaries",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.14108,
+   "lng": 120.997643,
+   "id": "carmelite-missionaries"
+  },
+  {
+   "osmId": "way/1044375648",
+   "name": "Casa Alegria",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.116252,
+   "lng": 120.990059,
+   "id": "casa-alegria"
+  },
+  {
+   "osmId": "node/7996382785",
+   "name": "Casa Celina",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.104093,
+   "lng": 120.928061,
+   "id": "casa-celina"
+  },
+  {
+   "osmId": "way/1044375649",
+   "name": "Casa Labak",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.116313,
+   "lng": 120.990634,
+   "id": "casa-labak"
+  },
+  {
+   "osmId": "node/2015029398",
+   "name": "Casa Marcosa",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.131305,
+   "lng": 120.982358,
+   "id": "casa-marcosa"
+  },
+  {
+   "osmId": "node/4804860021",
+   "name": "Casitas Inn Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.126841,
+   "lng": 120.997883,
+   "hours": "24/7",
+   "street": "Kaykulot Road",
+   "id": "casitas-inn-tagaytay"
+  },
+  {
+   "osmId": "way/375777472",
+   "name": "Cecilia's Buko Pie",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.099705,
+   "lng": 120.923714,
+   "id": "cecilia-s-buko-pie"
+  },
+  {
+   "osmId": "node/3811351413",
+   "name": "Cesar's Grill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102949,
+   "lng": 120.951056,
+   "id": "cesar-s-grill"
+  },
+  {
+   "osmId": "node/9075055217",
+   "name": "Char's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.104425,
+   "lng": 120.927476,
+   "street": "GP Enrile Street",
+   "id": "char-s"
+  },
+  {
+   "osmId": "way/91698525",
+   "name": "Character Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.098092,
+   "lng": 120.938361,
+   "id": "character-hotel"
+  },
+  {
+   "osmId": "way/247151590",
+   "name": "Charito",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101656,
+   "lng": 120.949514,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "charito"
+  },
+  {
+   "osmId": "way/1225857101",
+   "name": "Chiks ni Otit",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103107,
+   "lng": 120.937719,
+   "id": "chiks-ni-otit"
+  },
+  {
+   "osmId": "node/13197480869",
+   "name": "Chimmy",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.09791,
+   "lng": 120.943743,
+   "id": "chimmy"
+  },
+  {
+   "osmId": "node/12720811583",
+   "name": "Chinabank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.099156,
+   "lng": 120.922239,
+   "brand": "Chinabank",
+   "id": "chinabank-1583"
+  },
+  {
+   "osmId": "node/4536761103",
+   "name": "Chinabank",
+   "category": "atm",
+   "kind": "atm",
+   "lat": 14.119632,
+   "lng": 120.960872,
+   "brand": "Chinabank",
+   "street": "Aguinaldo Highway",
+   "id": "chinabank-1103"
+  },
+  {
+   "osmId": "way/457547469",
+   "name": "Chinabank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.119677,
+   "lng": 120.961042,
+   "brand": "Chinabank",
+   "street": "Aguinaldo Highway",
+   "id": "chinabank-7469"
+  },
+  {
+   "osmId": "way/418884741",
+   "name": "Chowking",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.116832,
+   "lng": 120.961222,
+   "cuisine": "asian",
+   "brand": "Chowking",
+   "street": "Aguinaldo Highway",
+   "id": "chowking"
+  },
+  {
+   "osmId": "node/3811351410",
+   "name": "Christ's Commission Felowship",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.103223,
+   "lng": 120.951145,
+   "id": "christ-s-commission-felowship"
+  },
+  {
+   "osmId": "node/4309448589",
+   "name": "Church of Christ at Tagaytay",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.116168,
+   "lng": 120.936716,
+   "street": "Daang Luma Street",
+   "id": "church-of-christ-at-tagaytay"
+  },
+  {
+   "osmId": "node/13378048376",
+   "name": "Classic Savory",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.113001,
+   "lng": 120.958735,
+   "cuisine": "chicken, filipino, chinese",
+   "brand": "Classic Savory",
+   "id": "classic-savory"
+  },
+  {
+   "osmId": "node/3260428792",
+   "name": "Clawdaddy",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095467,
+   "lng": 120.936941,
+   "cuisine": "seafood",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "clawdaddy"
+  },
+  {
+   "osmId": "node/4545737090",
+   "name": "Clearwater Resthouse",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102123,
+   "lng": 120.949176,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "clearwater-resthouse"
+  },
+  {
+   "osmId": "way/433779629",
+   "name": "Coconut Cream Pie",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.106119,
+   "lng": 120.927188,
+   "id": "coconut-cream-pie"
+  },
+  {
+   "osmId": "node/4511606163",
+   "name": "Colette's",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.132208,
+   "lng": 120.983019,
+   "id": "colette-s"
+  },
+  {
+   "osmId": "node/1964990394",
+   "name": "Colette's Buko Pie",
+   "category": "pasalubong",
+   "kind": "confectionery",
+   "lat": 14.127903,
+   "lng": 120.980939,
+   "id": "colette-s-buko-pie-0394"
+  },
+  {
+   "osmId": "node/3782019781",
+   "name": "Colette's Buko Pie",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.127536,
+   "lng": 120.95842,
+   "id": "colette-s-buko-pie-9781"
+  },
+  {
+   "osmId": "way/374821961",
+   "name": "Colette's Buko Pie",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.12331,
+   "lng": 120.95967,
+   "id": "colette-s-buko-pie-1961"
+  },
+  {
+   "osmId": "way/376013079",
+   "name": "Collete's",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.098652,
+   "lng": 120.922107,
+   "id": "collete-s"
+  },
+  {
+   "osmId": "node/3787127189",
+   "name": "Colletes Buko Pie",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.113289,
+   "lng": 120.960328,
+   "id": "colletes-buko-pie"
+  },
+  {
+   "osmId": "way/1416540919",
+   "name": "Collette's Buko Pie",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.124785,
+   "lng": 120.934461,
+   "id": "collette-s-buko-pie"
+  },
+  {
+   "osmId": "way/1052675114",
+   "name": "Country Chateau Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.102985,
+   "lng": 120.942281,
+   "id": "country-chateau-hotel"
+  },
+  {
+   "osmId": "node/384843708",
+   "name": "Country Suites",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.125792,
+   "lng": 120.970986,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "country-suites"
+  },
+  {
+   "osmId": "node/12684160403",
+   "name": "Craftbeer Sanctuary",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.144048,
+   "lng": 120.991191,
+   "hours": "Mo-Su 15:00-24:00",
+   "street": "Santa Rosa-Tagaytay Road",
+   "id": "craftbeer-sanctuary"
+  },
+  {
+   "osmId": "way/412332979",
+   "name": "Cravel Filipino restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.124679,
+   "lng": 120.934437,
+   "id": "cravel-filipino-restaurant"
+  },
+  {
+   "osmId": "way/487155192",
+   "name": "Crimson Sunbird Events Place",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.106792,
+   "lng": 120.927575,
+   "id": "crimson-sunbird-events-place"
+  },
+  {
+   "osmId": "way/415223075",
+   "name": "Crisantas's B&B",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.088578,
+   "lng": 120.89511,
+   "id": "crisantas-s-b-and-b"
+  },
+  {
+   "osmId": "node/4984102421",
+   "name": "D' BAS",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099185,
+   "lng": 120.92255,
+   "id": "d-bas"
+  },
+  {
+   "osmId": "node/3811351412",
+   "name": "Daddy's Toasted Siopao",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.102866,
+   "lng": 120.951072,
+   "id": "daddy-s-toasted-siopao"
+  },
+  {
+   "osmId": "node/11027799206",
+   "name": "Dahon @ Mesa Tagaytay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.100542,
+   "lng": 120.945746,
+   "id": "dahon-mesa-tagaytay"
+  },
+  {
+   "osmId": "node/13977844000",
+   "name": "Dairy Queen",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.115635,
+   "lng": 120.960346,
+   "cuisine": "ice cream, burger, chicken",
+   "brand": "Dairy Queen",
+   "id": "dairy-queen-4000"
+  },
+  {
+   "osmId": "node/6427270585",
+   "name": "Dairy Queen",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.100015,
+   "lng": 120.944208,
+   "cuisine": "ice cream, burger, chicken",
+   "brand": "Dairy Queen",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "dairy-queen-0585"
+  },
+  {
+   "osmId": "way/1498949386",
+   "name": "Dairy Queen",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.112726,
+   "lng": 120.959234,
+   "cuisine": "ice cream, burger, chicken",
+   "brand": "Dairy Queen",
+   "id": "dairy-queen-9386"
+  },
+  {
+   "osmId": "node/4818011722",
+   "name": "Daj Suites",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.132079,
+   "lng": 120.956085,
+   "id": "daj-suites"
+  },
+  {
+   "osmId": "node/6139748385",
+   "name": "DAPCC Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.126013,
+   "lng": 120.9953,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "dapcc-tagaytay"
+  },
+  {
+   "osmId": "way/155239901",
+   "name": "Day's Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.113654,
+   "lng": 120.961301,
+   "id": "day-s-hotel"
+  },
+  {
+   "osmId": "way/413243580",
+   "name": "De Mesa Fruit & Veg Stand",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.111914,
+   "lng": 120.938658,
+   "id": "de-mesa-fruit-and-veg-stand"
+  },
+  {
+   "osmId": "way/1225857104",
+   "name": "Delantera Resto and Bar",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102788,
+   "lng": 120.935356,
+   "id": "delantera-resto-and-bar"
+  },
+  {
+   "osmId": "way/645365884",
+   "name": "Deli de San Honore",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.092963,
+   "lng": 120.905976,
+   "id": "deli-de-san-honore"
+  },
+  {
+   "osmId": "way/247151641",
+   "name": "Dencio's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102668,
+   "lng": 120.952424,
+   "cuisine": "filipino",
+   "brand": "Dencio's",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "dencio-s"
+  },
+  {
+   "osmId": "node/3787117588",
+   "name": "Dexter's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.114328,
+   "lng": 120.961613,
+   "cuisine": "pizza",
+   "id": "dexter-s"
+  },
+  {
+   "osmId": "node/1964990423",
+   "name": "Dimsum n Dumplings Tea Bara",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.127171,
+   "lng": 120.981,
+   "id": "dimsum-n-dumplings-tea-bara"
+  },
+  {
+   "osmId": "way/185741541",
+   "name": "Diner's Bulalo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102023,
+   "lng": 120.952012,
+   "cuisine": "filipino",
+   "id": "diner-s-bulalo"
+  },
+  {
+   "osmId": "way/414048620",
+   "name": "Diner's Original Bulalo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099867,
+   "lng": 120.923569,
+   "id": "diner-s-original-bulalo"
+  },
+  {
+   "osmId": "way/185774297",
+   "name": "Diners Original Bulalo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098494,
+   "lng": 120.921862,
+   "cuisine": "filipino",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "diners-original-bulalo"
+  },
+  {
+   "osmId": "node/384843462",
+   "name": "Domicillo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101832,
+   "lng": 120.949706,
+   "id": "domicillo"
+  },
+  {
+   "osmId": "node/409507142",
+   "name": "Dominican House of Prayer",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.129365,
+   "lng": 120.973779,
+   "id": "dominican-house-of-prayer"
+  },
+  {
+   "osmId": "node/3811351411",
+   "name": "Don Juan Bulalo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102758,
+   "lng": 120.950916,
+   "cuisine": "regional",
+   "id": "don-juan-bulalo"
+  },
+  {
+   "osmId": "node/13523416144",
+   "name": "Don Ramon's Pares & Coffee House",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.124382,
+   "lng": 120.986289,
+   "id": "don-ramon-s-pares-and-coffee-house"
+  },
+  {
+   "osmId": "node/2476520887",
+   "name": "Downtown Pizzeria",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.095121,
+   "lng": 120.938593,
+   "cuisine": "pizza",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "downtown-pizzeria"
+  },
+  {
+   "osmId": "node/7051716085",
+   "name": "Dreamland Art&Craft",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.117773,
+   "lng": 120.964542,
+   "id": "dreamland-art-and-craft"
+  },
+  {
+   "osmId": "way/1452256464",
+   "name": "Dunkin'",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.131896,
+   "lng": 120.957229,
+   "cuisine": "donut, coffee shop",
+   "brand": "Dunkin'",
+   "id": "dunkin-6464"
+  },
+  {
+   "osmId": "way/246996892",
+   "name": "Dunkin'",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.102254,
+   "lng": 120.9411,
+   "cuisine": "donut, coffee shop",
+   "brand": "Dunkin'",
+   "id": "dunkin-6892"
+  },
+  {
+   "osmId": "node/7467149750",
+   "name": "EastWest Unibank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.116414,
+   "lng": 120.961251,
+   "brand": "EastWest Unibank",
+   "id": "eastwest-unibank-9750"
+  },
+  {
+   "osmId": "way/1498945103",
+   "name": "EastWest Unibank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.11621,
+   "lng": 120.961238,
+   "brand": "EastWest Unibank",
+   "id": "eastwest-unibank-5103"
+  },
+  {
+   "osmId": "node/3787123824",
+   "name": "Eco Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.112735,
+   "lng": 120.959812,
+   "id": "eco-hotel"
+  },
+  {
+   "osmId": "node/9257723512",
+   "name": "Ed and Daisy Lechon",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.094261,
+   "lng": 120.914489,
+   "cuisine": "asian",
+   "id": "ed-and-daisy-lechon"
+  },
+  {
+   "osmId": "node/2015029399",
+   "name": "El Frio Inn",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.137011,
+   "lng": 120.98624,
+   "id": "el-frio-inn"
+  },
+  {
+   "osmId": "node/2720927152",
+   "name": "El Vien Casa",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.122582,
+   "lng": 120.990104,
+   "id": "el-vien-casa"
+  },
+  {
+   "osmId": "way/374821929",
+   "name": "Emiramona Garden Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.125285,
+   "lng": 120.959921,
+   "id": "emiramona-garden-hotel"
+  },
+  {
+   "osmId": "node/4539176690",
+   "name": "Emiramona Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.12502,
+   "lng": 120.959629,
+   "id": "emiramona-hotel"
+  },
+  {
+   "osmId": "node/2269519863",
+   "name": "Empanada Royale",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.130533,
+   "lng": 120.982338,
+   "street": "Santa Rosa-Tagaytay Road",
+   "id": "empanada-royale"
+  },
+  {
+   "osmId": "way/433779708",
+   "name": "Entrada bar & resto",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.10338,
+   "lng": 120.935055,
+   "id": "entrada-bar-and-resto"
+  },
+  {
+   "osmId": "node/3590579251",
+   "name": "Ersao Taiwanese Cuisine",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099196,
+   "lng": 120.943143,
+   "cuisine": "chinese",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "ersao-taiwanese-cuisine"
+  },
+  {
+   "osmId": "node/6899490086",
+   "name": "Escala",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.094418,
+   "lng": 120.94109,
+   "id": "escala-0086"
+  },
+  {
+   "osmId": "node/6899490286",
+   "name": "Escala",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.094383,
+   "lng": 120.941093,
+   "id": "escala-0286"
+  },
+  {
+   "osmId": "way/185812183",
+   "name": "Estancia Resort Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.124592,
+   "lng": 120.970049,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "estancia-resort-hotel"
+  },
+  {
+   "osmId": "way/433779711",
+   "name": "Eway's Grill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098327,
+   "lng": 120.921545,
+   "id": "eway-s-grill"
+  },
+  {
+   "osmId": "way/1373934678",
+   "name": "Family KTV",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.099895,
+   "lng": 120.923411,
+   "id": "family-ktv"
+  },
+  {
+   "osmId": "node/2589973275",
+   "name": "Famous Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.127337,
+   "lng": 120.998418,
+   "id": "famous-inn"
+  },
+  {
+   "osmId": "way/1225965855",
+   "name": "Far East 20:28 Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.090864,
+   "lng": 120.911449,
+   "id": "far-east-20-28-restaurant-5855"
+  },
+  {
+   "osmId": "way/1225965856",
+   "name": "Far East 20:28 Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.091262,
+   "lng": 120.911525,
+   "id": "far-east-20-28-restaurant-5856"
+  },
+  {
+   "osmId": "node/8794214020",
+   "name": "Farmers Table",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.123549,
+   "lng": 120.961169,
+   "id": "farmers-table-4020"
+  },
+  {
+   "osmId": "node/11290055369",
+   "name": "Farmers' Table",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.12479,
+   "lng": 120.94175,
+   "id": "farmers-table-5369"
+  },
+  {
+   "osmId": "way/474505726",
+   "name": "Felicitas",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.111764,
+   "lng": 120.916085,
+   "street": "D. Regala",
+   "id": "felicitas"
+  },
+  {
+   "osmId": "node/384843465",
+   "name": "Figaro",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.103022,
+   "lng": 120.951152,
+   "cuisine": "coffee shop",
+   "brand": "Figaro",
+   "id": "figaro"
+  },
+  {
+   "osmId": "node/384843468",
+   "name": "Fire Lake Grill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101668,
+   "lng": 120.950068,
+   "id": "fire-lake-grill"
+  },
+  {
+   "osmId": "node/5087786021",
+   "name": "First Colonial",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.1032,
+   "lng": 120.951059,
+   "id": "first-colonial"
+  },
+  {
+   "osmId": "node/1964076278",
+   "name": "Fling Yogurt",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.101771,
+   "lng": 120.950019,
+   "cuisine": "ice cream",
+   "id": "fling-yogurt"
+  },
+  {
+   "osmId": "node/1685735157",
+   "name": "FMI Ministries",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.101384,
+   "lng": 120.91574,
+   "id": "fmi-ministries"
+  },
+  {
+   "osmId": "way/404188941",
+   "name": "FMI World MIssion",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.104499,
+   "lng": 120.914817,
+   "id": "fmi-world-mission"
+  },
+  {
+   "osmId": "node/1739396932",
+   "name": "FMM Retreat House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.117646,
+   "lng": 120.965111,
+   "id": "fmm-retreat-house"
+  },
+  {
+   "osmId": "node/11796090369",
+   "name": "Foggy Point Tagaytay",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.143324,
+   "lng": 121.020262,
+   "hours": "24/7",
+   "id": "foggy-point-tagaytay"
+  },
+  {
+   "osmId": "way/407870100",
+   "name": "Foodmarks Canteen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.111406,
+   "lng": 120.938826,
+   "id": "foodmarks-canteen"
+  },
+  {
+   "osmId": "node/13366175606",
+   "name": "Fora Rotunda",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.115882,
+   "lng": 120.959987,
+   "id": "fora-rotunda"
+  },
+  {
+   "osmId": "node/1276630950",
+   "name": "Fortune Duck Residence Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.123654,
+   "lng": 120.989188,
+   "id": "fortune-duck-residence-inn"
+  },
+  {
+   "osmId": "node/409507153",
+   "name": "Franciscan Immaculatine Sisters",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.12785,
+   "lng": 120.972418,
+   "id": "franciscan-immaculatine-sisters"
+  },
+  {
+   "osmId": "node/13017287797",
+   "name": "fruit stand",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.10464,
+   "lng": 120.941607,
+   "id": "fruit-stand"
+  },
+  {
+   "osmId": "node/3782018406",
+   "name": "Galaxy Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.115285,
+   "lng": 120.962311,
+   "id": "galaxy-restaurant"
+  },
+  {
+   "osmId": "node/10813887609",
+   "name": "Gallego Pares Pares",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.116566,
+   "lng": 120.987977,
+   "cuisine": "regional",
+   "street": "Ligaya Drive",
+   "id": "gallego-pares-pares"
+  },
+  {
+   "osmId": "node/3260409604",
+   "name": "Gatbucks Bed and Breakfast",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.101901,
+   "lng": 120.952214,
+   "id": "gatbucks-bed-and-breakfast"
+  },
+  {
+   "osmId": "way/548924194",
+   "name": "Geraldines Diner",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.148884,
+   "lng": 121.040104,
+   "id": "geraldines-diner"
+  },
+  {
+   "osmId": "way/91699617",
+   "name": "Gerry's Grill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098256,
+   "lng": 120.943817,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "gerry-s-grill"
+  },
+  {
+   "osmId": "node/384843716",
+   "name": "Giligans",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.097198,
+   "lng": 120.942402,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "giligans"
+  },
+  {
+   "osmId": "node/1964896159",
+   "name": "Golden Rooms",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.123308,
+   "lng": 120.968505,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "golden-rooms"
+  },
+  {
+   "osmId": "node/11416187341",
+   "name": "Goldilocks",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.097043,
+   "lng": 120.918462,
+   "brand": "Goldilocks",
+   "id": "goldilocks-7341"
+  },
+  {
+   "osmId": "node/13466676027",
+   "name": "Goldilocks",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.117371,
+   "lng": 120.961555,
+   "brand": "Goldilocks",
+   "id": "goldilocks-6027"
+  },
+  {
+   "osmId": "way/891419048",
+   "name": "Good Shepherd Bahay Pastulan",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.137271,
+   "lng": 120.987069,
+   "id": "good-shepherd-bahay-pastulan"
+  },
+  {
+   "osmId": "way/170333350",
+   "name": "Green ATS Bulalohan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.092668,
+   "lng": 120.912932,
+   "hours": "24/7",
+   "cuisine": "filipino",
+   "street": "Aguinaldo Highway",
+   "id": "green-ats-bulalohan"
+  },
+  {
+   "osmId": "node/11368225303",
+   "name": "Greenhouse Cafe",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.104312,
+   "lng": 120.927937,
+   "id": "greenhouse-cafe"
+  },
+  {
+   "osmId": "node/12281076377",
+   "name": "Greenwich",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.116167,
+   "lng": 120.961258,
+   "cuisine": "pizza",
+   "brand": "Greenwich",
+   "street": "Aguinaldo Highway",
+   "id": "greenwich"
+  },
+  {
+   "osmId": "node/12135525724",
+   "name": "Guadas Bistro",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.112181,
+   "lng": 120.959349,
+   "id": "guadas-bistro"
+  },
+  {
+   "osmId": "node/3787123829",
+   "name": "Hawaiian BBQ",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.112013,
+   "lng": 120.959196,
+   "id": "hawaiian-bbq"
+  },
+  {
+   "osmId": "node/11495841674",
+   "name": "Hello Capehan",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.104083,
+   "lng": 120.903155,
+   "id": "hello-capehan"
+  },
+  {
+   "osmId": "node/10826337781",
+   "name": "Heneral",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.115366,
+   "lng": 120.962385,
+   "id": "heneral"
+  },
+  {
+   "osmId": "way/548924221",
+   "name": "Highlands China Palace",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.145863,
+   "lng": 121.037193,
+   "cuisine": "chinese",
+   "id": "highlands-china-palace"
+  },
+  {
+   "osmId": "way/548924320",
+   "name": "Highlands Peak Bar",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.134719,
+   "lng": 121.032271,
+   "id": "highlands-peak-bar"
+  },
+  {
+   "osmId": "way/1336364510",
+   "name": "Hillbarn Event center",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.120255,
+   "lng": 120.935324,
+   "hours": "Mo-Fr 09:00-21:00",
+   "cuisine": "asian, burger, pizza, coffee shop",
+   "website": "https://www.facebook.com/hillbarncaferestaurant/",
+   "street": "Daang Luma Street",
+   "id": "hillbarn-event-center"
+  },
+  {
+   "osmId": "node/3791226568",
+   "name": "Hills View",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099064,
+   "lng": 120.923307,
+   "id": "hills-view"
+  },
+  {
+   "osmId": "way/1338353483",
+   "name": "Hillside Park",
+   "category": "attraction",
+   "kind": "park",
+   "lat": 14.149668,
+   "lng": 121.042733,
+   "id": "hillside-park"
+  },
+  {
+   "osmId": "node/3791226591",
+   "name": "Hinode Japanese Resto",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099631,
+   "lng": 120.926613,
+   "cuisine": "asian",
+   "id": "hinode-japanese-resto"
+  },
+  {
+   "osmId": "way/374821938",
+   "name": "Holy Spirit Chapel",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.127411,
+   "lng": 120.965782,
+   "street": "SVD Road",
+   "id": "holy-spirit-chapel"
+  },
+  {
+   "osmId": "node/12720811579",
+   "name": "Hot Pot Salamat",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099135,
+   "lng": 120.922175,
+   "id": "hot-pot-salamat"
+  },
+  {
+   "osmId": "way/569946382",
+   "name": "Hotel Carlito",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.116772,
+   "lng": 120.9633,
+   "id": "hotel-carlito"
+  },
+  {
+   "osmId": "relation/18949720",
+   "name": "Hotel Casiana ad Residences",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.100319,
+   "lng": 120.926957,
+   "website": "https://hotelcasiana.com/",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "hotel-casiana-ad-residences"
+  },
+  {
+   "osmId": "node/384843714",
+   "name": "Hotel Dolores",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.098602,
+   "lng": 120.930147,
+   "id": "hotel-dolores"
+  },
+  {
+   "osmId": "way/155239897",
+   "name": "Hotel Dominique",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.123408,
+   "lng": 120.959302,
+   "street": "55 Aguinaldo Highway",
+   "id": "hotel-dominique"
+  },
+  {
+   "osmId": "way/170419127",
+   "name": "Hotel Kimberly",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.121986,
+   "lng": 120.93453,
+   "id": "hotel-kimberly"
+  },
+  {
+   "osmId": "way/170419124",
+   "name": "Hotel Kimberly Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.122177,
+   "lng": 120.934464,
+   "id": "hotel-kimberly-tagaytay"
+  },
+  {
+   "osmId": "way/185774294",
+   "name": "Hotel Monticello",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.10014,
+   "lng": 120.928259,
+   "website": "https://www.hotelmonticello.com.ph/",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "hotel-monticello"
+  },
+  {
+   "osmId": "node/12720811588",
+   "name": "House of Inasal and Lechion Belly",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098719,
+   "lng": 120.922258,
+   "id": "house-of-inasal-and-lechion-belly"
+  },
+  {
+   "osmId": "node/403655169",
+   "name": "House of the Holy Trinity",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.125505,
+   "lng": 120.983085,
+   "id": "house-of-the-holy-trinity"
+  },
+  {
+   "osmId": "node/2875579384",
+   "name": "Iglesia ni Cristo",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.121836,
+   "lng": 120.935649,
+   "street": "Crisanto M. delos Reyes Avenue",
+   "id": "iglesia-ni-cristo"
+  },
+  {
+   "osmId": "way/185801956",
+   "name": "Iglesia ni Cristo - Lokal ng Tagaytay",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.122135,
+   "lng": 120.968995,
+   "street": "Tagaytay - Calamba Road",
+   "id": "iglesia-ni-cristo-lokal-ng-tagaytay"
+  },
+  {
+   "osmId": "way/436355363",
+   "name": "In His Presence Christian Church",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.123582,
+   "lng": 120.967603,
+   "id": "in-his-presence-christian-church"
+  },
+  {
+   "osmId": "way/891419064",
+   "name": "Ina ng Laging Saklolo Parish",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.124423,
+   "lng": 120.987346,
+   "id": "ina-ng-laging-saklolo-parish"
+  },
+  {
+   "osmId": "way/1003174445",
+   "name": "Ivan's Canteen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.092118,
+   "lng": 120.911621,
+   "id": "ivan-s-canteen"
+  },
+  {
+   "osmId": "way/325417809",
+   "name": "Japanese Friendship Garden",
+   "category": "attraction",
+   "kind": "garden",
+   "lat": 14.124831,
+   "lng": 120.995249,
+   "id": "japanese-friendship-garden"
+  },
+  {
+   "osmId": "node/6089223485",
+   "name": "Jaytee's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101452,
+   "lng": 120.947894,
+   "id": "jaytee-s-3485"
+  },
+  {
+   "osmId": "way/1205204799",
+   "name": "Jaytee's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.100108,
+   "lng": 120.925415,
+   "cuisine": "regional",
+   "id": "jaytee-s-4799"
+  },
+  {
+   "osmId": "node/4719648490",
+   "name": "Jazz",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.124323,
+   "lng": 120.986473,
+   "id": "jazz"
+  },
+  {
+   "osmId": "node/3787117622",
+   "name": "JC Castro Rm for rent",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.114279,
+   "lng": 120.960977,
+   "id": "jc-castro-rm-for-rent"
+  },
+  {
+   "osmId": "way/433784468",
+   "name": "JC Food Hub",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.112259,
+   "lng": 120.938594,
+   "id": "jc-food-hub"
+  },
+  {
+   "osmId": "node/4719648689",
+   "name": "Jeda Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.123664,
+   "lng": 120.992244,
+   "id": "jeda-hotel"
+  },
+  {
+   "osmId": "way/628850914",
+   "name": "Jessar Apartelle",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.131964,
+   "lng": 120.982123,
+   "id": "jessar-apartelle"
+  },
+  {
+   "osmId": "way/1225965853",
+   "name": "Joane's Cafe",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.088055,
+   "lng": 120.906062,
+   "id": "joane-s-cafe"
+  },
+  {
+   "osmId": "node/1942279259",
+   "name": "Joaquin's Bed and Breakfast",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.101106,
+   "lng": 120.946778,
+   "id": "joaquin-s-bed-and-breakfast"
+  },
+  {
+   "osmId": "node/384843721",
+   "name": "John Mary Vianney Galilee Center",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.114241,
+   "lng": 120.951352,
+   "id": "john-mary-vianney-galilee-center"
+  },
+  {
+   "osmId": "node/1964564821",
+   "name": "John Peter Bed & Breakfast",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.099301,
+   "lng": 120.924174,
+   "id": "john-peter-bed-and-breakfast"
+  },
+  {
+   "osmId": "way/1373934683",
+   "name": "Jolibee",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.102919,
+   "lng": 120.932293,
+   "cuisine": "burger",
+   "id": "jolibee"
+  },
+  {
+   "osmId": "node/11016515142",
+   "name": "Jollibee",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.112697,
+   "lng": 120.959003,
+   "cuisine": "burger",
+   "brand": "Jollibee",
+   "id": "jollibee-5142"
+  },
+  {
+   "osmId": "way/1317493108",
+   "name": "Jollibee",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.116937,
+   "lng": 120.961831,
+   "cuisine": "burger",
+   "brand": "Jollibee",
+   "street": "Aguinaldo Highway",
+   "id": "jollibee-3108"
+  },
+  {
+   "osmId": "way/1452256460",
+   "name": "Jollibee",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.131705,
+   "lng": 120.956704,
+   "hours": "24/7",
+   "cuisine": "burger",
+   "brand": "Jollibee",
+   "street": "Aguinaldo Highway",
+   "id": "jollibee-6460"
+  },
+  {
+   "osmId": "way/1457957383",
+   "name": "Jollibee",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.096708,
+   "lng": 120.916589,
+   "hours": "24/7",
+   "cuisine": "burger",
+   "brand": "Jollibee",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "jollibee-7383"
+  },
+  {
+   "osmId": "node/1964065892",
+   "name": "Joyce's Diner",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101293,
+   "lng": 120.947361,
+   "id": "joyce-s-diner"
+  },
+  {
+   "osmId": "node/13017293809",
+   "name": "JP's Pizza",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.106648,
+   "lng": 120.940687,
+   "cuisine": "pizza",
+   "id": "jp-s-pizza"
+  },
+  {
+   "osmId": "way/1231001150",
+   "name": "Juddie's Bulalohan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098836,
+   "lng": 120.9225,
+   "id": "juddie-s-bulalohan"
+  },
+  {
+   "osmId": "node/12720811587",
+   "name": "Juddies Tapsilogan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098866,
+   "lng": 120.922528,
+   "cuisine": "asian",
+   "id": "juddies-tapsilogan"
+  },
+  {
+   "osmId": "way/375337263",
+   "name": "Junction Food Atbpa",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.114984,
+   "lng": 120.962269,
+   "id": "junction-food-atbpa"
+  },
+  {
+   "osmId": "node/13017287787",
+   "name": "Junil's Bakeshop",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.103016,
+   "lng": 120.941435,
+   "id": "junil-s-bakeshop"
+  },
+  {
+   "osmId": "node/10297680717",
+   "name": "Ka Tunying's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.09798,
+   "lng": 120.943577,
+   "id": "ka-tunying-s"
+  },
+  {
+   "osmId": "node/4719648190",
+   "name": "Kakao Traveler's Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.123736,
+   "lng": 120.991258,
+   "id": "kakao-traveler-s-inn"
+  },
+  {
+   "osmId": "node/9257723513",
+   "name": "Kambal Bulalohan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.092795,
+   "lng": 120.912318,
+   "id": "kambal-bulalohan"
+  },
+  {
+   "osmId": "node/13197480870",
+   "name": "Kape Mo-To",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.098788,
+   "lng": 120.929365,
+   "cuisine": "coffee shop",
+   "id": "kape-mo-to"
+  },
+  {
+   "osmId": "node/13890991650",
+   "name": "Kape Muna",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.103459,
+   "lng": 120.935314,
+   "id": "kape-muna"
+  },
+  {
+   "osmId": "way/1356602847",
+   "name": "Kapihan ni Gunyong",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.128514,
+   "lng": 120.962454,
+   "id": "kapihan-ni-gunyong"
+  },
+  {
+   "osmId": "node/3500445927",
+   "name": "Kaye Ryan Grill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.125978,
+   "lng": 120.980516,
+   "id": "kaye-ryan-grill"
+  },
+  {
+   "osmId": "node/2476520890",
+   "name": "Kenny Rogers Roasters",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095272,
+   "lng": 120.938123,
+   "cuisine": "chicken",
+   "brand": "Kenny Rogers Roasters",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "kenny-rogers-roasters"
+  },
+  {
+   "osmId": "node/1065741521",
+   "name": "KFC",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.117513,
+   "lng": 120.961013,
+   "cuisine": "chicken",
+   "brand": "KFC",
+   "street": "Aguinaldo Highway",
+   "id": "kfc-1521"
+  },
+  {
+   "osmId": "node/11416187342",
+   "name": "KFC",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097508,
+   "lng": 120.918573,
+   "cuisine": "chicken",
+   "brand": "KFC",
+   "id": "kfc-7342"
+  },
+  {
+   "osmId": "node/2476520889",
+   "name": "KFC",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.095118,
+   "lng": 120.938855,
+   "cuisine": "chicken",
+   "brand": "KFC",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "kfc-0889"
+  },
+  {
+   "osmId": "way/1468284568",
+   "name": "KFC",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.116926,
+   "lng": 120.96119,
+   "cuisine": "chicken",
+   "brand": "KFC",
+   "id": "kfc-4568"
+  },
+  {
+   "osmId": "way/1225861313",
+   "name": "King's Crumbs Bakeshop",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.105873,
+   "lng": 120.927208,
+   "id": "king-s-crumbs-bakeshop"
+  },
+  {
+   "osmId": "way/408519002",
+   "name": "Kingdom Hall of Jehovah's Witnesses",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.107274,
+   "lng": 120.949908,
+   "street": "Magallanes Drive",
+   "id": "kingdom-hall-of-jehovah-s-witnesses"
+  },
+  {
+   "osmId": "node/3500446283",
+   "name": "Knights Ko Suite",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.126508,
+   "lng": 120.977874,
+   "id": "knights-ko-suite"
+  },
+  {
+   "osmId": "node/384843795",
+   "name": "Kon-Tiki Bar",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.101961,
+   "lng": 120.952286,
+   "id": "kon-tiki-bar"
+  },
+  {
+   "osmId": "node/12595349049",
+   "name": "Kopakoppi Cafe",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.09104,
+   "lng": 120.91173,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "kopakoppi-cafe"
+  },
+  {
+   "osmId": "node/2645416164",
+   "name": "Krispy Kreme",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.095389,
+   "lng": 120.937318,
+   "cuisine": "donut",
+   "brand": "Krispy Kreme",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "krispy-kreme"
+  },
+  {
+   "osmId": "way/1225857103",
+   "name": "Kristine Bulalo & Sisig",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103263,
+   "lng": 120.934744,
+   "id": "kristine-bulalo-and-sisig"
+  },
+  {
+   "osmId": "node/3260428791",
+   "name": "Kuse",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095419,
+   "lng": 120.937178,
+   "id": "kuse"
+  },
+  {
+   "osmId": "node/4361922694",
+   "name": "Kusina tropikal",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.115693,
+   "lng": 120.962838,
+   "id": "kusina-tropikal"
+  },
+  {
+   "osmId": "node/5087783867",
+   "name": "Kuya Rex Testaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.10321,
+   "lng": 120.951104,
+   "id": "kuya-rex-testaurant"
+  },
+  {
+   "osmId": "node/2015047862",
+   "name": "La Valette House of Prayer",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.110221,
+   "lng": 120.957539,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "la-valette-house-of-prayer"
+  },
+  {
+   "osmId": "node/4719648389",
+   "name": "Lakeview Suites",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.130104,
+   "lng": 121.002503,
+   "id": "lakeview-suites"
+  },
+  {
+   "osmId": "node/384843728",
+   "name": "Landbank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.098888,
+   "lng": 120.939292,
+   "brand": "Landbank",
+   "id": "landbank-3728"
+  },
+  {
+   "osmId": "node/5696417630",
+   "name": "Landbank",
+   "category": "atm",
+   "kind": "atm",
+   "lat": 14.122709,
+   "lng": 120.959377,
+   "brand": "Landbank",
+   "id": "landbank-7630"
+  },
+  {
+   "osmId": "way/1314273281",
+   "name": "Landbank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.122746,
+   "lng": 120.959277,
+   "hours": "Mo-Fr 09:00-15:00",
+   "brand": "Landbank",
+   "street": "Aguinaldo Highway",
+   "id": "landbank-3281"
+  },
+  {
+   "osmId": "node/5568293223",
+   "name": "Las Brisas Guesthouse",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.099762,
+   "lng": 120.915151,
+   "id": "las-brisas-guesthouse"
+  },
+  {
+   "osmId": "way/1336365352",
+   "name": "Laurentino's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.120082,
+   "lng": 120.935444,
+   "cuisine": "steak house",
+   "website": "https://www.facebook.com/laurentinosrestaurant",
+   "id": "laurentino-s"
+  },
+  {
+   "osmId": "way/185302225",
+   "name": "Lee Boutique",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.120908,
+   "lng": 120.968287,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "lee-boutique"
+  },
+  {
+   "osmId": "node/2476520891",
+   "name": "Leslie's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095216,
+   "lng": 120.93841,
+   "cuisine": "asian",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "leslie-s"
+  },
+  {
+   "osmId": "relation/19073418",
+   "name": "Leslie's Terrace Garden",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102178,
+   "lng": 120.951704,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "leslie-s-terrace-garden"
+  },
+  {
+   "osmId": "node/6086839385",
+   "name": "Liliboy’s Bed & Breakfast",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.104598,
+   "lng": 120.905783,
+   "id": "liliboy-s-bed-and-breakfast"
+  },
+  {
+   "osmId": "node/9257723971",
+   "name": "Lincoln Place",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.097119,
+   "lng": 120.907571,
+   "id": "lincoln-place"
+  },
+  {
+   "osmId": "node/12809215797",
+   "name": "Lobby Lounge",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.095388,
+   "lng": 120.934381,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "lobby-lounge"
+  },
+  {
+   "osmId": "node/4632549961",
+   "name": "Loumars Pies & Tarts",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.118972,
+   "lng": 120.966101,
+   "id": "loumars-pies-and-tarts"
+  },
+  {
+   "osmId": "way/445621749",
+   "name": "LTO - Canteen",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.105071,
+   "lng": 120.931719,
+   "id": "lto-canteen"
+  },
+  {
+   "osmId": "node/384843794",
+   "name": "Luxe Downunder Bar",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.101831,
+   "lng": 120.952117,
+   "id": "luxe-downunder-bar"
+  },
+  {
+   "osmId": "way/1231001147",
+   "name": "Lydia Joy Carinderia",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.09692,
+   "lng": 120.917389,
+   "id": "lydia-joy-carinderia"
+  },
+  {
+   "osmId": "node/3811351409",
+   "name": "LZM Restautant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103138,
+   "lng": 120.951237,
+   "id": "lzm-restautant"
+  },
+  {
+   "osmId": "node/5126238023",
+   "name": "M&M Bulaluhan sa Tagaytay 4506NG",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.090284,
+   "lng": 120.911491,
+   "id": "m-and-m-bulaluhan-sa-tagaytay-4506ng"
+  },
+  {
+   "osmId": "way/185741546",
+   "name": "Magallanes Square Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.103324,
+   "lng": 120.951141,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "magallanes-square-hotel"
+  },
+  {
+   "osmId": "relation/19560349",
+   "name": "Mahogany Market",
+   "category": "food",
+   "kind": "marketplace",
+   "lat": 14.104122,
+   "lng": 120.931683,
+   "street": "Mahogany Drive",
+   "id": "mahogany-market"
+  },
+  {
+   "osmId": "way/376640374",
+   "name": "Mahogany Place Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.106499,
+   "lng": 120.926591,
+   "street": "GP Enrile Street",
+   "id": "mahogany-place-tagaytay"
+  },
+  {
+   "osmId": "way/1225857129",
+   "name": "Mahogany Site Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102049,
+   "lng": 120.930417,
+   "id": "mahogany-site-restaurant"
+  },
+  {
+   "osmId": "way/375777533",
+   "name": "Malaco Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.103331,
+   "lng": 120.937539,
+   "id": "malaco-hotel"
+  },
+  {
+   "osmId": "way/413234576",
+   "name": "Malunggay Pandesal",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.112753,
+   "lng": 120.938378,
+   "id": "malunggay-pandesal"
+  },
+  {
+   "osmId": "node/4699193989",
+   "name": "Mang Inasal",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.11718,
+   "lng": 120.961547,
+   "cuisine": "barbecue",
+   "brand": "Mang Inasal",
+   "street": "Aguinaldo Highway",
+   "id": "mang-inasal-3989"
+  },
+  {
+   "osmId": "way/374821920",
+   "name": "Mang Inasal",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.115667,
+   "lng": 120.962012,
+   "cuisine": "barbecue",
+   "brand": "Mang Inasal",
+   "street": "Aguinaldo Highway",
+   "id": "mang-inasal-1920"
+  },
+  {
+   "osmId": "way/1225857097",
+   "name": "Mang Jose Lechon and Inasal",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103353,
+   "lng": 120.936497,
+   "id": "mang-jose-lechon-and-inasal"
+  },
+  {
+   "osmId": "node/6066832989",
+   "name": "Mang Max Unlimited Rice",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.088143,
+   "lng": 120.905836,
+   "id": "mang-max-unlimited-rice"
+  },
+  {
+   "osmId": "node/11416187359",
+   "name": "Mang Pakpak",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097776,
+   "lng": 120.920048,
+   "cuisine": "chicken",
+   "id": "mang-pakpak"
+  },
+  {
+   "osmId": "way/411626362",
+   "name": "Mang Ted Lechin Manok",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.120899,
+   "lng": 120.935875,
+   "cuisine": "chicken",
+   "id": "mang-ted-lechin-manok"
+  },
+  {
+   "osmId": "way/433784400",
+   "name": "Mang Ted Lechon Manok",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.113249,
+   "lng": 120.938257,
+   "cuisine": "chicken",
+   "id": "mang-ted-lechon-manok"
+  },
+  {
+   "osmId": "node/1964065895",
+   "name": "Manos Greek Travel Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.109608,
+   "lng": 120.956894,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "manos-greek-travel-hotel"
+  },
+  {
+   "osmId": "node/384843698",
+   "name": "Manukan Grille",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099215,
+   "lng": 120.928708,
+   "cuisine": "chicken",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "manukan-grille"
+  },
+  {
+   "osmId": "way/377739388",
+   "name": "Marello Retreat House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.109025,
+   "lng": 120.95106,
+   "id": "marello-retreat-house"
+  },
+  {
+   "osmId": "way/1004624688",
+   "name": "Masingngo Pansit Batil Patong",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098716,
+   "lng": 120.922308,
+   "id": "masingngo-pansit-batil-patong"
+  },
+  {
+   "osmId": "way/374821949",
+   "name": "Masjid al-Huda",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.11783,
+   "lng": 120.960997,
+   "street": "Aguinaldo Highway",
+   "id": "masjid-al-huda"
+  },
+  {
+   "osmId": "relation/19073421",
+   "name": "Max's Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101844,
+   "lng": 120.95102,
+   "cuisine": "asian",
+   "brand": "Max's Restaurant",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "max-s-restaurant"
+  },
+  {
+   "osmId": "node/2270328562",
+   "name": "Mazapan",
+   "category": "pasalubong",
+   "kind": "confectionery",
+   "lat": 14.14489,
+   "lng": 120.99168,
+   "street": "Santa Rosa-Tagaytay Road",
+   "id": "mazapan"
+  },
+  {
+   "osmId": "way/1497056660",
+   "name": "McCafé",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.116775,
+   "lng": 120.964062,
+   "hours": "24/7",
+   "cuisine": "coffee shop",
+   "brand": "McCafé",
+   "id": "mccafe"
+  },
+  {
+   "osmId": "node/12746001140",
+   "name": "McDonald's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.101538,
+   "lng": 120.946333,
+   "cuisine": "burger",
+   "brand": "McDonald's",
+   "id": "mcdonald-s-1140"
+  },
+  {
+   "osmId": "way/1377337043",
+   "name": "McDonald's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.109895,
+   "lng": 120.93949,
+   "cuisine": "burger",
+   "brand": "McDonald's",
+   "id": "mcdonald-s-7043"
+  },
+  {
+   "osmId": "way/185787713",
+   "name": "McDonald's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.096613,
+   "lng": 120.934649,
+   "hours": "24/7",
+   "cuisine": "burger",
+   "brand": "McDonald's",
+   "street": "Aguinaldo Highway",
+   "id": "mcdonald-s-7713"
+  },
+  {
+   "osmId": "way/375971400",
+   "name": "McDonald's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.116775,
+   "lng": 120.964062,
+   "hours": "Mo-Su,PH 00:00+",
+   "cuisine": "burger",
+   "brand": "McDonald's",
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "mcdonald-s-1400"
+  },
+  {
+   "osmId": "way/854133859",
+   "name": "McDonald's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.117791,
+   "lng": 120.961617,
+   "hours": "24/7",
+   "cuisine": "burger",
+   "brand": "McDonald's",
+   "street": "Aguinaldo Highway",
+   "id": "mcdonald-s-3859"
+  },
+  {
+   "osmId": "node/11503338870",
+   "name": "Melencio's Tagaytay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.128903,
+   "lng": 121.000809,
+   "id": "melencio-s-tagaytay"
+  },
+  {
+   "osmId": "way/377739403",
+   "name": "Memory Lane Country Diner",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.109709,
+   "lng": 120.948797,
+   "id": "memory-lane-country-diner"
+  },
+  {
+   "osmId": "node/1964564823",
+   "name": "Mer-Ben Tapsilogan sa Tagaytay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099422,
+   "lng": 120.92381,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "mer-ben-tapsilogan-sa-tagaytay"
+  },
+  {
+   "osmId": "node/384843730",
+   "name": "Merben Canteen Tapsilog",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099545,
+   "lng": 120.924176,
+   "id": "merben-canteen-tapsilog"
+  },
+  {
+   "osmId": "relation/19073229",
+   "name": "Metrobank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.11933,
+   "lng": 120.961116,
+   "brand": "Metrobank",
+   "id": "metrobank"
+  },
+  {
+   "osmId": "way/1004624689",
+   "name": "Metroview Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098246,
+   "lng": 120.921307,
+   "id": "metroview-restaurant"
+  },
+  {
+   "osmId": "way/91700652",
+   "name": "Miao de Chan Temple",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.112554,
+   "lng": 120.934316,
+   "street": "Temple Drive",
+   "id": "miao-de-chan-temple"
+  },
+  {
+   "osmId": "node/11416293769",
+   "name": "MIara Cafe",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.097648,
+   "lng": 120.920712,
+   "id": "miara-cafe"
+  },
+  {
+   "osmId": "way/1383508953",
+   "name": "Mid Garden",
+   "category": "attraction",
+   "kind": "garden",
+   "lat": 14.095134,
+   "lng": 120.934547,
+   "id": "mid-garden"
+  },
+  {
+   "osmId": "node/384843798",
+   "name": "Mile Hi Diner",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102719,
+   "lng": 120.952146,
+   "id": "mile-hi-diner"
+  },
+  {
+   "osmId": "node/402689345",
+   "name": "Ming's Garden",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.146001,
+   "lng": 120.991774,
+   "street": "Santa Rosa - Tagaytay Road",
+   "id": "ming-s-garden"
+  },
+  {
+   "osmId": "node/11416187343",
+   "name": "Mister Donut",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097608,
+   "lng": 120.918678,
+   "cuisine": "donut",
+   "brand": "Mister Donut",
+   "id": "mister-donut"
+  },
+  {
+   "osmId": "way/1225857107",
+   "name": "Mommy Eway's Kamayan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103466,
+   "lng": 120.934157,
+   "id": "mommy-eway-s-kamayan"
+  },
+  {
+   "osmId": "node/2015029400",
+   "name": "Monalisa Tourist Inn",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.136539,
+   "lng": 120.984713,
+   "id": "monalisa-tourist-inn"
+  },
+  {
+   "osmId": "node/384843729",
+   "name": "Monastery of Corpus Christi",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.114002,
+   "lng": 120.951681,
+   "id": "monastery-of-corpus-christi"
+  },
+  {
+   "osmId": "node/334473196",
+   "name": "Moon Garden",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.126427,
+   "lng": 120.967903,
+   "id": "moon-garden"
+  },
+  {
+   "osmId": "node/11256975098",
+   "name": "Morgano Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.125404,
+   "lng": 120.960525,
+   "id": "morgano-restaurant"
+  },
+  {
+   "osmId": "node/5418394222",
+   "name": "Mori Restaurant and Bar",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.125987,
+   "lng": 120.97002,
+   "cuisine": "japanese",
+   "id": "mori-restaurant-and-bar"
+  },
+  {
+   "osmId": "node/2706587209",
+   "name": "Morielli's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.124777,
+   "lng": 120.98373,
+   "hours": "07:00-20:00",
+   "cuisine": "filipino, chinese, italian, american, mexican",
+   "street": "Saint Francis Drive",
+   "id": "morielli-s"
+  },
+  {
+   "osmId": "node/1008377369",
+   "name": "Mount Wind",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.116235,
+   "lng": 120.962092,
+   "id": "mount-wind"
+  },
+  {
+   "osmId": "node/7056073386",
+   "name": "Mr. Kimchi",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.116578,
+   "lng": 120.963795,
+   "hours": "Su-Th 11:00-22:00;Fr-Sa 11:00-24:00",
+   "cuisine": "korean",
+   "brand": "Mr. Kimchi",
+   "id": "mr-kimchi"
+  },
+  {
+   "osmId": "way/407864327",
+   "name": "Mr. Liempo",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.107287,
+   "lng": 120.939953,
+   "brand": "Mr. Liempo",
+   "street": "Crisanto M. De Los Reyes Avenue",
+   "id": "mr-liempo"
+  },
+  {
+   "osmId": "way/1373934682",
+   "name": "Mr. Pares",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.100029,
+   "lng": 120.924303,
+   "id": "mr-pares"
+  },
+  {
+   "osmId": "node/9675760517",
+   "name": "Ms M’s resort Tagaytay",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.128329,
+   "lng": 120.992436,
+   "id": "ms-m-s-resort-tagaytay"
+  },
+  {
+   "osmId": "way/259239363",
+   "name": "Mt. Carmel Rural Bank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.103041,
+   "lng": 120.933379,
+   "street": "Mahogany Avenue",
+   "id": "mt-carmel-rural-bank"
+  },
+  {
+   "osmId": "node/11368225304",
+   "name": "Munting Hardin Food Park",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.105817,
+   "lng": 120.927362,
+   "id": "munting-hardin-food-park"
+  },
+  {
+   "osmId": "node/13835074202",
+   "name": "Museum of Orlina - artist on glass",
+   "category": "attraction",
+   "kind": "museum",
+   "lat": 14.125225,
+   "lng": 120.980632,
+   "hours": "Mo-Su 10:00-18:00",
+   "id": "museum-of-orlina-artist-on-glass"
+  },
+  {
+   "osmId": "way/149827527",
+   "name": "Mushroomburger",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097011,
+   "lng": 120.931649,
+   "cuisine": "burger",
+   "website": "http://mushroomburger.com.ph/",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "mushroomburger"
+  },
+  {
+   "osmId": "node/1735527935",
+   "name": "Nami's Grill & Bar",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.088062,
+   "lng": 120.906194,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "nami-s-grill-and-bar"
+  },
+  {
+   "osmId": "way/1204432547",
+   "name": "Nanay Cirilas' Kapeng Barako",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101555,
+   "lng": 120.919425,
+   "cuisine": "regional",
+   "website": "https://www.nanaycirilas.com/",
+   "street": "Mayor's Drive",
+   "id": "nanay-cirilas-kapeng-barako"
+  },
+  {
+   "osmId": "way/1373934679",
+   "name": "Nanay Dorie's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099932,
+   "lng": 120.924007,
+   "id": "nanay-dorie-s"
+  },
+  {
+   "osmId": "way/411541459",
+   "name": "Nanay Feling's Pancit Malabon",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.117704,
+   "lng": 120.936885,
+   "street": "Crisanto M. delos Reyes Avenue",
+   "id": "nanay-feling-s-pancit-malabon"
+  },
+  {
+   "osmId": "way/971348140",
+   "name": "NAPA at Crosswinds",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.138373,
+   "lng": 121.006321,
+   "hours": "Mo-Su 08:00-21:00",
+   "cuisine": "american",
+   "street": "Mulberry Peak",
+   "id": "napa-at-crosswinds"
+  },
+  {
+   "osmId": "node/12720848105",
+   "name": "NBB Farm",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.100257,
+   "lng": 120.924531,
+   "id": "nbb-farm"
+  },
+  {
+   "osmId": "node/5544074924",
+   "name": "NCC'S PLACE",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.127285,
+   "lng": 120.941036,
+   "street": "Talon Road",
+   "id": "ncc-s-place"
+  },
+  {
+   "osmId": "way/375342623",
+   "name": "New Orleans Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.114826,
+   "lng": 120.961,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "new-orleans-hotel"
+  },
+  {
+   "osmId": "node/11416187328",
+   "name": "Noceda",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.096678,
+   "lng": 120.917487,
+   "id": "noceda"
+  },
+  {
+   "osmId": "node/384843725",
+   "name": "Nurture Spa",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.124849,
+   "lng": 120.941723,
+   "id": "nurture-spa"
+  },
+  {
+   "osmId": "way/1386655383",
+   "name": "Ol'Days Sangyupsal Unlimited BBQ",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102693,
+   "lng": 120.936294,
+   "id": "ol-days-sangyupsal-unlimited-bbq"
+  },
+  {
+   "osmId": "node/2053821254",
+   "name": "Old Lourdes Church",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.110361,
+   "lng": 120.957161,
+   "id": "old-lourdes-church"
+  },
+  {
+   "osmId": "way/325417810",
+   "name": "One Tagaytay Place",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.124084,
+   "lng": 120.990752,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "one-tagaytay-place"
+  },
+  {
+   "osmId": "way/311868407",
+   "name": "Ong Bao Mon An Vietnamese Food",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102602,
+   "lng": 120.941352,
+   "cuisine": "vietnamese",
+   "id": "ong-bao-mon-an-vietnamese-food"
+  },
+  {
+   "osmId": "node/6066832992",
+   "name": "Ornamenal Plants",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.088193,
+   "lng": 120.907208,
+   "id": "ornamenal-plants"
+  },
+  {
+   "osmId": "node/6066832990",
+   "name": "Ornamental Plants",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.088163,
+   "lng": 120.906271,
+   "id": "ornamental-plants-2990"
+  },
+  {
+   "osmId": "node/6066832991",
+   "name": "Ornamental Plants",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.088243,
+   "lng": 120.905785,
+   "id": "ornamental-plants-2991"
+  },
+  {
+   "osmId": "node/6066832993",
+   "name": "Ornamental Plants",
+   "category": "pasalubong",
+   "kind": "farm",
+   "lat": 14.087985,
+   "lng": 120.907249,
+   "id": "ornamental-plants-2993"
+  },
+  {
+   "osmId": "way/155239881",
+   "name": "Our Lady of Lourdes Church Tagaytay",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.111436,
+   "lng": 120.957298,
+   "street": "Lourdes Drive",
+   "id": "our-lady-of-lourdes-church-tagaytay"
+  },
+  {
+   "osmId": "node/4920400121",
+   "name": "our lady of manaoag tierra madre",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.125652,
+   "lng": 120.99651,
+   "id": "our-lady-of-manaoag-tierra-madre"
+  },
+  {
+   "osmId": "node/4865529022",
+   "name": "Our Melting Pot",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.103712,
+   "lng": 120.948483,
+   "id": "our-melting-pot"
+  },
+  {
+   "osmId": "node/2623054209",
+   "name": "Over Look Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.114654,
+   "lng": 120.961873,
+   "id": "over-look-inn"
+  },
+  {
+   "osmId": "node/3782019631",
+   "name": "Pahimis Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.123375,
+   "lng": 120.959357,
+   "id": "pahimis-restaurant"
+  },
+  {
+   "osmId": "node/384843733",
+   "name": "Pamana",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.112539,
+   "lng": 120.959801,
+   "cuisine": "filipino",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "pamana"
+  },
+  {
+   "osmId": "node/12746001141",
+   "name": "Pan de Manila",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.10124,
+   "lng": 120.945937,
+   "brand": "Pan de Manila",
+   "id": "pan-de-manila"
+  },
+  {
+   "osmId": "way/185741548",
+   "name": "Pancake House",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102073,
+   "lng": 120.952093,
+   "id": "pancake-house"
+  },
+  {
+   "osmId": "node/11416253698",
+   "name": "Paolo's Gotohan",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.09823,
+   "lng": 120.918465,
+   "id": "paolo-s-gotohan"
+  },
+  {
+   "osmId": "node/3782018407",
+   "name": "Papprito",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.115325,
+   "lng": 120.962346,
+   "hours": "Mo-Fr 09:00-22:00; Sa-Su 08:00-22:00",
+   "cuisine": "filipino",
+   "id": "papprito"
+  },
+  {
+   "osmId": "way/1452256468",
+   "name": "Paragos",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.130713,
+   "lng": 120.95679,
+   "cuisine": "regional, filipino",
+   "id": "paragos"
+  },
+  {
+   "osmId": "node/11368189202",
+   "name": "Pares ni Nanay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103306,
+   "lng": 120.933127,
+   "id": "pares-ni-nanay"
+  },
+  {
+   "osmId": "node/10123858652",
+   "name": "Pares Retiro",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.095495,
+   "lng": 120.940061,
+   "hours": "Mo-Su 09:00-21:00",
+   "cuisine": "regional",
+   "street": "Crisanto M. delos Reyes Avenue",
+   "id": "pares-retiro"
+  },
+  {
+   "osmId": "way/34688952",
+   "name": "People's Park in the Sky",
+   "category": "attraction",
+   "kind": "park",
+   "lat": 14.142112,
+   "lng": 121.022063,
+   "id": "people-s-park-in-the-sky"
+  },
+  {
+   "osmId": "node/10962917205",
+   "name": "PEOPLES PARK",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.142898,
+   "lng": 121.022371,
+   "id": "peoples-park"
+  },
+  {
+   "osmId": "node/13366172605",
+   "name": "Pets Cafe & Hotel",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.113303,
+   "lng": 120.960378,
+   "id": "pets-cafe-and-hotel"
+  },
+  {
+   "osmId": "node/3782019782",
+   "name": "Phantom Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.1277,
+   "lng": 120.958002,
+   "cuisine": "asian",
+   "id": "phantom-restaurant"
+  },
+  {
+   "osmId": "way/34658002",
+   "name": "Picnic Grove",
+   "category": "attraction",
+   "kind": "picnic_site",
+   "lat": 14.124712,
+   "lng": 120.998803,
+   "id": "picnic-grove"
+  },
+  {
+   "osmId": "node/6427270485",
+   "name": "Pizza Hut",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.100038,
+   "lng": 120.944312,
+   "cuisine": "pizza",
+   "brand": "Pizza Hut",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "pizza-hut"
+  },
+  {
+   "osmId": "node/12478557705",
+   "name": "PNB",
+   "category": "atm",
+   "kind": "atm",
+   "lat": 14.099202,
+   "lng": 120.9286,
+   "hours": "24/7",
+   "brand": "PNB",
+   "id": "pnb-7705"
+  },
+  {
+   "osmId": "node/1735528008",
+   "name": "PNB",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.096759,
+   "lng": 120.917812,
+   "brand": "PNB",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "pnb-8008"
+  },
+  {
+   "osmId": "way/375777482",
+   "name": "PNB",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.099116,
+   "lng": 120.928542,
+   "hours": "Mo-Fr 09:00-16:00",
+   "brand": "PNB",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "pnb-7482"
+  },
+  {
+   "osmId": "node/13197480868",
+   "name": "Pochollo's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.097865,
+   "lng": 120.943863,
+   "id": "pochollo-s"
+  },
+  {
+   "osmId": "way/1231001149",
+   "name": "Potato Corner",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097493,
+   "lng": 120.918791,
+   "cuisine": "fries",
+   "brand": "Potato Corner",
+   "id": "potato-corner"
+  },
+  {
+   "osmId": "node/2623054158",
+   "name": "PSBank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.114898,
+   "lng": 120.96157,
+   "brand": "PSBank",
+   "id": "psbank"
+  },
+  {
+   "osmId": "way/645341719",
+   "name": "Puzzle Mansion Museum Bread and Breakfast",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.098104,
+   "lng": 120.904275,
+   "street": "Cuadra Street",
+   "id": "puzzle-mansion-museum-bread-and-breakfast"
+  },
+  {
+   "osmId": "way/374821935",
+   "name": "Queen of Angels Chapel",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.126644,
+   "lng": 120.960792,
+   "id": "queen-of-angels-chapel"
+  },
+  {
+   "osmId": "node/1964065899",
+   "name": "R. Lapid's Chicharon & Barbeque",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.102382,
+   "lng": 120.949103,
+   "id": "r-lapid-s-chicharon-and-barbeque"
+  },
+  {
+   "osmId": "way/91828571",
+   "name": "Radiant Star Apartelle",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.107684,
+   "lng": 120.954971,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "radiant-star-apartelle"
+  },
+  {
+   "osmId": "node/5512889523",
+   "name": "Rancho Vista",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095851,
+   "lng": 120.940135,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "rancho-vista"
+  },
+  {
+   "osmId": "node/5644729471",
+   "name": "Rangya Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.122712,
+   "lng": 120.960033,
+   "street": "Aguinaldo Highway",
+   "id": "rangya-hotel"
+  },
+  {
+   "osmId": "node/4546924689",
+   "name": "RCBC",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.118458,
+   "lng": 120.961312,
+   "brand": "RCBC",
+   "street": "Aguinaldo Highway",
+   "id": "rcbc"
+  },
+  {
+   "osmId": "way/1416529476",
+   "name": "RDM Tagaytay Lomi House",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103483,
+   "lng": 120.941563,
+   "id": "rdm-tagaytay-lomi-house"
+  },
+  {
+   "osmId": "node/2476520894",
+   "name": "Red Engine Diner",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.095137,
+   "lng": 120.938525,
+   "cuisine": "american",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "red-engine-diner"
+  },
+  {
+   "osmId": "node/10253150048",
+   "name": "Red Ribbon",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.097297,
+   "lng": 120.919131,
+   "brand": "Red Ribbon",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "red-ribbon-0048"
+  },
+  {
+   "osmId": "way/1341778314",
+   "name": "Red Ribbon",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.116781,
+   "lng": 120.961865,
+   "brand": "Red Ribbon",
+   "street": "Aguinaldo Highway",
+   "id": "red-ribbon-8314"
+  },
+  {
+   "osmId": "way/628850915",
+   "name": "Rehm Inn",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.132228,
+   "lng": 120.982125,
+   "id": "rehm-inn"
+  },
+  {
+   "osmId": "way/286934109",
+   "name": "Residence Inn",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.093452,
+   "lng": 120.914233,
+   "id": "residence-inn-4109"
+  },
+  {
+   "osmId": "way/318602758",
+   "name": "Residence Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.087366,
+   "lng": 120.89403,
+   "id": "residence-inn-2758"
+  },
+  {
+   "osmId": "way/845070599",
+   "name": "Residence Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.091328,
+   "lng": 120.90074,
+   "brand": "Residence Inn",
+   "id": "residence-inn-0599"
+  },
+  {
+   "osmId": "way/845070603",
+   "name": "Residence Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.088468,
+   "lng": 120.896565,
+   "brand": "Residence Inn",
+   "id": "residence-inn-0603"
+  },
+  {
+   "osmId": "way/845070600",
+   "name": "Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.090502,
+   "lng": 120.900702,
+   "id": "restaurant-0600"
+  },
+  {
+   "osmId": "way/845070601",
+   "name": "Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.089205,
+   "lng": 120.901235,
+   "id": "restaurant-0601"
+  },
+  {
+   "osmId": "way/845070602",
+   "name": "Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.089089,
+   "lng": 120.900532,
+   "id": "restaurant-0602"
+  },
+  {
+   "osmId": "way/375777484",
+   "name": "Reynaldo's Smoke House",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099327,
+   "lng": 120.927932,
+   "cuisine": "western, filipino",
+   "website": "https://www.reynaldossmokehouse.com/",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "reynaldo-s-smoke-house"
+  },
+  {
+   "osmId": "way/1386655380",
+   "name": "Ribchon Cochinillo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103297,
+   "lng": 120.934418,
+   "id": "ribchon-cochinillo"
+  },
+  {
+   "osmId": "node/6341261585",
+   "name": "Ridge Park",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099027,
+   "lng": 120.944804,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "ridge-park"
+  },
+  {
+   "osmId": "way/1053510327",
+   "name": "Rising Star Inn",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.117225,
+   "lng": 120.960475,
+   "id": "rising-star-inn"
+  },
+  {
+   "osmId": "node/1964065902",
+   "name": "Rivera Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.102795,
+   "lng": 120.950511,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "rivera-hotel"
+  },
+  {
+   "osmId": "node/11368189210",
+   "name": "Riza May Bulalo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103339,
+   "lng": 120.932798,
+   "id": "riza-may-bulalo"
+  },
+  {
+   "osmId": "way/376013082",
+   "name": "Rodilla's Yema Cake & Buko Pie",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.098444,
+   "lng": 120.921579,
+   "id": "rodilla-s-yema-cake-and-buko-pie"
+  },
+  {
+   "osmId": "node/4214680990",
+   "name": "Ronamar Apartelle",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.102828,
+   "lng": 120.947188,
+   "id": "ronamar-apartelle"
+  },
+  {
+   "osmId": "node/4144282691",
+   "name": "Ronamar Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101953,
+   "lng": 120.947244,
+   "id": "ronamar-restaurant"
+  },
+  {
+   "osmId": "way/142771143",
+   "name": "Rosario Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.097172,
+   "lng": 120.943288,
+   "cuisine": "filipino",
+   "website": "https://www.vikings.ph",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "rosario-restaurant"
+  },
+  {
+   "osmId": "node/447600305",
+   "name": "Rosary Hill Dominican SIsters",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.138851,
+   "lng": 120.99506,
+   "id": "rosary-hill-dominican-sisters"
+  },
+  {
+   "osmId": "node/3260409605",
+   "name": "Rowena's",
+   "category": "pasalubong",
+   "kind": "confectionery",
+   "lat": 14.102504,
+   "lng": 120.951918,
+   "id": "rowena-s-9605"
+  },
+  {
+   "osmId": "node/3787117587",
+   "name": "Rowena's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.114397,
+   "lng": 120.961551,
+   "id": "rowena-s-7587"
+  },
+  {
+   "osmId": "node/2015029402",
+   "name": "Rowena's Cafe",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.133986,
+   "lng": 120.983706,
+   "id": "rowena-s-cafe"
+  },
+  {
+   "osmId": "node/409515089",
+   "name": "Rowena's Tarts",
+   "category": "pasalubong",
+   "kind": "bakery",
+   "lat": 14.133847,
+   "lng": 120.983587,
+   "hours": "Mo-Su 07:30-20:30",
+   "street": "Santa Rosa-Tagaytay Road",
+   "id": "rowena-s-tarts"
+  },
+  {
+   "osmId": "way/161583899",
+   "name": "Royale Parc Hotel and Restaurant",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.108659,
+   "lng": 120.955495,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "royale-parc-hotel-and-restaurant"
+  },
+  {
+   "osmId": "node/11503322069",
+   "name": "RSM Lutong Bahay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.131041,
+   "lng": 120.982398,
+   "id": "rsm-lutong-bahay-2069"
+  },
+  {
+   "osmId": "node/13611752038",
+   "name": "RSM Lutong Bahay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.1313,
+   "lng": 120.978791,
+   "id": "rsm-lutong-bahay-2038"
+  },
+  {
+   "osmId": "node/4699123594",
+   "name": "RSM Lutong Bahay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.117362,
+   "lng": 120.961176,
+   "id": "rsm-lutong-bahay-3594"
+  },
+  {
+   "osmId": "relation/19073422",
+   "name": "RSM Lutong Bahay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.101802,
+   "lng": 120.950836,
+   "cuisine": "filipino",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "rsm-lutong-bahay-3422"
+  },
+  {
+   "osmId": "way/893200116",
+   "name": "Ruined Project",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.136944,
+   "lng": 121.007341,
+   "hours": "Mo-Th 08:00-20:00; Fr-Su 08:00-21:00",
+   "street": "Crosswinds Drive",
+   "id": "ruined-project"
+  },
+  {
+   "osmId": "node/5363715721",
+   "name": "Rustic Country Homes",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.126742,
+   "lng": 120.953343,
+   "street": "Vilbay Street",
+   "id": "rustic-country-homes"
+  },
+  {
+   "osmId": "way/1386655385",
+   "name": "Ryoukai Ramen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103322,
+   "lng": 120.936864,
+   "cuisine": "japanese",
+   "id": "ryoukai-ramen"
+  },
+  {
+   "osmId": "node/13718885153",
+   "name": "Saint Augustine Major Seminary",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.127705,
+   "lng": 120.962232,
+   "street": "SVD Road",
+   "id": "saint-augustine-major-seminary"
+  },
+  {
+   "osmId": "node/403748477",
+   "name": "Saint Scholastica's Center of Spirituality",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.138562,
+   "lng": 120.998093,
+   "id": "saint-scholastica-s-center-of-spirituality"
+  },
+  {
+   "osmId": "way/1474632141",
+   "name": "Saint Therese Dining Hall",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.126919,
+   "lng": 120.960367,
+   "id": "saint-therese-dining-hall"
+  },
+  {
+   "osmId": "way/411541706",
+   "name": "Salay Senyorita Kainan sa Kubo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.117842,
+   "lng": 120.936506,
+   "id": "salay-senyorita-kainan-sa-kubo"
+  },
+  {
+   "osmId": "node/6290731886",
+   "name": "San Francisco Lomi House",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.134728,
+   "lng": 120.983625,
+   "cuisine": "filipino",
+   "id": "san-francisco-lomi-house"
+  },
+  {
+   "osmId": "way/1474599816",
+   "name": "San Lorenzo Ruiz Village",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.126835,
+   "lng": 120.960261,
+   "id": "san-lorenzo-ruiz-village"
+  },
+  {
+   "osmId": "way/965647445",
+   "name": "San Pablo Theological House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.127122,
+   "lng": 120.967352,
+   "id": "san-pablo-theological-house"
+  },
+  {
+   "osmId": "way/376157190",
+   "name": "San Rafael Arkangel",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.106063,
+   "lng": 120.90262,
+   "id": "san-rafael-arkangel"
+  },
+  {
+   "osmId": "node/13466815694",
+   "name": "Santuario di Padre Pio - Capuchins",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.110283,
+   "lng": 120.956895,
+   "id": "santuario-di-padre-pio-capuchins"
+  },
+  {
+   "osmId": "node/3787117605",
+   "name": "Saring Church (Korean)",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.114879,
+   "lng": 120.961501,
+   "id": "saring-church-korean"
+  },
+  {
+   "osmId": "way/1498939342",
+   "name": "Security Bank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.115781,
+   "lng": 120.961367,
+   "hours": "Mo-Fr 09:00-16:30",
+   "brand": "Security Bank",
+   "id": "security-bank"
+  },
+  {
+   "osmId": "node/6553042786",
+   "name": "Senior Alvino’s Bulalo",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102838,
+   "lng": 120.935971,
+   "id": "senior-alvino-s-bulalo"
+  },
+  {
+   "osmId": "way/1386655386",
+   "name": "Señor Alvino’s",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103255,
+   "lng": 120.937296,
+   "id": "senor-alvino-s"
+  },
+  {
+   "osmId": "node/1964065910",
+   "name": "Shakey's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.096711,
+   "lng": 120.942122,
+   "cuisine": "pizza",
+   "brand": "Shakey's",
+   "id": "shakey-s-5910"
+  },
+  {
+   "osmId": "way/1421771940",
+   "name": "Shakey's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.125376,
+   "lng": 120.934699,
+   "cuisine": "pizza",
+   "brand": "Shakey's",
+   "id": "shakey-s-1940"
+  },
+  {
+   "osmId": "node/410402060",
+   "name": "Shrine of Our Lady, Mother of Fair Love",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.141594,
+   "lng": 121.021641,
+   "id": "shrine-of-our-lady-mother-of-fair-love"
+  },
+  {
+   "osmId": "way/374821932",
+   "name": "Sierra Travellers Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.12565,
+   "lng": 120.959767,
+   "id": "sierra-travellers-inn"
+  },
+  {
+   "osmId": "way/1167768852",
+   "name": "Siete-Uno",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.112657,
+   "lng": 120.900303,
+   "id": "siete-uno"
+  },
+  {
+   "osmId": "node/4719648489",
+   "name": "Siglo's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.125947,
+   "lng": 120.996745,
+   "cuisine": "filipino",
+   "id": "siglo-s"
+  },
+  {
+   "osmId": "node/12720811589",
+   "name": "Silog 198",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.098693,
+   "lng": 120.922205,
+   "id": "silog-198"
+  },
+  {
+   "osmId": "way/1386655384",
+   "name": "Silvina's Hotel & Resort",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.102867,
+   "lng": 120.935726,
+   "id": "silvina-s-hotel-and-resort"
+  },
+  {
+   "osmId": "node/3791226669",
+   "name": "Sinangag Express",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.098396,
+   "lng": 120.930401,
+   "id": "sinangag-express"
+  },
+  {
+   "osmId": "way/1225857100",
+   "name": "Sinauna Manokan & Seafoods",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103284,
+   "lng": 120.936982,
+   "id": "sinauna-manokan-and-seafoods"
+  },
+  {
+   "osmId": "node/13017147602",
+   "name": "Sip n Brew Milk Tea",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.10279,
+   "lng": 120.941801,
+   "cuisine": "bubble tea",
+   "id": "sip-n-brew-milk-tea"
+  },
+  {
+   "osmId": "way/433779778",
+   "name": "Sister Handmaids of Charity",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.104757,
+   "lng": 120.927949,
+   "id": "sister-handmaids-of-charity"
+  },
+  {
+   "osmId": "node/384843764",
+   "name": "Sister Oblates of the Holy Spirit",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.129152,
+   "lng": 120.973791,
+   "id": "sister-oblates-of-the-holy-spirit"
+  },
+  {
+   "osmId": "node/12183210296",
+   "name": "SITE",
+   "category": "attraction",
+   "kind": "park",
+   "lat": 14.131939,
+   "lng": 121.014368,
+   "id": "site"
+  },
+  {
+   "osmId": "node/13017404219",
+   "name": "Sizzlingan Ni Aling Mel",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.124792,
+   "lng": 120.934767,
+   "id": "sizzlingan-ni-aling-mel"
+  },
+  {
+   "osmId": "relation/19079384",
+   "name": "Sky Ranch",
+   "category": "attraction",
+   "kind": "theme_park",
+   "lat": 14.09504,
+   "lng": 120.937851,
+   "brand": "Sky Ranch",
+   "website": "http://www.skyranch.ph/",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "sky-ranch"
+  },
+  {
+   "osmId": "way/377739385",
+   "name": "Solace of Soul",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.108639,
+   "lng": 120.949896,
+   "id": "solace-of-soul"
+  },
+  {
+   "osmId": "node/8843898117",
+   "name": "South Drive Dinner",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.09985,
+   "lng": 120.925019,
+   "id": "south-drive-dinner"
+  },
+  {
+   "osmId": "node/3912482744",
+   "name": "Splash Suites",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.08749,
+   "lng": 120.896835,
+   "id": "splash-suites"
+  },
+  {
+   "osmId": "node/4921569021",
+   "name": "Sport Club Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.146551,
+   "lng": 121.039153,
+   "id": "sport-club-restaurant"
+  },
+  {
+   "osmId": "node/3782018428",
+   "name": "Sr. Pedro",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.117615,
+   "lng": 120.961,
+   "cuisine": "chicken",
+   "id": "sr-pedro-8428"
+  },
+  {
+   "osmId": "node/9257723494",
+   "name": "Sr. Pedro",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.098157,
+   "lng": 120.920307,
+   "cuisine": "chicken",
+   "id": "sr-pedro-3494"
+  },
+  {
+   "osmId": "node/4817637525",
+   "name": "St. Anne's Shrine",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.124517,
+   "lng": 120.99068,
+   "id": "st-anne-s-shrine"
+  },
+  {
+   "osmId": "way/374821978",
+   "name": "St. Bridget's Convent",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.129788,
+   "lng": 120.964704,
+   "id": "st-bridget-s-convent"
+  },
+  {
+   "osmId": "node/402294572",
+   "name": "St. Francis of Assisi Chapel",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.135969,
+   "lng": 120.983649,
+   "id": "st-francis-of-assisi-chapel"
+  },
+  {
+   "osmId": "node/410805299",
+   "name": "St. Mary's Pre-Novitiate",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.102068,
+   "lng": 120.945874,
+   "id": "st-mary-s-pre-novitiate"
+  },
+  {
+   "osmId": "node/9257723970",
+   "name": "St. Moses Chapel",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.097748,
+   "lng": 120.908772,
+   "id": "st-moses-chapel"
+  },
+  {
+   "osmId": "node/384843766",
+   "name": "Starbucks",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.097249,
+   "lng": 120.942471,
+   "cuisine": "coffee shop",
+   "brand": "Starbucks",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "starbucks-3766"
+  },
+  {
+   "osmId": "node/5921663085",
+   "name": "Starbucks",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.101326,
+   "lng": 120.946999,
+   "cuisine": "coffee shop",
+   "brand": "Starbucks",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "starbucks-3085"
+  },
+  {
+   "osmId": "way/1205201439",
+   "name": "Starbucks",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.125386,
+   "lng": 120.970932,
+   "cuisine": "coffee shop",
+   "brand": "Starbucks",
+   "id": "starbucks-1439"
+  },
+  {
+   "osmId": "way/1498949385",
+   "name": "Starbucks",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.112446,
+   "lng": 120.958621,
+   "hours": "Mo-Th 09:00-20:00;Fr-Su,PH 08:30-21:30",
+   "cuisine": "coffee shop",
+   "brand": "Starbucks",
+   "id": "starbucks-9385"
+  },
+  {
+   "osmId": "way/155239884",
+   "name": "Starbucks Reserve",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.102152,
+   "lng": 120.952158,
+   "hours": "Mo-Th 07:00-01:00; Fr-Su 06:00-02:00",
+   "cuisine": "coffee shop",
+   "brand": "Starbucks Reserve",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "starbucks-reserve"
+  },
+  {
+   "osmId": "node/410805290",
+   "name": "Starflower Tourist Lounge",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.095943,
+   "lng": 120.916337,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "starflower-tourist-lounge"
+  },
+  {
+   "osmId": "node/1739419163",
+   "name": "Station 15",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.102818,
+   "lng": 120.941869,
+   "id": "station-15"
+  },
+  {
+   "osmId": "node/1965036427",
+   "name": "Station-1 Tagaytay Zipline Picnic Grove",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.124358,
+   "lng": 120.999851,
+   "id": "station-1-tagaytay-zipline-picnic-grove"
+  },
+  {
+   "osmId": "node/12720811581",
+   "name": "Steak House & Japanese Restaurant",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099111,
+   "lng": 120.922098,
+   "id": "steak-house-and-japanese-restaurant"
+  },
+  {
+   "osmId": "node/11416187352",
+   "name": "Stellar Brews",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.097552,
+   "lng": 120.919451,
+   "id": "stellar-brews"
+  },
+  {
+   "osmId": "way/142770311",
+   "name": "Summit Ridge",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.09781,
+   "lng": 120.942542,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "summit-ridge"
+  },
+  {
+   "osmId": "node/3590396158",
+   "name": "Sumosam",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099946,
+   "lng": 120.943884,
+   "cuisine": "japanese",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "sumosam"
+  },
+  {
+   "osmId": "node/3260428793",
+   "name": "Suteki",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095521,
+   "lng": 120.936722,
+   "cuisine": "japanese",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "suteki"
+  },
+  {
+   "osmId": "node/384843498",
+   "name": "SVD Postulancy",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.129073,
+   "lng": 120.966753,
+   "id": "svd-postulancy"
+  },
+  {
+   "osmId": "node/410805289",
+   "name": "Swiss Chalet",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.094876,
+   "lng": 120.915567,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "swiss-chalet"
+  },
+  {
+   "osmId": "way/1225857099",
+   "name": "T-Bone King",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103326,
+   "lng": 120.936786,
+   "cuisine": "american",
+   "id": "t-bone-king"
+  },
+  {
+   "osmId": "node/10123000800",
+   "name": "T'viand Specials: Bulalo on the Hill",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.125702,
+   "lng": 120.939539,
+   "hours": "Mo-Fr 10:00-21:00; Sa-Su 09:00-22:00",
+   "cuisine": "filipino, regional",
+   "street": "Tagaytay Bypass Road",
+   "id": "t-viand-specials-bulalo-on-the-hill"
+  },
+  {
+   "osmId": "node/325283740",
+   "name": "Taal Monte Vista",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.124111,
+   "lng": 120.986333,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "taal-monte-vista"
+  },
+  {
+   "osmId": "node/910299163",
+   "name": "Taal View Deck",
+   "category": "viewpoint",
+   "kind": "viewpoint",
+   "lat": 14.094894,
+   "lng": 120.934567,
+   "id": "taal-view-deck"
+  },
+  {
+   "osmId": "relation/19079383",
+   "name": "Taal Vista Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.095657,
+   "lng": 120.934473,
+   "website": "https://www.taalvistahotel.com/",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "taal-vista-hotel"
+  },
+  {
+   "osmId": "node/13470014909",
+   "name": "Taal Vista Hotel Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.107032,
+   "lng": 120.955146,
+   "id": "taal-vista-hotel-tagaytay"
+  },
+  {
+   "osmId": "way/188581245",
+   "name": "Taaleña Restaurant and Bar",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103892,
+   "lng": 120.954339,
+   "id": "taalena-restaurant-and-bar"
+  },
+  {
+   "osmId": "way/377739364",
+   "name": "Tagaste Retreat House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.114154,
+   "lng": 120.947626,
+   "id": "tagaste-retreat-house-9364"
+  },
+  {
+   "osmId": "way/377739365",
+   "name": "Tagaste Retreat House",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.113464,
+   "lng": 120.948091,
+   "id": "tagaste-retreat-house-9365"
+  },
+  {
+   "osmId": "way/286922116",
+   "name": "Tagaytay Bulaluhan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.104042,
+   "lng": 120.931177,
+   "id": "tagaytay-bulaluhan"
+  },
+  {
+   "osmId": "node/409507152",
+   "name": "Tagaytay Church of the Living God",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.132549,
+   "lng": 120.978438,
+   "id": "tagaytay-church-of-the-living-god"
+  },
+  {
+   "osmId": "way/162207625",
+   "name": "Tagaytay City Market",
+   "category": "food",
+   "kind": "marketplace",
+   "lat": 14.128006,
+   "lng": 120.980261,
+   "id": "tagaytay-city-market"
+  },
+  {
+   "osmId": "relation/19073226",
+   "name": "Tagaytay Country Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.118134,
+   "lng": 120.962993,
+   "id": "tagaytay-country-hotel"
+  },
+  {
+   "osmId": "node/4719647891",
+   "name": "Tagaytay Dacha",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.128056,
+   "lng": 121.000134,
+   "id": "tagaytay-dacha"
+  },
+  {
+   "osmId": "way/190905883",
+   "name": "Tagaytay Econo Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.12588,
+   "lng": 120.980934,
+   "id": "tagaytay-econo-hotel"
+  },
+  {
+   "osmId": "node/4592080289",
+   "name": "Tagaytay Garden Budgetel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.118221,
+   "lng": 120.965507,
+   "id": "tagaytay-garden-budgetel"
+  },
+  {
+   "osmId": "node/2015024559",
+   "name": "Tagaytay Haven Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.140476,
+   "lng": 120.989071,
+   "id": "tagaytay-haven-hotel"
+  },
+  {
+   "osmId": "node/11853051369",
+   "name": "tagaytay Highland 7 Redwood Drive",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.141854,
+   "lng": 121.033902,
+   "street": "Oak Drive",
+   "id": "tagaytay-highland-7-redwood-drive"
+  },
+  {
+   "osmId": "node/2503487533",
+   "name": "Tagaytay Highlands",
+   "category": "attraction",
+   "kind": "park",
+   "lat": 14.134939,
+   "lng": 121.028918,
+   "id": "tagaytay-highlands"
+  },
+  {
+   "osmId": "way/536597017",
+   "name": "Tagaytay Homestay",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.103096,
+   "lng": 120.927871,
+   "website": "https://www.facebook.com/TagaytayHomestay",
+   "street": "GP Enrile Street",
+   "id": "tagaytay-homestay"
+  },
+  {
+   "osmId": "way/435596173",
+   "name": "Tagaytay Hotel SixB",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.116623,
+   "lng": 120.963816,
+   "brand": "Hotel SixB",
+   "website": "https://hotelsixb.com",
+   "id": "tagaytay-hotel-sixb"
+  },
+  {
+   "osmId": "node/5561494521",
+   "name": "Tagaytay Modern Guesthouse",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.118974,
+   "lng": 120.961725,
+   "id": "tagaytay-modern-guesthouse"
+  },
+  {
+   "osmId": "way/890829772",
+   "name": "Tagaytay Rotonda",
+   "category": "attraction",
+   "kind": "park",
+   "lat": 14.115286,
+   "lng": 120.96198,
+   "id": "tagaytay-rotonda"
+  },
+  {
+   "osmId": "node/9321556917",
+   "name": "Tagaytay Seventh Day Adventist Church",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.115721,
+   "lng": 120.96347,
+   "street": "Tagaytay-Talisay Road",
+   "id": "tagaytay-seventh-day-adventist-church"
+  },
+  {
+   "osmId": "node/7018363885",
+   "name": "Tagaytay Transient House",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.100432,
+   "lng": 120.907626,
+   "hours": "Mo-Su 14:00-21:00, 21:00-9:00",
+   "street": "Maglabe Drive",
+   "id": "tagaytay-transient-house"
+  },
+  {
+   "osmId": "way/1386655381",
+   "name": "Tapsilogan by Kristina",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103256,
+   "lng": 120.934907,
+   "id": "tapsilogan-by-kristina"
+  },
+  {
+   "osmId": "way/1383508954",
+   "name": "Taza Fresh Table",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095105,
+   "lng": 120.934091,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "taza-fresh-table"
+  },
+  {
+   "osmId": "way/410167473",
+   "name": "Team Blessings Canteen",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.111196,
+   "lng": 120.910655,
+   "hours": "Mo-Su 07:00-18:00",
+   "cuisine": "filipino",
+   "street": "Mendez - Tagaytay Road",
+   "id": "team-blessings-canteen"
+  },
+  {
+   "osmId": "way/185741550",
+   "name": "Teriyaki Boy",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102226,
+   "lng": 120.952245,
+   "id": "teriyaki-boy"
+  },
+  {
+   "osmId": "node/5544081121",
+   "name": "Tess Ville",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.127062,
+   "lng": 120.941438,
+   "id": "tess-ville"
+  },
+  {
+   "osmId": "way/91828576",
+   "name": "The Botique Bed & Breakfast",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.112038,
+   "lng": 120.959291,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "the-botique-bed-and-breakfast"
+  },
+  {
+   "osmId": "node/13017293864",
+   "name": "The Brothers Unli Wings",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.113943,
+   "lng": 120.93812,
+   "cuisine": "chicken",
+   "id": "the-brothers-unli-wings"
+  },
+  {
+   "osmId": "node/4719630691",
+   "name": "The Chalet",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.123525,
+   "lng": 120.992402,
+   "id": "the-chalet"
+  },
+  {
+   "osmId": "node/1964066157",
+   "name": "The Cliffhouse",
+   "category": "viewpoint",
+   "kind": "viewpoint",
+   "lat": 14.101621,
+   "lng": 120.949899,
+   "id": "the-cliffhouse"
+  },
+  {
+   "osmId": "node/4719647789",
+   "name": "The Coffee Bean and Tea Leaf",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.136086,
+   "lng": 121.01117,
+   "id": "the-coffee-bean-and-tea-leaf"
+  },
+  {
+   "osmId": "node/4719647890",
+   "name": "The Go Down Wine Beer Bar",
+   "category": "food",
+   "kind": "bar",
+   "lat": 14.136193,
+   "lng": 121.011065,
+   "id": "the-go-down-wine-beer-bar"
+  },
+  {
+   "osmId": "node/4104109542",
+   "name": "The Green Olive",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.145183,
+   "lng": 120.991476,
+   "id": "the-green-olive"
+  },
+  {
+   "osmId": "node/5755137121",
+   "name": "The Green Olive Garden",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.137038,
+   "lng": 121.000515,
+   "street": "Kabangaan Road",
+   "id": "the-green-olive-garden"
+  },
+  {
+   "osmId": "way/185741539",
+   "name": "The Grill by Antonio's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.102855,
+   "lng": 120.951848,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "the-grill-by-antonio-s"
+  },
+  {
+   "osmId": "node/1964076281",
+   "name": "The Inn At Cliffhouse Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.101632,
+   "lng": 120.949999,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "the-inn-at-cliffhouse-tagaytay"
+  },
+  {
+   "osmId": "way/185741551",
+   "name": "The Lake Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.101753,
+   "lng": 120.948506,
+   "id": "the-lake-hotel"
+  },
+  {
+   "osmId": "node/384843762",
+   "name": "The OverLook Inn",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.114346,
+   "lng": 120.961865,
+   "id": "the-overlook-inn"
+  },
+  {
+   "osmId": "way/217730798",
+   "name": "The Q Hotel and Restaurant",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.132033,
+   "lng": 120.979595,
+   "website": "http://www.qhotel.com.ph/index.php",
+   "id": "the-q-hotel-and-restaurant"
+  },
+  {
+   "osmId": "way/414058355",
+   "name": "The Tagaytay Commons",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.105019,
+   "lng": 120.927484,
+   "id": "the-tagaytay-commons"
+  },
+  {
+   "osmId": "way/91707165",
+   "name": "The Theodore Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.112163,
+   "lng": 120.959423,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "the-theodore-hotel"
+  },
+  {
+   "osmId": "node/1964728715",
+   "name": "The Villa Hotel & Restaurant",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.098619,
+   "lng": 120.930375,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "the-villa-hotel-and-restaurant"
+  },
+  {
+   "osmId": "node/409507155",
+   "name": "The Windy Ridge Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.115995,
+   "lng": 120.96279,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "the-windy-ridge-hotel"
+  },
+  {
+   "osmId": "way/247151591",
+   "name": "Theodore Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.102833,
+   "lng": 120.952873,
+   "id": "theodore-hotel"
+  },
+  {
+   "osmId": "node/1964564852",
+   "name": "Tides Grill & Bistro",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099767,
+   "lng": 120.928234,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "tides-grill-and-bistro"
+  },
+  {
+   "osmId": "node/4700467590",
+   "name": "Tierra de Maria",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.124671,
+   "lng": 120.994936,
+   "id": "tierra-de-maria"
+  },
+  {
+   "osmId": "way/1225857098",
+   "name": "Tito Bee's Eatery",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103275,
+   "lng": 120.936679,
+   "id": "tito-bee-s-eatery"
+  },
+  {
+   "osmId": "node/2476520898",
+   "name": "Tokyo Tokyo",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.095122,
+   "lng": 120.938769,
+   "cuisine": "japanese",
+   "brand": "Tokyo Tokyo",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "tokyo-tokyo"
+  },
+  {
+   "osmId": "node/12110363448",
+   "name": "Tom N Toms",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.105623,
+   "lng": 120.954369,
+   "cuisine": "coffee shop, pretzel, smoothie, tea, bread",
+   "brand": "Tom N Toms",
+   "id": "tom-n-toms"
+  },
+  {
+   "osmId": "way/217646724",
+   "name": "Tootsie's",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.105107,
+   "lng": 120.95361,
+   "cuisine": "regional",
+   "id": "tootsie-s"
+  },
+  {
+   "osmId": "way/407855242",
+   "name": "Tower Canteen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.105148,
+   "lng": 120.94087,
+   "id": "tower-canteen"
+  },
+  {
+   "osmId": "node/410805287",
+   "name": "Tower Ground Bulalohan",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.090619,
+   "lng": 120.911618,
+   "cuisine": "filipino",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "tower-ground-bulalohan"
+  },
+  {
+   "osmId": "node/12135525725",
+   "name": "Tsokolateria",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.11209,
+   "lng": 120.959232,
+   "id": "tsokolateria"
+  },
+  {
+   "osmId": "node/8434359932",
+   "name": "Tummy's",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.096174,
+   "lng": 120.940123,
+   "hours": "Tu-Su 11:00-20:00",
+   "cuisine": "filipino",
+   "id": "tummy-s"
+  },
+  {
+   "osmId": "node/13371064142",
+   "name": "Turks",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.097672,
+   "lng": 120.918653,
+   "cuisine": "kebab",
+   "id": "turks-4142"
+  },
+  {
+   "osmId": "way/1416512366",
+   "name": "Turks",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.102595,
+   "lng": 120.941472,
+   "id": "turks-2366"
+  },
+  {
+   "osmId": "node/4511605657",
+   "name": "UnionBank",
+   "category": "atm",
+   "kind": "bank",
+   "lat": 14.117553,
+   "lng": 120.964237,
+   "brand": "UnionBank",
+   "id": "unionbank"
+  },
+  {
+   "osmId": "node/6461026387",
+   "name": "Velaria Perez",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.118635,
+   "lng": 120.942916,
+   "id": "velaria-perez"
+  },
+  {
+   "osmId": "node/12809215796",
+   "name": "Veranda",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095414,
+   "lng": 120.934589,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "veranda"
+  },
+  {
+   "osmId": "node/4632549963",
+   "name": "Verazza Hotel",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.11782,
+   "lng": 120.964624,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "verazza-hotel"
+  },
+  {
+   "osmId": "way/1088443760",
+   "name": "Via Appia Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.113562,
+   "lng": 120.943737,
+   "website": "https://www.viaappiatagaytay.com/",
+   "street": "Santa Rita Street",
+   "id": "via-appia-tagaytay"
+  },
+  {
+   "osmId": "way/1225857094",
+   "name": "Vianshe Hotel and Events",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.103339,
+   "lng": 120.936023,
+   "id": "vianshe-hotel-and-events"
+  },
+  {
+   "osmId": "node/12720811577",
+   "name": "Victory Christian Church",
+   "category": "church",
+   "kind": "place_of_worship",
+   "lat": 14.099179,
+   "lng": 120.92196,
+   "id": "victory-christian-church"
+  },
+  {
+   "osmId": "node/1965036433",
+   "name": "View Deck",
+   "category": "viewpoint",
+   "kind": "viewpoint",
+   "lat": 14.124529,
+   "lng": 120.999764,
+   "id": "view-deck"
+  },
+  {
+   "osmId": "node/3249966863",
+   "name": "View Point Hotel and Restaurant",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.087994,
+   "lng": 120.905877,
+   "id": "view-point-hotel-and-restaurant"
+  },
+  {
+   "osmId": "way/242820823",
+   "name": "Viewpark Hotel Tagaytay",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.126206,
+   "lng": 120.996465,
+   "website": "https://viewparkhotel.com/",
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "viewpark-hotel-tagaytay"
+  },
+  {
+   "osmId": "node/410805284",
+   "name": "Viewpoint Restaurant and Inn",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.088093,
+   "lng": 120.906035,
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "viewpoint-restaurant-and-inn"
+  },
+  {
+   "osmId": "way/1225857105",
+   "name": "Viewsite",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103471,
+   "lng": 120.935273,
+   "id": "viewsite"
+  },
+  {
+   "osmId": "node/9257723980",
+   "name": "Villa Alejendra",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.100926,
+   "lng": 120.908567,
+   "id": "villa-alejendra"
+  },
+  {
+   "osmId": "way/404188305",
+   "name": "Villa Isla Resort",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.111991,
+   "lng": 120.907006,
+   "id": "villa-isla-resort"
+  },
+  {
+   "osmId": "node/5412272027",
+   "name": "Villa Marinelli",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.126678,
+   "lng": 120.972382,
+   "website": "http://www.villamarinelli-tagaytay.com",
+   "id": "villa-marinelli"
+  },
+  {
+   "osmId": "way/375777526",
+   "name": "Villa San Jose",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.100094,
+   "lng": 120.925957,
+   "id": "villa-san-jose"
+  },
+  {
+   "osmId": "node/5340432254",
+   "name": "Villa sena",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.118879,
+   "lng": 120.988457,
+   "id": "villa-sena"
+  },
+  {
+   "osmId": "node/384843769",
+   "name": "Vista de Lago",
+   "category": "hotel",
+   "kind": "hotel",
+   "lat": 14.125097,
+   "lng": 120.970134,
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "vista-de-lago"
+  },
+  {
+   "osmId": "node/11368189211",
+   "name": "Vivian Eatery",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.103327,
+   "lng": 120.932682,
+   "id": "vivian-eatery"
+  },
+  {
+   "osmId": "node/3590396701",
+   "name": "Weber's Delicatessen",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099987,
+   "lng": 120.944076,
+   "cuisine": "sandwich",
+   "website": "http://www.webersdeliph.com",
+   "street": "Tagaytay-Nasugbu Road",
+   "id": "weber-s-delicatessen"
+  },
+  {
+   "osmId": "node/9453261452",
+   "name": "Wingyard Tagaytay",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.095603,
+   "lng": 120.94008,
+   "cuisine": "chicken, unlimited",
+   "street": "Crisanto M. delos Reyes Avenue",
+   "id": "wingyard-tagaytay"
+  },
+  {
+   "osmId": "node/11416293793",
+   "name": "X Meat Here Korean",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.099171,
+   "lng": 120.922358,
+   "cuisine": "korean",
+   "id": "x-meat-here-korean"
+  },
+  {
+   "osmId": "node/6056199085",
+   "name": "Yellow Bell Private Resort",
+   "category": "attraction",
+   "kind": "attraction",
+   "lat": 14.124202,
+   "lng": 120.956266,
+   "id": "yellow-bell-private-resort"
+  },
+  {
+   "osmId": "node/10139018671",
+   "name": "Yellow Cab Pizza",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.123858,
+   "lng": 120.990889,
+   "cuisine": "pizza",
+   "brand": "Yellow Cab Pizza",
+   "street": "Isaac O. Tolentino Avenue",
+   "id": "yellow-cab-pizza"
+  },
+  {
+   "osmId": "way/1013423819",
+   "name": "Zer Franco",
+   "category": "hotel",
+   "kind": "guest_house",
+   "lat": 14.133572,
+   "lng": 121.00788,
+   "id": "zer-franco"
+  },
+  {
+   "osmId": "node/3791226593",
+   "name": "Zilog",
+   "category": "food",
+   "kind": "fast_food",
+   "lat": 14.099654,
+   "lng": 120.926436,
+   "cuisine": "regional",
+   "id": "zilog"
+  },
+  {
+   "osmId": "relation/18952435",
+   "name": "Zoori",
+   "category": "attraction",
+   "kind": "zoo",
+   "lat": 14.087612,
+   "lng": 120.894383,
+   "street": "Aguinaldo Highway",
+   "id": "zoori"
+  },
+  {
+   "osmId": "way/1498949387",
+   "name": "ZUS Coffee",
+   "category": "cafe",
+   "kind": "cafe",
+   "lat": 14.113129,
+   "lng": 120.959117,
+   "cuisine": "coffee shop",
+   "brand": "ZUS Coffee",
+   "id": "zus-coffee"
+  },
+  {
+   "osmId": "node/10826309005",
+   "name": "Zushi Me",
+   "category": "food",
+   "kind": "restaurant",
+   "lat": 14.115403,
+   "lng": 120.9624,
+   "hours": "Mo-Su 09:00-01:00",
+   "cuisine": "japanese",
+   "id": "zushi-me"
+  }
+ ]
+}

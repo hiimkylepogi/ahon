@@ -2,8 +2,9 @@
 
 // Browser-only (Leaflet): loaded with next/dynamic from planner.tsx.
 import { Marker, Polyline, Popup, Tooltip } from "react-leaflet";
+import { useI18n } from "@/components/i18n-provider";
 import { BaseMap, dot, FitToPoints, pin } from "@/components/map/map-parts";
-import { typeLabel, type Place } from "@/lib/places";
+import type { Place } from "@/lib/places";
 import type { Route } from "@/lib/route";
 
 export default function TripMap({
@@ -23,6 +24,7 @@ export default function TripMap({
   onSelect: (id: string) => void;
   onAdd: (id: string) => void;
 }) {
+  const { t } = useI18n();
   const stopPoints = stops.map((p): [number, number] => [p.coords.lat, p.coords.lng]);
   const fitTo = stops.length ? stopPoints : others.map((p): [number, number] => [p.coords.lat, p.coords.lng]);
 
@@ -43,13 +45,13 @@ export default function TripMap({
         <Marker key={p.id} position={[p.coords.lat, p.coords.lng]} icon={dot()} title={p.name}>
           <Popup>
             <p className="font-semibold">{p.name}</p>
-            <p className="text-xs text-moss">{typeLabel(p.type)} · ~{p.stayMinutes} mins</p>
+            <p className="text-xs text-moss">{t.types[p.type]} · {t.card.stay(p.stayMinutes)}</p>
             <button
               type="button"
               onClick={() => onAdd(p.id)}
               className="mt-2 rounded-full bg-ink px-3 py-1 text-xs font-medium text-white hover:bg-pine"
             >
-              + Idagdag sa trip
+              {t.plan.addToTrip}
             </button>
           </Popup>
         </Marker>

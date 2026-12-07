@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRef } from "react";
 import type { SampleTrip } from "@/lib/sample-trips";
+import { useI18n } from "./i18n-provider";
 import { Photo } from "./photo";
 import { Reveal } from "./reveal";
 
@@ -16,6 +17,7 @@ const SHAPES = [
 
 export function SampleTripsRail({ trips }: { trips: SampleTrip[] }) {
   const rail = useRef<HTMLUListElement>(null);
+  const { t, href } = useI18n();
 
   const scroll = (dir: 1 | -1) =>
     rail.current?.scrollBy({ left: dir * (rail.current.clientWidth * 0.6), behavior: "smooth" });
@@ -25,21 +27,21 @@ export function SampleTripsRail({ trips }: { trips: SampleTrip[] }) {
       <ul ref={rail} className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto pb-2">
         {trips.map((trip, i) => (
           <Reveal as="li" key={trip.id} variant="zoom" delay={150 + i * 120} className={`w-56 shrink-0 snap-start sm:w-60 ${SHAPES[i % SHAPES.length].offset}`}>
-            <Link href={`/plan?trip=${trip.id}`} className="group block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine">
+            <Link href={href(`/plan?trip=${trip.id}`)} className="group block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine">
               <Photo
                 src={trip.photo}
-                alt={trip.title}
+                alt={t.trips[trip.id].title}
                 tone={trip.tone}
                 sizes="240px"
                 className={`${SHAPES[i % SHAPES.length].img} rounded-2xl transition duration-500 group-hover:scale-[1.02]`}
               />
-              <h3 className="mt-3 font-serif text-lg font-semibold leading-snug">{trip.title}</h3>
+              <h3 className="mt-3 font-serif text-lg font-semibold leading-snug">{t.trips[trip.id].title}</h3>
               <p className="mt-1 text-sm text-moss">
-                {trip.stops.length} stops · {trip.hours} oras · {trip.tag}
+                {t.rail.meta(trip.stops.length, trip.hours, t.trips[trip.id].tag)}
               </p>
               <p className="mt-3 inline-flex items-center gap-2 text-xs text-moss">
                 <span className="grid h-6 w-6 place-items-center rounded-full bg-pine font-serif text-[11px] text-white">A</span>
-                Local pick
+                {t.rail.localPick}
               </p>
             </Link>
           </Reveal>
@@ -47,8 +49,8 @@ export function SampleTripsRail({ trips }: { trips: SampleTrip[] }) {
       </ul>
 
       <div className="mt-6 flex justify-end gap-2">
-        <RailButton label="Nakaraan" onClick={() => scroll(-1)} flip />
-        <RailButton label="Susunod" onClick={() => scroll(1)} solid />
+        <RailButton label={t.rail.prev} onClick={() => scroll(-1)} flip />
+        <RailButton label={t.rail.next} onClick={() => scroll(1)} solid />
       </div>
     </div>
   );

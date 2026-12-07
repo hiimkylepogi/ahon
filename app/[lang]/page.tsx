@@ -1,96 +1,93 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { Photo } from "@/components/photo";
 import { Reveal } from "@/components/reveal";
-import { Logo, SiteHeader } from "@/components/site-header";
 import { SampleTripsRail } from "@/components/sample-trips-rail";
+import { Logo, SiteHeader } from "@/components/site-header";
 import { TripStarter } from "@/components/trip-starter";
+import { getDict, isLang, localePath, type Lang } from "@/lib/i18n";
 import { photos } from "@/lib/photos";
 import { PLACE_TYPES } from "@/lib/places";
 import { sampleTrips } from "@/lib/sample-trips";
 
-export default function Home() {
+export default async function Home({ params }: PageProps<"/[lang]">) {
+  const { lang } = await params;
+  if (!isLang(lang)) notFound();
   return (
     <main className="flex flex-col gap-6 p-3 sm:gap-10 sm:p-5">
-      <Hero />
-      <SampleTrips />
-      <HowItWorks />
-      <Footer />
+      <Hero lang={lang} />
+      <SampleTrips lang={lang} />
+      <HowItWorks lang={lang} />
+      <Footer lang={lang} />
     </main>
   );
 }
 
-function Hero() {
+function Hero({ lang }: { lang: Lang }) {
+  const t = getDict(lang);
   return (
     <section className="relative isolate flex min-h-[640px] flex-col overflow-hidden rounded-3xl sm:min-h-[720px]">
-      <Photo
-        src={photos.hero}
-        alt="Taal Lake mula sa Tagaytay ridge"
-        tone="mist"
-        sizes="100vw"
-        priority
-        className="absolute! inset-0 -z-10"
-      />
+      <Photo src={photos.hero} alt={t.home.heroAlt} tone="mist" sizes="100vw" priority className="absolute! inset-0 -z-10" />
       {/* keeps white text readable over a bright sky */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/60 via-ink/25 to-transparent" />
       <div className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-ink/40 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-ink/50 to-transparent" />
 
-      <SiteHeader light className="px-6 pt-6 sm:px-10" />
+      <SiteHeader lang={lang} light className="px-6 pt-6 sm:px-10" />
 
       <div className="flex flex-1 flex-col justify-center px-6 py-12 sm:px-10">
         <h1 className="animate-lift max-w-3xl font-serif text-5xl leading-[1.02] font-semibold text-white sm:text-7xl">
-          Ahon na sa Tagaytay, minus the traffic.
+          {t.home.heroTitle}
         </h1>
-        <p className="animate-lift mt-6 max-w-md text-lg text-white/90 [animation-delay:150ms]">
-          Piliin ang spots mo. Kami na bahala sa order, sa busy hours, at kung kailan ka dapat umalis.
-        </p>
+        <p className="animate-lift mt-6 max-w-md text-lg text-white/90 [animation-delay:150ms]">{t.home.heroBody}</p>
       </div>
 
       <div className="flex items-end justify-between gap-6 px-6 pb-6 sm:px-10">
         <Reveal delay={300} className="hidden w-48 md:block">
-        <ul className="space-y-1.5 text-sm text-white/90">
-          {PLACE_TYPES.map((t) => (
-            <li key={t.id}>
-              <Link href={`/explore?type=${t.id}`} className="flex justify-between hover:text-white">
-                {t.label} <span aria-hidden className="text-white/50">→</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+          <ul className="space-y-1.5 text-sm text-white/90">
+            {PLACE_TYPES.map((type) => (
+              <li key={type}>
+                <Link href={localePath(lang, `/explore?type=${type}`)} className="flex justify-between hover:text-white">
+                  {t.types[type]} <span aria-hidden className="text-white/50">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </Reveal>
         <Reveal as="figure" variant="zoom" delay={450} className="ml-auto hidden w-64 overflow-hidden rounded-2xl ring-1 ring-white/30 sm:block">
-          <Photo src={photos.heroInset} alt="Hamog sa ibabaw ng Taal" tone="lake" sizes="256px" className="h-36" />
+          <Photo src={photos.heroInset} alt={t.home.insetAlt} tone="lake" sizes="256px" className="h-36" />
         </Reveal>
       </div>
 
       <Reveal delay={600} className="px-3 pb-3 sm:px-5 sm:pb-5">
-        <TripStarter />
+        <TripStarter lang={lang} />
       </Reveal>
     </section>
   );
 }
 
-function SampleTrips() {
+function SampleTrips({ lang }: { lang: Lang }) {
+  const t = getDict(lang);
   return (
     <section className="grid gap-10 rounded-3xl bg-white px-6 py-12 sm:px-10 lg:grid-cols-[18rem_1fr] lg:py-16">
       <div className="flex flex-col">
         <Reveal>
-          <span className="block w-fit rounded-full border border-mist px-3 py-1 text-xs font-medium">Sample trips</span>
+          <span className="block w-fit rounded-full border border-mist px-3 py-1 text-xs font-medium">{t.home.samplesPill}</span>
         </Reveal>
         <Reveal delay={100}>
-          <h2 className="mt-8 font-serif text-4xl leading-tight font-semibold">Ready-made na, i-tweak mo na lang</h2>
+          <h2 className="mt-8 font-serif text-4xl leading-tight font-semibold">{t.home.samplesTitle}</h2>
         </Reveal>
         <Reveal delay={200}>
-          <p className="mt-4 text-sm text-moss">
-            Mga trip na naka-order na para iwas peak hours. Buksan, tanggalin ang ayaw mo, idagdag ang gusto mo.
-          </p>
+          <p className="mt-4 text-sm text-moss">{t.home.samplesBody}</p>
         </Reveal>
         <Link
-          href="/explore"
+          href={localePath(lang, "/explore")}
           className="mt-8 inline-flex w-fit items-center gap-3 rounded-2xl border border-ink/80 py-2 pr-2 pl-4 text-sm hover:bg-fog lg:mt-auto"
         >
-          Tingnan lahat ng spots
-          <span className="grid h-8 w-8 place-items-center rounded-xl bg-ink text-white" aria-hidden>→</span>
+          {t.home.seeAll}
+          <span className="grid h-8 w-8 place-items-center rounded-xl bg-ink text-white" aria-hidden>
+            →
+          </span>
         </Link>
       </div>
       <SampleTripsRail trips={sampleTrips} />
@@ -99,30 +96,19 @@ function SampleTrips() {
 }
 
 // Example plan to show the timing helper. Illustrative only, not live data.
-const DEMO_STOPS = [
-  { time: "5:30 AM", name: "Alis sa Manila", note: "Bago mag-traffic paakyat" },
-  { time: "8:00 AM", name: "Breakfast sa ridge", note: "Tanaw ang Taal" },
-  { time: "9:30 AM", name: "Mahogany Market", warn: "Siksikan 11AM–1PM tuwing weekend, kaya inagahan namin." },
-  { time: "11:00 AM", name: "Picnic Grove", note: "Kid-friendly, may parking" },
-  { time: "3:00 PM", name: "Uwi na", note: "Para hindi abutan ng Sunday exodus" },
-];
-
-function HowItWorks() {
+function HowItWorks({ lang }: { lang: Lang }) {
+  const t = getDict(lang);
   return (
     <section className="grid gap-10 px-3 py-6 sm:px-5 lg:grid-cols-2 lg:items-center">
       <div>
         <Reveal>
-          <span className="block w-fit rounded-full border border-ink/15 px-3 py-1 text-xs font-medium">Paano gumagana</span>
+          <span className="block w-fit rounded-full border border-ink/15 px-3 py-1 text-xs font-medium">{t.home.howPill}</span>
         </Reveal>
         <Reveal delay={100}>
-          <h2 className="mt-6 font-serif text-4xl leading-tight font-semibold">Hindi lang kung saan. Kung kailan.</h2>
+          <h2 className="mt-6 font-serif text-4xl leading-tight font-semibold">{t.home.howTitle}</h2>
         </Reveal>
         <ol className="mt-8 space-y-6">
-          {[
-            ["Piliin ang spots", "Cafes, viewpoints, kainan, pasalubong. I-filter by budget, parking, o kid-friendly."],
-            ["Kami ang mag-aayos", "Ino-order namin ang stops para iwas busy hours at hindi pabalik-balik."],
-            ["Alam mo kung kailan aalis", "May “umalis bago” at “umuwi bago” na oras, base sa traffic na alam ng mga taga-rito."],
-          ].map(([title, body], i) => (
+          {t.home.steps.map(([title, body], i) => (
             <Reveal as="li" key={title} delay={200 + i * 120} className="flex gap-4">
               <span className="font-serif text-2xl text-moss">{i + 1}</span>
               <div>
@@ -136,11 +122,11 @@ function HowItWorks() {
 
       <Reveal as="figure" variant="zoom" className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5 sm:p-8">
         <figcaption className="flex items-baseline justify-between">
-          <span className="font-serif text-xl font-semibold">Sabado, barkada trip</span>
-          <span className="text-xs text-moss">Halimbawa</span>
+          <span className="font-serif text-xl font-semibold">{t.home.demoTitle}</span>
+          <span className="text-xs text-moss">{t.home.demoBadge}</span>
         </figcaption>
         <ol className="mt-6 border-l border-mist">
-          {DEMO_STOPS.map((s, i) => (
+          {t.home.demoStops.map((s, i) => (
             <Reveal as="li" key={s.name} delay={250 + i * 140} className="relative pb-5 pl-6 last:pb-0">
               <span
                 className={`absolute top-1.5 -left-[5px] h-2.5 w-2.5 rounded-full ${s.warn ? "bg-busy" : "bg-pine"}`}
@@ -161,11 +147,20 @@ function HowItWorks() {
   );
 }
 
-function Footer() {
+function Footer({ lang }: { lang: Lang }) {
+  const t = getDict(lang);
   return (
     <footer className="flex flex-col gap-3 border-t border-ink/10 px-3 py-8 text-sm text-moss sm:flex-row sm:items-center sm:justify-between sm:px-5">
-      <Logo />
-      <p>Gawa ng isang lokal na kabisado ang traffic paakyat.</p>
+      <Logo lang={lang} />
+      <div className="space-y-1 sm:text-right">
+        <p>{t.home.footerLine}</p>
+        <p className="text-xs">
+          {t.home.footerCredit}{" "}
+          <a href="https://www.openstreetmap.org/copyright" className="underline underline-offset-2 hover:text-ink">
+            OpenStreetMap contributors
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }

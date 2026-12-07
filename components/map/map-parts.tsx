@@ -24,6 +24,10 @@ export const pin = (n: number, active: boolean) =>
 export const dot = () =>
   L.divIcon({ className: "", html: `<span class="ahon-dot"></span>`, iconSize: [14, 14], iconAnchor: [7, 7], popupAnchor: [0, -8] });
 
+/** ATM / bank marker: a small peso tag, distinct from place pins. */
+export const atmIcon = () =>
+  L.divIcon({ className: "", html: `<span class="ahon-atm">₱</span>`, iconSize: [22, 22], iconAnchor: [11, 11], tooltipAnchor: [0, -11] });
+
 /** Zooms to show every point whenever the set of points changes. */
 export function FitToPoints({ points }: { points: [number, number][] }) {
   const map = useMap();

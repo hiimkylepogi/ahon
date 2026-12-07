@@ -2,9 +2,11 @@
 
 import dynamic from "next/dynamic";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useI18n } from "@/components/i18n-provider";
 import { Reveal } from "@/components/reveal";
+import type { Atm } from "@/lib/atms";
 import { applyFilters, emptyFilters, filtersToQuery, hasFilters, pesos, PRICES, type Filters } from "@/lib/filters";
-import { PLACE_TYPES, type Place } from "@/lib/places";
+import { hasBusyData, PLACE_TYPES, type Place } from "@/lib/places";
 import { PlaceCard } from "./place-card";
 
 const PlaceMap = dynamic(() => import("./place-map"), {
@@ -12,12 +14,38 @@ const PlaceMap = dynamic(() => import("./place-map"), {
   loading: () => <div className="h-full w-full animate-pulse bg-mist" />,
 });
 
+const PAGE = 24;
+
 const toggle = <T,>(list: T[], item: T) => (list.includes(item) ? list.filter((x) => x !== item) : [...list, item]);
 
-export function Explorer({ places, initialFilters }: { places: Place[]; initialFilters: Filters }) {
+export function Explorer({ places, atms, initialFilters }: { places: Place[]; atms: Atm[]; initialFilters: Filters }) {
+  const { t } = useI18n();
   const [filters, setFilters] = useState(initialFilters);
+  const [limit, setLimit] = useState(PAGE);
+  const [showAtms, setShowAtms] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
-  const shown = useMemo(() => applyFilters(places, filters), [places, filters]);
+
+  // Places with busy hours first: they're the ones Ahon can actually plan around.
+  const matches = useMemo(
+    () => applyFilters(places, filters).sort((a, b) => Number(hasBusyData(b)) - Number(hasBusyData(a))),
+    [places, filters],
+  );
+  const shown = matches.slice(0, limit);
+
+  // Only offer filters for things the data actually has.
+  const has = useMemo(
+    () => ({
+      price: places.some((p) => p.price),
+      parking: places.some((p) => p.parking),
+      kids: places.some((p) => p.kidFriendly),
+    }),
+    [places],
+  );
+
+  const change = (next: Filters) => {
+    setFilters(next);
+    setLimit(PAGE);
+  };
 
   // Keep the URL in step with the filters, so the view can be shared or bookmarked.
   useEffect(() => {
@@ -34,70 +62,113 @@ export function Explorer({ places, initialFilters }: { places: Place[]; initialF
 
   return (
     <>
-      <Reveal delay={150} className="mt-8 flex flex-wrap items-center gap-2">
-        <Chip on={!filters.types.length} onClick={() => setFilters({ ...filters, types: [] })}>
-          Lahat <Count n={places.length} />
-        </Chip>
-        {PLACE_TYPES.map((t) => (
-          <Chip key={t.id} on={filters.types.includes(t.id)} onClick={() => setFilters({ ...filters, types: toggle(filters.types, t.id) })}>
-            {t.label} <Count n={countOf(t.id)} />
+      <Reveal delay={150} className="mt-8 space-y-3">
+        <label className="flex max-w-md items-center gap-2 rounded-full bg-white px-4 py-2.5 ring-1 ring-ink/10 focus-within:ring-pine">
+          <svg aria-hidden viewBox="0 0 16 16" className="h-4 w-4 shrink-0 fill-none stroke-current text-moss">
+            <circle cx="7" cy="7" r="4.5" strokeWidth="1.5" />
+            <path d="M10.5 10.5L14 14" strokeWidth="1.5" strokeLinecap="round" />
+          </svg>
+          <span className="sr-only">{t.explore.search}</span>
+          <input
+            type="search"
+            value={filters.q}
+            onChange={(e) => change({ ...filters, q: e.target.value })}
+            placeholder={t.explore.searchPlaceholder}
+            className="w-full bg-transparent text-sm outline-none placeholder:text-moss/70"
+          />
+        </label>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <Chip on={!filters.types.length} onClick={() => change({ ...filters, types: [] })}>
+            {t.explore.all} <Count n={places.length} />
           </Chip>
-        ))}
-        <span className="mx-1 hidden h-6 w-px bg-ink/10 sm:block" aria-hidden />
-        {PRICES.map((p) => (
-          <Chip
-            key={p}
-            on={filters.prices.includes(p)}
-            onClick={() => setFilters({ ...filters, prices: toggle(filters.prices, p) })}
-            label={`Presyo ${p.length} sa 3`}
-          >
-            {pesos(p)}
+          {PLACE_TYPES.map((type) => (
+            <Chip key={type} on={filters.types.includes(type)} onClick={() => change({ ...filters, types: toggle(filters.types, type) })}>
+              {t.types[type]} <Count n={countOf(type)} />
+            </Chip>
+          ))}
+          <span className="mx-1 hidden h-6 w-px bg-ink/10 sm:block" aria-hidden />
+          <Chip on={filters.noChains} onClick={() => change({ ...filters, noChains: !filters.noChains })}>
+            {t.explore.noChains}
           </Chip>
-        ))}
-        <Chip on={filters.parking} onClick={() => setFilters({ ...filters, parking: !filters.parking })}>
-          May parking
-        </Chip>
-        <Chip on={filters.kids} onClick={() => setFilters({ ...filters, kids: !filters.kids })}>
-          Kid-friendly
-        </Chip>
+          {has.price &&
+            PRICES.map((p) => (
+              <Chip
+                key={p}
+                on={filters.prices.includes(p)}
+                onClick={() => change({ ...filters, prices: toggle(filters.prices, p) })}
+                label={t.explore.priceLabel(p.length)}
+              >
+                {pesos(p)}
+              </Chip>
+            ))}
+          {has.parking && (
+            <Chip on={filters.parking} onClick={() => change({ ...filters, parking: !filters.parking })}>
+              {t.explore.parking}
+            </Chip>
+          )}
+          {has.kids && (
+            <Chip on={filters.kids} onClick={() => change({ ...filters, kids: !filters.kids })}>
+              {t.explore.kids}
+            </Chip>
+          )}
+        </div>
       </Reveal>
 
-      <p className="mt-6 flex items-center gap-3 text-sm text-moss" aria-live="polite">
-        {shown.length} lugar
+      <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-moss">
+        <p aria-live="polite">{t.explore.count(matches.length)}</p>
         {hasFilters(filters) && (
-          <button type="button" onClick={() => setFilters(emptyFilters)} className="underline underline-offset-4 hover:text-ink">
-            I-reset ang filters
+          <button type="button" onClick={() => change(emptyFilters)} className="underline underline-offset-4 hover:text-ink">
+            {t.explore.reset}
           </button>
         )}
-      </p>
+        <label className="ml-auto inline-flex cursor-pointer items-center gap-2">
+          <input type="checkbox" checked={showAtms} onChange={(e) => setShowAtms(e.target.checked)} className="accent-pine" />
+          {t.explore.showAtms}
+        </label>
+      </div>
 
       <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)]">
         <div className="order-2 lg:order-1">
           {shown.length ? (
-            <ul className="grid gap-4 sm:grid-cols-2">
-              {shown.map((p, i) => (
-                <Reveal as="li" key={p.id} variant="zoom" delay={Math.min(i, 5) * 80}>
-                  <PlaceCard place={p} number={i + 1} active={p.id === activeId} onHover={setActiveId} />
-                </Reveal>
-              ))}
-            </ul>
+            <>
+              <ul className="grid gap-4 sm:grid-cols-2">
+                {shown.map((p, i) => (
+                  <Reveal as="li" key={p.id} variant="zoom" delay={(i % PAGE < 6 ? i % PAGE : 0) * 80}>
+                    <PlaceCard place={p} number={i + 1} active={p.id === activeId} onHover={setActiveId} />
+                  </Reveal>
+                ))}
+              </ul>
+              {matches.length > shown.length && (
+                <div className="mt-8 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setLimit((l) => l + PAGE)}
+                    className="rounded-full bg-ink px-6 py-3 text-sm font-medium text-white hover:bg-pine"
+                  >
+                    {t.explore.more(matches.length - shown.length)}
+                  </button>
+                </div>
+              )}
+            </>
           ) : (
             <div className="rounded-3xl bg-white px-6 py-16 text-center">
-              <p className="font-serif text-xl font-semibold">Walang tugma</p>
-              <p className="mt-2 text-sm text-moss">Subukang tanggalin ang ilang filter.</p>
+              <p className="font-serif text-xl font-semibold">{t.explore.emptyTitle}</p>
+              <p className="mt-2 text-sm text-moss">{t.explore.emptyBody}</p>
               <button
                 type="button"
-                onClick={() => setFilters(emptyFilters)}
+                onClick={() => change(emptyFilters)}
                 className="mt-6 rounded-full bg-ink px-5 py-2 text-sm font-medium text-white hover:bg-pine"
               >
-                I-reset ang filters
+                {t.explore.reset}
               </button>
             </div>
           )}
         </div>
 
         <div className="order-1 h-72 overflow-hidden rounded-3xl ring-1 ring-ink/5 lg:sticky lg:top-5 lg:order-2 lg:h-[calc(100dvh-2.5rem)]">
-          <PlaceMap places={shown} activeId={activeId} onHover={setActiveId} onSelect={select} />
+          {/* Map shows the cards on screen (numbers match), so it stays readable with hundreds of places. */}
+          <PlaceMap places={shown} atms={showAtms ? atms : []} activeId={activeId} onHover={setActiveId} onSelect={select} />
         </div>
       </div>
     </>

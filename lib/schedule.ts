@@ -4,21 +4,22 @@ import { formatTime } from "./time";
 // Builds a day timeline from ordered stops: arrival and leave times, plus warnings
 // when a stop lands in its busy hours or outside opening hours.
 
-export type TripDay = "sabado" | "linggo" | "weekday";
-export const TRIP_DAYS: { id: TripDay; label: string }[] = [
-  { id: "sabado", label: "Sabado" },
-  { id: "linggo", label: "Linggo" },
-  { id: "weekday", label: "Weekday" },
-];
+export const TRIP_DAYS = ["sabado", "linggo", "weekday"] as const; // labels: lib/i18n.ts
+export type TripDay = (typeof TRIP_DAYS)[number];
 export const isWeekend = (d: TripDay) => d !== "weekday";
 
 /** Drive between two stops. `estimated` means routing failed and this is a straight-line guess. */
 export type Leg = { minutes: number; km: number; estimated?: boolean };
 
-export type Warning = { kind: "busy" | "closed"; text: string };
+/** What's wrong with a stop's timing. Worded per language by `warning` in lib/i18n.ts. */
+export type Warning =
+  | { kind: "closed"; reason: "notOpenYet" | "alreadyClosed" | "closesEarly"; at: string }
+  | { kind: "busy"; window: TimeWindow; weekend: boolean };
 
 export type ScheduledStop = {
   place: Place;
+  stay: number; // minutes at this stop (the user's choice, or the place's default)
+  customStay: boolean;
   arrive: number; // minutes after midnight
   leave: number;
   legBefore?: Leg; // drive from the previous stop
@@ -45,33 +46,46 @@ const overlaps = (a0: number, a1: number, w: TimeWindow) => a0 < toMinutes(w.to)
 
 function warningsFor(place: Place, arrive: number, leave: number, day: TripDay): Warning[] {
   const out: Warning[] = [];
-  const open = toMinutes(place.hours.from);
-  const close = toMinutes(place.hours.to);
-  if (arrive < open) out.push({ kind: "closed", text: `Sarado pa pagdating mo. Bukas ng ${formatTime(place.hours.from)}.` });
-  else if (arrive >= close) out.push({ kind: "closed", text: `Sarado na pagdating mo. Hanggang ${formatTime(place.hours.to)} lang.` });
-  else if (leave > close) out.push({ kind: "closed", text: `Magsasara ng ${formatTime(place.hours.to)}, bitin ang oras mo dito.` });
+  const { hours } = place;
+  if (hours) {
+    const open = toMinutes(hours.from);
+    const close = toMinutes(hours.to);
+    if (arrive < open) out.push({ kind: "closed", reason: "notOpenYet", at: hours.from });
+    else if (arrive >= close) out.push({ kind: "closed", reason: "alreadyClosed", at: hours.to });
+    else if (leave > close) out.push({ kind: "closed", reason: "closesEarly", at: hours.to });
+  }
 
   const windows = isWeekend(day) ? place.busy.weekend : place.busy.weekday;
   for (const w of windows) {
-    if (overlaps(arrive, leave, w)) {
-      out.push({
-        kind: "busy",
-        text: `Siksikan dito ${formatTime(w.from)}–${formatTime(w.to)} tuwing ${isWeekend(day) ? "weekend" : "weekday"}.`,
-      });
-    }
+    if (overlaps(arrive, leave, w)) out.push({ kind: "busy", window: w, weekend: isWeekend(day) });
   }
   return out;
 }
 
-export function buildSchedule(stops: Place[], legs: (Leg | undefined)[], start: number, day: TripDay): ScheduledStop[] {
+/** How long you can set a stay to, in the planner's stepper. */
+export const STAY_STEP = 15;
+export const STAY_MIN = 15;
+export const STAY_MAX = 8 * 60;
+export const clampStay = (min: number) => Math.min(STAY_MAX, Math.max(STAY_MIN, Math.round(min / STAY_STEP) * STAY_STEP));
+
+/** `stays`: minutes per place id, chosen by the user. Places not in it use their default stay. */
+export function buildSchedule(
+  stops: Place[],
+  legs: (Leg | undefined)[],
+  start: number,
+  day: TripDay,
+  stays: Record<string, number> = {},
+): ScheduledStop[] {
   const out: ScheduledStop[] = [];
   let clock = start;
   stops.forEach((place, i) => {
     const legBefore = i > 0 ? legs[i - 1] : undefined;
     if (legBefore) clock += legBefore.minutes;
     const arrive = clock;
-    const leave = arrive + place.stayMinutes;
-    out.push({ place, arrive, leave, legBefore, warnings: warningsFor(place, arrive, leave, day) });
+    const customStay = place.id in stays;
+    const stay = customStay ? stays[place.id] : place.stayMinutes;
+    const leave = arrive + stay;
+    out.push({ place, stay, customStay, arrive, leave, legBefore, warnings: warningsFor(place, arrive, leave, day) });
     clock = leave;
   });
   return out;

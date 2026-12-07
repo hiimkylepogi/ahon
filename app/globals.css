@@ -93,6 +93,19 @@ body {
   box-shadow: 0 1px 4px rgb(0 0 0 / 0.2);
 }
 
+.ahon-atm {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: #fff;
+  border: 2px solid var(--color-lake);
+  color: var(--color-lake);
+  font: 700 12px/1 var(--font-geist-sans), sans-serif;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.2);
+}
+
 /* Mute the OpenStreetMap tiles so they sit with the fog palette. */
 .leaflet-tile-pane {
   filter: saturate(0.45) contrast(0.95) brightness(1.03);

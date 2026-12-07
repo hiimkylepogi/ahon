@@ -1,13 +1,12 @@
 import type { RidgeTone } from "@/components/ridge-art";
 
 // Ready-made trips for the home page; /plan?trip=<id> opens one in the planner.
-// Stops use sample place ids for now. TODO: coffee-crawl needs real cafes once docs/places.md is filled.
+// Titles and tags per language: `trips` in lib/i18n.ts.
+// Stops are place ids from docs/places-candidates.md. Check them when busy hours are added.
 export type SampleTrip = {
   id: string;
-  title: string;
   stops: string[]; // place ids, in order
   hours: number;
-  tag: string;
   photo?: string;
   tone: RidgeTone;
 };
@@ -15,34 +14,37 @@ export type SampleTrip = {
 export const sampleTrips: SampleTrip[] = [
   {
     id: "coffee-crawl",
-    title: "Coffee crawl sa ridge",
-    stops: ["museo-orlina", "peoples-park-in-the-sky", "mahogany-market"],
+    stops: ["cafe-breton", "16th-cent-koffie", "kapihan-ni-gunyong", "bag-of-beans-7797"],
     hours: 6,
-    tag: "Barkada",
     tone: "mist",
   },
   {
     id: "family-day",
-    title: "Family day, walang hassle",
-    stops: ["picnic-grove", "mahogany-market", "sky-ranch", "lourdes-parish"],
+    stops: ["picnic-grove", "mahogany-market", "sky-ranch", "zoori"],
     hours: 8,
-    tag: "Kid-friendly",
     tone: "lake",
   },
   {
     id: "sunrise-date",
-    title: "Sunrise date",
-    stops: ["peoples-park-in-the-sky", "museo-orlina", "puzzle-mansion"],
+    stops: ["people-s-park-in-the-sky", "museum-of-orlina-artist-on-glass", "puzzle-mansion-museum-bread-and-breakfast"],
     hours: 5,
-    tag: "Couples",
     tone: "dawn",
   },
   {
     id: "budget-trip",
-    title: "Tipid pero sulit",
-    stops: ["lourdes-parish", "picnic-grove", "mahogany-market", "peoples-park-in-the-sky"],
+    stops: ["japanese-friendship-garden", "picnic-grove", "mahogany-market", "people-s-park-in-the-sky"],
     hours: 7,
-    tag: "Budget",
     tone: "pine",
+  },
+  {
+    id: "visita-iglesia",
+    stops: [
+      "our-lady-of-lourdes-church-tagaytay",
+      "adoration-convent-of-divine-mercy-pink-sisters",
+      "santuario-di-padre-pio-capuchins",
+      "st-anne-s-shrine",
+    ],
+    hours: 3,
+    tone: "mist",
   },
 ];
