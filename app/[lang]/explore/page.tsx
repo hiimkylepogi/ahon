@@ -5,7 +5,7 @@ import { Explorer } from "@/components/explore/explorer";
 import { Reveal } from "@/components/reveal";
 import { SiteHeader } from "@/components/site-header";
 import { atms } from "@/lib/atms";
-import { parseFilters } from "@/lib/filters";
+import { filtersToQuery, parseFilters } from "@/lib/filters";
 import { getDict, isLang } from "@/lib/i18n";
 import { places } from "@/lib/places";
 
@@ -53,7 +53,10 @@ export default async function ExplorePage({ params, searchParams }: PageProps<"/
 }
 
 async function FilteredExplorer({ searchParams }: Pick<PageProps<"/[lang]/explore">, "searchParams">) {
-  return <Explorer places={places} atms={atms} initialFilters={parseFilters(await searchParams)} />;
+  const initialFilters = parseFilters(await searchParams);
+  // Next keeps a page you've left alive, so the Explorer would keep its old filters when a link
+  // (e.g. "Food" on the home page) brings you back with new ones. A new key starts it fresh.
+  return <Explorer key={filtersToQuery(initialFilters)} places={places} atms={atms} initialFilters={initialFilters} />;
 }
 
 function ExplorerSkeleton() {

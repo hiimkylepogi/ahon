@@ -1,8 +1,9 @@
 "use client";
 
 // The trip planner. Browser-only (loaded with ssr: false from planner-loader.tsx), so it can
-// read localStorage and the URL during its first render without hydration mismatches.
+// read localStorage during its first render without hydration mismatches.
 import dynamic from "next/dynamic";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useI18n } from "@/components/i18n-provider";
 import { matchesSearch } from "@/lib/filters";
@@ -98,8 +99,8 @@ function cleanPoint(raw: unknown): LatLng | undefined {
   return roundCoords({ lat, lng });
 }
 
-/** Saved trip, then URL on top: ?trip=<sample id>, ?add=<place id>, and the home page's ?from=&day=&with=. */
-function initialTrip(): Trip {
+/** The trip saved in this browser, or a new one. */
+function savedTrip(): Trip {
   let trip = DEFAULT_TRIP;
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? "null");
@@ -114,7 +115,11 @@ function initialTrip(): Trip {
   } catch {
     // ignore a corrupt or blocked localStorage
   }
-  const q = new URLSearchParams(window.location.search);
+  return trip;
+}
+
+/** A link into the planner, on top of the trip: ?trip=<sample id>, ?add=<place id>, and the home page's ?from=&day=&with=. */
+function applyLink(trip: Trip, q: URLSearchParams): Trip {
   const sample = sampleTrips.find((t) => t.id === q.get("trip"));
   if (sample) trip = { ...trip, stops: sample.stops };
   const add = q.get("add");
@@ -130,7 +135,16 @@ function initialTrip(): Trip {
 
 export default function Planner() {
   const { t } = useI18n();
-  const [trip, setTrip] = useState(initialTrip);
+  // Read the link from the router, not window.location: on an in-site link (a sample trip card) the
+  // planner renders before the address bar changes, so window.location still has the old page's URL.
+  const link = useSearchParams().toString();
+  const [trip, setTrip] = useState(() => applyLink(savedTrip(), new URLSearchParams(link)));
+  // Next keeps the planner alive after you leave it, so a later link lands on the same planner: apply it too.
+  const [seenLink, setSeenLink] = useState(link);
+  if (link !== seenLink) {
+    setSeenLink(link);
+    if (link) setTrip((t) => applyLink(t, new URLSearchParams(link)));
+  }
   const [activeId, setActiveId] = useState<string | null>(null);
   const [routeResult, setRouteResult] = useState<{ key: string; route: Route | null } | null>(null);
   const routeCache = useRef(new Map<string, Route>());
@@ -189,8 +203,8 @@ export default function Planner() {
 
   // The URL only seeds the trip; clear it so a refresh doesn't undo your edits.
   useEffect(() => {
-    if (window.location.search) window.history.replaceState(null, "", window.location.pathname);
-  }, []);
+    if (link) window.history.replaceState(null, "", window.location.pathname);
+  }, [link]);
 
   useEffect(() => {
     if (locate === "locating" && trip.from === "here" && !trip.here) requestLocation(DEFAULT_TRIP.from);
