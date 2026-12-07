@@ -35,7 +35,7 @@ export function SampleTripsRail({ trips }: { trips: SampleTrip[] }) {
               />
               <h3 className="mt-3 font-serif text-lg font-semibold leading-snug">{trip.title}</h3>
               <p className="mt-1 text-sm text-moss">
-                {trip.stops} stops · {trip.hours} oras · {trip.tag}
+                {trip.stops.length} stops · {trip.hours} oras · {trip.tag}
               </p>
               <p className="mt-3 inline-flex items-center gap-2 text-xs text-moss">
                 <span className="grid h-6 w-6 place-items-center rounded-full bg-pine font-serif text-[11px] text-white">A</span>
