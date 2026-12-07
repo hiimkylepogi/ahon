@@ -1,0 +1,72 @@
+"use client";
+
+import Link from "next/link";
+import { useRef } from "react";
+import type { SampleTrip } from "@/lib/sample-trips";
+import { Photo } from "./photo";
+import { Reveal } from "./reveal";
+
+// Staggered heights give the rail its rhythm (tall, short, medium…).
+const SHAPES = [
+  { img: "h-64", offset: "sm:mt-0" },
+  { img: "h-48", offset: "sm:mt-24" },
+  { img: "h-56", offset: "sm:mt-12" },
+  { img: "h-52", offset: "sm:mt-20" },
+];
+
+export function SampleTripsRail({ trips }: { trips: SampleTrip[] }) {
+  const rail = useRef<HTMLUListElement>(null);
+
+  const scroll = (dir: 1 | -1) =>
+    rail.current?.scrollBy({ left: dir * (rail.current.clientWidth * 0.6), behavior: "smooth" });
+
+  return (
+    <div className="min-w-0">
+      <ul ref={rail} className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto pb-2">
+        {trips.map((trip, i) => (
+          <Reveal as="li" key={trip.id} variant="zoom" delay={150 + i * 120} className={`w-56 shrink-0 snap-start sm:w-60 ${SHAPES[i % SHAPES.length].offset}`}>
+            <Link href={`/plan?trip=${trip.id}`} className="group block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine">
+              <Photo
+                src={trip.photo}
+                alt={trip.title}
+                tone={trip.tone}
+                sizes="240px"
+                className={`${SHAPES[i % SHAPES.length].img} rounded-2xl transition duration-500 group-hover:scale-[1.02]`}
+              />
+              <h3 className="mt-3 font-serif text-lg font-semibold leading-snug">{trip.title}</h3>
+              <p className="mt-1 text-sm text-moss">
+                {trip.stops} stops · {trip.hours} oras · {trip.tag}
+              </p>
+              <p className="mt-3 inline-flex items-center gap-2 text-xs text-moss">
+                <span className="grid h-6 w-6 place-items-center rounded-full bg-pine font-serif text-[11px] text-white">A</span>
+                Local pick
+              </p>
+            </Link>
+          </Reveal>
+        ))}
+      </ul>
+
+      <div className="mt-6 flex justify-end gap-2">
+        <RailButton label="Nakaraan" onClick={() => scroll(-1)} flip />
+        <RailButton label="Susunod" onClick={() => scroll(1)} solid />
+      </div>
+    </div>
+  );
+}
+
+function RailButton({ label, onClick, flip, solid }: { label: string; onClick: () => void; flip?: boolean; solid?: boolean }) {
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      onClick={onClick}
+      className={`grid h-11 w-11 place-items-center rounded-xl transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine ${
+        solid ? "bg-ink text-white hover:bg-pine" : "bg-mist text-ink hover:bg-white"
+      }`}
+    >
+      <svg aria-hidden viewBox="0 0 16 16" className={`h-4 w-4 fill-none stroke-current ${flip ? "rotate-180" : ""}`}>
+        <path d="M3 8h10M9 4l4 4-4 4" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </button>
+  );
+}
