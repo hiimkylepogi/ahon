@@ -27,8 +27,9 @@ import {
   estimateLeg,
   formatDuration,
   formatMinutes,
-  isWeekend,
+  legTime,
   toMinutes,
+  withTraffic,
   TRIP_DAYS,
   type TripDay,
 } from "@/lib/schedule";
@@ -226,11 +227,15 @@ export default function Planner() {
   const routeLoading = stops.length > 1 && !current;
   const legs = stops.slice(1).map((s, i) => current?.route?.legs[i] ?? estimateLeg(stops[i].coords, s.coords));
   const approach = origin && first ? (approachRoute?.legs[0] ?? estimateLeg(origin, first.coords)) : undefined;
-  const homeLeg = origin && last ? (homeRoute?.legs[0] ?? estimateLeg(last.coords, origin)) : undefined;
+  const homeRaw = origin && last ? (homeRoute?.legs[0] ?? estimateLeg(last.coords, origin)) : undefined;
   const legsLoading = (!!approachKey && approachRoute === undefined) || (!!homeKey && homeRoute === undefined);
   const schedule = buildSchedule(stops, legs, toMinutes(trip.start), trip.day, trip.stays, approach);
-  const homeAt = homeLeg && schedule.length ? schedule.at(-1)!.leave + homeLeg.minutes : null;
+  // The schedule adds chokepoint traffic to every drive from the time you set off; the drive home is added here.
+  const driveIn = origin ? schedule[0]?.legBefore : undefined;
+  const homeLeg = homeRaw && schedule.length ? withTraffic(homeRaw, schedule.at(-1)!.leave, trip.day, "out") : undefined;
+  const homeAt = homeLeg ? schedule.at(-1)!.leave + legTime(homeLeg) : null;
   const nearby = !!approach && approach.km < 25; // a few minutes across town: no traffic note, keep the start in view
+  const slowSpots = [...schedule.flatMap((s) => s.legBefore?.traffic ?? []), ...(homeLeg?.traffic ?? [])];
   const mapOrigin: MapOrigin | null = origin
     ? {
         point: origin,
@@ -240,7 +245,7 @@ export default function Planner() {
         nearby,
       }
     : null;
-  const driveMinutes = legs.reduce((sum, l) => sum + l.minutes, 0);
+  const driveMinutes = schedule.slice(1).reduce((sum, s) => sum + (s.legBefore ? legTime(s.legBefore) : 0), 0);
   const warnings = schedule.reduce((n, s) => n + s.warnings.length, 0);
 
   const update = (patch: Partial<Trip>) => setTrip((t) => ({ ...t, ...patch }));
@@ -345,7 +350,7 @@ export default function Planner() {
             {stops.length > 0 && (
               <p className="text-sm text-moss" aria-live="polite">
                 {t.plan.stops(stops.length)} · {formatMinutes(schedule[0].arrive)}–{formatMinutes(schedule.at(-1)!.leave)}
-                {approach && ` · ${t.plan.driveIn(formatDuration(approach.minutes))}`}
+                {driveIn && ` · ${t.plan.driveIn(formatDuration(legTime(driveIn)))}`}
                 {stops.length > 1 && ` · ${t.plan.drive(formatDuration(driveMinutes))}`}
                 {homeAt !== null && ` · ${t.plan.homeBy(formatMinutes(homeAt))}`}
                 {(routeLoading || legsLoading) && ` · ${t.plan.loadingRoute}`}
@@ -374,7 +379,11 @@ export default function Planner() {
                     {t.plan.leaveFrom(originLabel)}
                   </p>
                   {/* the traffic note only matters for the long drive up, not a few minutes across town */}
-                  {(far || !nearby) && <p className="mt-0.5 text-xs text-moss">{far ? t.plan.far : t.plan.clearRoads(isWeekend(trip.day))}</p>}
+                  {far ? (
+                    <p className="mt-0.5 text-xs text-moss">{t.plan.far}</p>
+                  ) : (
+                    !nearby && !driveIn?.traffic?.length && <p className="mt-0.5 text-xs text-moss">{t.plan.noKnownTraffic}</p>
+                  )}
                 </div>
               </div>
             )}
@@ -400,7 +409,7 @@ export default function Planner() {
                       <span aria-hidden className="h-3 w-3 shrink-0 rounded-full border-2 border-white bg-ink ring-2 ring-ink" />
                       {t.plan.backTo(originLabel)}
                     </p>
-                    {!far && !nearby && <p className="mt-0.5 text-xs text-moss">{t.plan.clearRoadsHome(isWeekend(trip.day))}</p>}
+                    {!far && !nearby && !homeLeg.traffic?.length && <p className="mt-0.5 text-xs text-moss">{t.plan.noKnownTraffic}</p>}
                   </div>
                 </div>
               </>
@@ -432,6 +441,7 @@ export default function Planner() {
           stops={stops}
           others={picks}
           origin={mapOrigin}
+          slowSpots={slowSpots}
           route={current?.route ?? null}
           activeId={activeId}
           onHover={setActiveId}

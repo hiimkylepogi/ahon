@@ -36,13 +36,6 @@ export type Place = {
   osmId?: string; // e.g. "node/123", for the OSM credit link
 };
 
-export type Chokepoint = {
-  name: string; // road or spot, e.g. "Sta. Rosa–Tagaytay Road"
-  direction: "going up" | "going down" | "both";
-  bad: { days: "weekday" | "weekend" | "sunday" | "daily"; window: TimeWindow }[];
-  tip?: string;
-};
-
 /** In display order. Labels per language: `types` in lib/i18n.ts. */
 export const PLACE_TYPES: PlaceType[] = ["cafe", "viewpoint", "food", "attraction", "church", "pasalubong"];
 
@@ -108,4 +101,3 @@ export const hasBusyData = (p: Place) => p.busy.weekday.length > 0 || p.busy.wee
 
 export const OSM_FETCHED = osm.fetched;
 
-export const chokepoints: Chokepoint[] = [];

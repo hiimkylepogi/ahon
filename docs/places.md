@@ -22,6 +22,27 @@ Free-license photos from **Wikimedia Commons** (never Google Maps or business ph
 
 ## Traffic chokepoints and bad times
 
-| Road / spot | Direction | When it's bad | Tip |
+The planner adds these delays to any drive that passes the spot during a slow window (`lib/traffic.ts`).
+"Up" is the drive in to Tagaytay, "down" the drive home, "any" every drive (also between stops).
+
+**Starting estimates, not measured.** The spots are well-known bottlenecks on the routes the planner uses
+(Aguinaldo Hwy from Manila/Imus, Sta. Rosa–Tagaytay Rd from Laguna), but the windows and minutes are guesses.
+Kyle: correct them from experience, add the ones you know (e.g. Talisay road from Batangas), and edit `lib/traffic.ts` to match.
+The site labels these delays "(tantya)" until then.
+
+| Road / spot | Direction | Slow when | Extra |
 |---|---|---|---|
-|  |  |  |  |
+| Aguinaldo Hwy, Imus | any | weekdays 6:30–9AM / 5–8PM | +10 / +15 mins |
+|  | down | Sun 3–9PM · Sat 3–8PM | +15 / +10 mins |
+|  | up | weekends 7–11AM | +10 mins |
+| Aguinaldo Hwy, Dasmariñas (Pala-pala to Salitran) | any | weekdays 6:30–9AM / 5–8PM | +15 / +20 mins |
+|  | down | Sun 2–9PM · Sat 3–8PM | +25 / +15 mins |
+|  | up | weekends 7–11AM | +20 mins |
+| Aguinaldo Hwy, Silang (bayan) | any | weekdays 7–9AM / 5–7PM | +10 mins |
+|  | down | Sun 2–8PM · Sat 3–8PM | +20 / +10 mins |
+|  | up | weekends 7–11AM | +15 mins |
+| Sta. Rosa–Tagaytay Rd, Sta. Rosa (Paseo/Nuvali) | any | weekdays 5–8PM | +15 mins |
+|  | down | Sun 2–8PM · Sat 3–8PM | +20 / +10 mins |
+|  | up | weekends 8–11AM | +15 mins |
+| Rotonda / Olivarez, Tagaytay | any | weekends 10AM–7PM · weekdays 5–7PM | +10 / +5 mins |
+| Tagaytay–Nasugbu Hwy, Sky Ranch | any | weekends 10AM–6PM | +10 mins |

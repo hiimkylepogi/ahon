@@ -3,7 +3,9 @@
 // Browser-only (Leaflet): loaded with next/dynamic from planner.tsx.
 import { Marker, Polyline, Popup, Tooltip } from "react-leaflet";
 import { useI18n } from "@/components/i18n-provider";
-import { BaseMap, dot, FitToPoints, pin, startIcon } from "@/components/map/map-parts";
+import { BaseMap, dot, FitToPoints, pin, startIcon, trafficIcon } from "@/components/map/map-parts";
+import { formatDuration } from "@/lib/schedule";
+import { chokepointById, type Delay } from "@/lib/traffic";
 import type { LatLng } from "@/lib/origins";
 import type { Place } from "@/lib/places";
 import type { Route } from "@/lib/route";
@@ -22,6 +24,7 @@ export default function TripMap({
   stops,
   others,
   origin,
+  slowSpots,
   route,
   activeId,
   onHover,
@@ -31,6 +34,7 @@ export default function TripMap({
   stops: Place[];
   others: Place[];
   origin: MapOrigin | null;
+  slowSpots: Delay[]; // chokepoint traffic on this trip's drives
   route: Route | null; // null while loading or when routing failed
   activeId: string | null;
   onHover: (id: string | null) => void;
@@ -78,6 +82,21 @@ export default function TripMap({
           <Tooltip direction="top">{origin.label}</Tooltip>
         </Marker>
       )}
+
+      {/* One marker per slow spot, even when both the drive in and the drive home pass it. */}
+      {[...new Map(slowSpots.map((d) => [d.id, d])).values()].map((d) => {
+        const p = chokepointById.get(d.id)?.points[0];
+        const extra = slowSpots.filter((s) => s.id === d.id).map((s) => `+${formatDuration(s.minutes)}`);
+        return (
+          p && (
+            <Marker key={d.id} position={[p.lat, p.lng]} icon={trafficIcon()} zIndexOffset={800} title={d.name}>
+              <Tooltip direction="top">
+                {d.name} {extra.join(", ")}
+              </Tooltip>
+            </Marker>
+          )
+        );
+      })}
 
       {others.map((p) => (
         <Marker key={p.id} position={[p.coords.lat, p.coords.lng]} icon={dot()} title={p.name}>

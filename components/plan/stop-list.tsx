@@ -19,6 +19,7 @@ import {
   STAY_MAX,
   STAY_MIN,
   STAY_STEP,
+  legTime,
   type Leg,
   type ScheduledStop,
   type Warning,
@@ -186,17 +187,26 @@ function SortableStop({
   );
 }
 
-/** The drive between two rows of the timeline: "13 mins drive · 6.7 km". */
+/** The drive between two rows of the timeline: "13 mins drive · 6.7 km", plus any chokepoint traffic on it. */
 export function LegLine({ leg }: { leg: Leg }) {
   const { t } = useI18n();
+  const traffic = leg.traffic ?? [];
   return (
-    <p className="flex items-center gap-2 py-1 pl-[5.25rem] text-xs text-moss">
-      <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5 fill-none stroke-current">
-        <path d="M2.5 10.5V8l1.5-3.5h8L13.5 8v2.5M2.5 10.5h11M4.5 12.5v-2M11.5 12.5v-2" strokeWidth="1.3" strokeLinejoin="round" />
-      </svg>
-      {t.plan.leg(formatDuration(leg.minutes), leg.km.toFixed(1))}
-      {leg.estimated && <span className="opacity-70">{t.plan.estimated}</span>}
-    </p>
+    <div className="py-1 pl-[5.25rem] text-xs">
+      <p className="flex items-center gap-2 text-moss">
+        <svg aria-hidden viewBox="0 0 16 16" className="h-3.5 w-3.5 shrink-0 fill-none stroke-current">
+          <path d="M2.5 10.5V8l1.5-3.5h8L13.5 8v2.5M2.5 10.5h11M4.5 12.5v-2M11.5 12.5v-2" strokeWidth="1.3" strokeLinejoin="round" />
+        </svg>
+        {t.plan.leg(formatDuration(legTime(leg)), leg.km.toFixed(1))}
+        {leg.estimated && <span className="opacity-70">{t.plan.estimated}</span>}
+      </p>
+      {traffic.length > 0 && (
+        <p className="mt-0.5 ml-[1.375rem] text-busy">
+          {t.plan.trafficLabel} {traffic.map((d) => t.plan.trafficAt(d.name, formatDuration(d.minutes))).join(" · ")}{" "}
+          <span className="opacity-70">({t.plan.trafficNote})</span>
+        </p>
+      )}
+    </div>
   );
 }
 
