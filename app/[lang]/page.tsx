@@ -13,6 +13,8 @@ import { sampleTrips } from "@/lib/sample-trips";
 // Sample trips without their own photo borrow one from their first stop that has one,
 // skipping photos an earlier card already uses so the rail doesn't repeat itself.
 const placeById = new Map(places.map((p) => [p.id, p]));
+// How many places each type has, for the hero's type list (same numbers as the Explore filter chips).
+const typeCounts = Object.fromEntries(PLACE_TYPES.map((type) => [type, places.filter((p) => p.type === type).length]));
 const usedPhotos = new Set(sampleTrips.map((t) => t.photo).filter(Boolean));
 const tripsWithPhotos = sampleTrips.map((trip) => {
   if (trip.photo) return trip;
@@ -60,11 +62,8 @@ function Hero({ lang }: { lang: Lang }) {
             <ul className="space-y-1.5 text-sm text-white/90">
               {PLACE_TYPES.map((type) => (
                 <li key={type}>
-                  <Link href={localePath(lang, `/explore?type=${type}`)} className="flex justify-between hover:text-white">
-                    {t.types[type]}{" "}
-                    <span aria-hidden className="text-white/50">
-                      →
-                    </span>
+                  <Link href={localePath(lang, `/explore?type=${type}`)} className="group flex justify-between hover:text-white">
+                    {t.types[type]} <span className="text-white/60 tabular-nums group-hover:text-white">{typeCounts[type]}</span>
                   </Link>
                 </li>
               ))}
