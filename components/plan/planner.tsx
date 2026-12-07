@@ -136,12 +136,13 @@ export default function Planner() {
   };
 
   return (
-    <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <div className="order-2 space-y-8 lg:order-1">
         {/* Trip settings */}
         <div className="flex flex-wrap items-end gap-3">
           <Field label={t.plan.day}>
             <select
+              name="day"
               value={trip.day}
               onChange={(e) => update({ day: e.target.value as TripDay })}
               className="w-full cursor-pointer bg-transparent text-sm font-medium outline-none"
@@ -156,6 +157,7 @@ export default function Planner() {
           <Field label={t.plan.arrival}>
             <input
               type="time"
+              name="start"
               value={trip.start}
               step={900}
               onChange={(e) => e.target.value && update({ start: e.target.value })}

@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Photo } from "@/components/photo";
+import { HeroBackground, HeroNextPreview, HeroSlides } from "@/components/hero-slides";
 import { Reveal } from "@/components/reveal";
 import { SampleTripsRail } from "@/components/sample-trips-rail";
 import { Logo, SiteHeader } from "@/components/site-header";
 import { TripStarter } from "@/components/trip-starter";
 import { getDict, isLang, localePath, type Lang } from "@/lib/i18n";
-import { photos } from "@/lib/photos";
+import { heroSlides, homePhotoCredits } from "@/lib/photos";
 import { PLACE_TYPES, places } from "@/lib/places";
 import { sampleTrips } from "@/lib/sample-trips";
 
@@ -39,41 +39,48 @@ function Hero({ lang }: { lang: Lang }) {
   const t = getDict(lang);
   return (
     <section className="relative isolate flex min-h-[640px] flex-col overflow-hidden rounded-3xl sm:min-h-[720px]">
-      <Photo src={photos.hero?.src} alt={t.home.heroAlt} tone="mist" sizes="100vw" priority className="absolute! inset-0 -z-10" />
-      {/* keeps white text readable over a bright sky */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/60 via-ink/25 to-transparent" />
-      <div className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-ink/40 to-transparent" />
-      <div className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-ink/50 to-transparent" />
+      <HeroSlides slides={heroSlides.map((s) => ({ src: s.src, alt: s.alt[lang] }))}>
+        <HeroBackground />
+        {/* keeps white text readable over a bright sky */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/60 via-ink/25 to-transparent" />
+        <div className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-ink/40 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-ink/50 to-transparent" />
 
-      <SiteHeader lang={lang} light className="px-6 pt-6 sm:px-10" />
+        <SiteHeader lang={lang} light className="px-6 pt-6 sm:px-10" />
 
-      <div className="flex flex-1 flex-col justify-center px-6 py-12 sm:px-10">
-        <h1 className="animate-lift max-w-3xl font-serif text-5xl leading-[1.02] font-semibold text-white sm:text-7xl">
-          {t.home.heroTitle}
-        </h1>
-        <p className="animate-lift mt-6 max-w-md text-lg text-white/90 [animation-delay:150ms]">{t.home.heroBody}</p>
-      </div>
+        <div className="flex flex-1 flex-col justify-center py-12 pr-12 pl-6 sm:px-10">
+          <h1 className="animate-lift max-w-3xl font-serif text-5xl leading-[1.02] font-semibold text-white sm:text-7xl">
+            {t.home.heroTitle}
+          </h1>
+          <p className="animate-lift mt-6 max-w-md text-lg text-white/90 [animation-delay:150ms]">{t.home.heroBody}</p>
+        </div>
 
-      <div className="flex items-end justify-between gap-6 px-6 pb-6 sm:px-10">
-        <Reveal delay={300} className="hidden w-48 md:block">
-          <ul className="space-y-1.5 text-sm text-white/90">
-            {PLACE_TYPES.map((type) => (
-              <li key={type}>
-                <Link href={localePath(lang, `/explore?type=${type}`)} className="flex justify-between hover:text-white">
-                  {t.types[type]} <span aria-hidden className="text-white/50">→</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+        <div className="flex items-end justify-between gap-6 px-6 pb-6 sm:px-10">
+          <Reveal delay={300} className="hidden w-48 md:block">
+            <ul className="space-y-1.5 text-sm text-white/90">
+              {PLACE_TYPES.map((type) => (
+                <li key={type}>
+                  <Link href={localePath(lang, `/explore?type=${type}`)} className="flex justify-between hover:text-white">
+                    {t.types[type]}{" "}
+                    <span aria-hidden className="text-white/50">
+                      →
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+          {heroSlides.length > 1 && (
+            <Reveal variant="zoom" delay={450} className="ml-auto hidden w-64 sm:block">
+              <HeroNextPreview className="h-36" />
+            </Reveal>
+          )}
+        </div>
+
+        <Reveal delay={600} className="px-3 pb-3 sm:px-5 sm:pb-5">
+          <TripStarter lang={lang} />
         </Reveal>
-        <Reveal as="figure" variant="zoom" delay={450} className="ml-auto hidden w-64 overflow-hidden rounded-2xl ring-1 ring-white/30 sm:block">
-          <Photo src={photos.heroInset?.src} alt={t.home.insetAlt} tone="lake" sizes="256px" className="h-36" />
-        </Reveal>
-      </div>
-
-      <Reveal delay={600} className="px-3 pb-3 sm:px-5 sm:pb-5">
-        <TripStarter lang={lang} />
-      </Reveal>
+      </HeroSlides>
     </section>
   );
 }
@@ -140,10 +147,7 @@ function HowItWorks({ lang }: { lang: Lang }) {
         <ol className="mt-6 border-l border-mist">
           {t.home.demoStops.map((s, i) => (
             <Reveal as="li" key={s.name} delay={250 + i * 140} className="relative pb-5 pl-6 last:pb-0">
-              <span
-                className={`absolute top-1.5 -left-[5px] h-2.5 w-2.5 rounded-full ${s.warn ? "bg-busy" : "bg-pine"}`}
-                aria-hidden
-              />
+              <span className={`absolute top-1.5 -left-[5px] h-2.5 w-2.5 rounded-full ${s.warn ? "bg-busy" : "bg-pine"}`} aria-hidden />
               <p className="text-xs text-moss tabular-nums">{s.time}</p>
               <p className="font-medium">{s.name}</p>
               {s.warn ? (
@@ -159,8 +163,6 @@ function HowItWorks({ lang }: { lang: Lang }) {
   );
 }
 
-const heroCredits = [photos.hero?.credit, photos.heroInset?.credit].filter((c) => c !== undefined);
-
 function Footer({ lang }: { lang: Lang }) {
   const t = getDict(lang);
   return (
@@ -175,10 +177,10 @@ function Footer({ lang }: { lang: Lang }) {
           </a>
         </p>
         {/* The hero photos have no room for an on-photo credit, so they're credited here. */}
-        {heroCredits.length > 0 && (
+        {homePhotoCredits.length > 0 && (
           <p className="text-xs">
             {t.home.photosCredit}{" "}
-            {heroCredits.map((c, i) => (
+            {homePhotoCredits.map((c, i) => (
               <span key={c.url}>
                 {i > 0 && ", "}
                 <a href={c.url} className="underline underline-offset-2 hover:text-ink">

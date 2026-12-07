@@ -2,15 +2,33 @@ import Link from "next/link";
 import { getDict, localePath, type Lang } from "@/lib/i18n";
 import { LangSwitch } from "./lang-switch";
 
+/** The Ahon mark ("Pataas"): layered ridges that read as an up arrow (ahon = go up), with a sunrise.
+ *  Ridges follow the text color; the sun is always ember. Same drawing as app/icon.svg and public/brand/. */
+export function AhonMark({ className = "" }: { className?: string }) {
+  return (
+    <svg aria-hidden viewBox="0 0 32 32" className={className}>
+      <path d="M4 25 L16 11 L28 25" fill="none" stroke="currentColor" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+      <path
+        d="M10 26.5 L16 19.5 L22 26.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        opacity=".5"
+      />
+      <circle cx="24.5" cy="7" r="2.6" className="fill-ember" />
+    </svg>
+  );
+}
+
 export function Logo({ lang, light }: { lang: Lang; light?: boolean }) {
   return (
     <Link
       href={localePath(lang, "/")}
-      className={`flex items-center gap-2 text-sm font-semibold tracking-wide ${light ? "text-white" : "text-ink"}`}
+      className={`flex items-center gap-2 text-[15px] font-bold tracking-[0.12em] ${light ? "text-white" : "text-ink"}`}
     >
-      <svg aria-hidden viewBox="0 0 20 20" className="h-4 w-4 fill-current">
-        <path d="M1 17 L8 6 L11 10 L13.5 7 L19 17 Z" />
-      </svg>
+      <AhonMark className="h-6 w-6" />
       AHON
     </Link>
   );
@@ -27,9 +45,6 @@ export function SiteHeader({ lang, light, className = "" }: { lang: Lang; light?
       <nav className="flex items-center gap-4 text-sm sm:gap-6">
         <Link href={localePath(lang, "/explore")} className={`hidden sm:inline ${link}`}>
           {t.nav.explore}
-        </Link>
-        <Link href={localePath(lang, "/about")} className={`hidden sm:inline ${link}`}>
-          {t.nav.about}
         </Link>
         <LangSwitch className={light ? "text-white" : "text-ink"} />
         <Link href={localePath(lang, "/plan")} className={`rounded-full px-4 py-2 font-medium ${cta}`}>

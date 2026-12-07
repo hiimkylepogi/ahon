@@ -33,6 +33,7 @@ export function PlacePicker({
         <span className="sr-only">{t.plan.searchLabel}</span>
         <input
           type="search"
+          name="q"
           value={query}
           onChange={(e) => onQuery(e.target.value)}
           placeholder={t.plan.searchPlaceholder}

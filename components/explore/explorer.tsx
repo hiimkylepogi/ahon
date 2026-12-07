@@ -74,6 +74,7 @@ export function Explorer({ places, atms, initialFilters }: { places: Place[]; at
           <span className="sr-only">{t.explore.search}</span>
           <input
             type="search"
+            name="q"
             value={filters.q}
             onChange={(e) => change({ ...filters, q: e.target.value })}
             placeholder={t.explore.searchPlaceholder}
@@ -126,16 +127,16 @@ export function Explorer({ places, atms, initialFilters }: { places: Place[]; at
           </button>
         )}
         <label className="ml-auto inline-flex cursor-pointer items-center gap-2">
-          <input type="checkbox" checked={showAtms} onChange={(e) => setShowAtms(e.target.checked)} className="accent-pine" />
+          <input type="checkbox" name="atms" checked={showAtms} onChange={(e) => setShowAtms(e.target.checked)} className="accent-pine" />
           {t.explore.showAtms}
         </label>
       </div>
 
-      <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)]">
+      <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)]">
         <div className="order-2 lg:order-1">
           {shown.length ? (
             <>
-              <ul className="grid gap-4 sm:grid-cols-2">
+              <ul className="grid grid-cols-[minmax(0,1fr)] gap-4 sm:grid-cols-2">
                 {shown.map((p, i) => (
                   <Reveal as="li" key={p.id} variant="zoom" delay={(i % PAGE < 6 ? i % PAGE : 0) * 80}>
                     <PlaceCard place={p} number={i + 1} active={p.id === activeId} onHover={setActiveId} />

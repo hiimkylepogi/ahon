@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Ahon mark "Pataas": ridges as an up arrow, ember sunrise. White, ember #c26a3d. -->
+  <path d="M4 25 L16 11 L28 25" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 26.5 L16 19.5 L22 26.5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+  <circle cx="24.5" cy="7" r="2.6" fill="#c26a3d"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Favicon: the Ahon mark on a light tile, so it shows on dark browser tabs too -->
+  <rect width="32" height="32" rx="7" fill="#eef1ec"/>
+  <g transform="translate(2.4 2.6) scale(.85)">
+    <path d="M4 25 L16 11 L28 25" fill="none" stroke="#16211c" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 26.5 L16 19.5 L22 26.5" fill="none" stroke="#16211c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+    <circle cx="24.5" cy="7" r="2.8" fill="#c26a3d"/>
+  </g>
+</svg>

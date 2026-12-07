@@ -24,7 +24,7 @@ const fil = {
     planTitle: "Planner — Ahon",
     planDescription: "Buuin ang Tagaytay day trip mo: piliin ang stops, ayusin ang order, at tingnan ang oras at ruta.",
   },
-  nav: { explore: "Explore", about: "Bakit Ahon", plan: "Mag-plan", switchTo: "EN", switchLabel: "Switch to English" },
+  nav: { explore: "Explore", plan: "Mag-plan", switchTo: "EN", switchLabel: "Switch to English" },
   types: {
     cafe: "Cafes",
     viewpoint: "Viewpoints",
@@ -51,8 +51,9 @@ const fil = {
   home: {
     heroTitle: "Ahon na sa Tagaytay, minus the traffic.",
     heroBody: "Piliin ang spots mo. Kami na bahala sa order, sa busy hours, at kung kailan ka dapat umalis.",
-    heroAlt: "Pagsikat ng araw sa Taal Lake, mula sa Tagaytay ridge",
-    insetAlt: "Bulkang Taal sa dapithapon, tanaw mula sa bangka",
+    slideLabel: (n: number, total: number) => `Larawan ${n} ng ${total}`,
+    nextLabel: "Susunod",
+    nextPhoto: (alt: string) => `Susunod na larawan: ${alt}`,
     samplesPill: "Sample trips",
     samplesTitle: "Ready-made na, i-tweak mo na lang",
     samplesBody: "Mga trip na naka-order na para iwas peak hours. Buksan, tanggalin ang ayaw mo, idagdag ang gusto mo.",
@@ -176,7 +177,7 @@ const en: Dict = {
     planTitle: "Planner — Ahon",
     planDescription: "Build your Tagaytay day trip: pick your stops, set the order, and see the times and route.",
   },
-  nav: { explore: "Explore", about: "Why Ahon", plan: "Plan a trip", switchTo: "FIL", switchLabel: "Lumipat sa Taglish" },
+  nav: { explore: "Explore", plan: "Plan a trip", switchTo: "FIL", switchLabel: "Lumipat sa Taglish" },
   types: {
     cafe: "Cafés",
     viewpoint: "Viewpoints",
@@ -203,8 +204,9 @@ const en: Dict = {
   home: {
     heroTitle: "Go up to Tagaytay, minus the traffic.",
     heroBody: "Pick your spots. We'll handle the order, the busy hours, and when you should leave.",
-    heroAlt: "Sunrise over Taal Lake from the Tagaytay ridge",
-    insetAlt: "Taal Volcano at dusk, seen from a bangka",
+    slideLabel: (n, total) => `Photo ${n} of ${total}`,
+    nextLabel: "Next",
+    nextPhoto: (alt) => `Next photo: ${alt}`,
     samplesPill: "Sample trips",
     samplesTitle: "Ready-made trips, just tweak them",
     samplesBody: "Trips already ordered to avoid peak hours. Open one, drop what you don't want, add what you do.",
