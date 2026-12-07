@@ -93,6 +93,17 @@ body {
   box-shadow: 0 1px 4px rgb(0 0 0 / 0.2);
 }
 
+.ahon-start {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-ink);
+  border: 5px solid #fff;
+  outline: 2px solid var(--color-ink);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.25);
+}
+
 .ahon-atm {
   display: grid;
   place-items: center;

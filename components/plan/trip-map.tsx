@@ -3,13 +3,19 @@
 // Browser-only (Leaflet): loaded with next/dynamic from planner.tsx.
 import { Marker, Polyline, Popup, Tooltip } from "react-leaflet";
 import { useI18n } from "@/components/i18n-provider";
-import { BaseMap, dot, FitToPoints, pin } from "@/components/map/map-parts";
+import { BaseMap, dot, FitToPoints, pin, startIcon } from "@/components/map/map-parts";
+import type { LatLng } from "@/lib/origins";
 import type { Place } from "@/lib/places";
 import type { Route } from "@/lib/route";
+
+/** The starting point. `line` is the road in (null while loading or when routing failed). `nearby`: close enough
+ *  to keep in view; a start in Manila would shrink the Tagaytay stops to one dot, so the line just runs off the edge. */
+export type MapOrigin = { point: LatLng; label: string; line: [number, number][] | null; nearby: boolean };
 
 export default function TripMap({
   stops,
   others,
+  origin,
   route,
   activeId,
   onHover,
@@ -18,6 +24,7 @@ export default function TripMap({
 }: {
   stops: Place[];
   others: Place[];
+  origin: MapOrigin | null;
   route: Route | null; // null while loading or when routing failed
   activeId: string | null;
   onHover: (id: string | null) => void;
@@ -26,7 +33,10 @@ export default function TripMap({
 }) {
   const { t } = useI18n();
   const stopPoints = stops.map((p): [number, number] => [p.coords.lat, p.coords.lng]);
-  const fitTo = stops.length ? stopPoints : others.map((p): [number, number] => [p.coords.lat, p.coords.lng]);
+  const originPoint: [number, number] | null = origin ? [origin.point.lat, origin.point.lng] : null;
+  const fitTo = stops.length
+    ? [...(originPoint && origin?.nearby ? [originPoint] : []), ...stopPoints]
+    : others.map((p): [number, number] => [p.coords.lat, p.coords.lng]);
 
   return (
     <BaseMap>
@@ -40,6 +50,25 @@ export default function TripMap({
         ) : (
           <Polyline key="straight" positions={stopPoints} pathOptions={{ color: "#5b7263", weight: 3, opacity: 0.7, dashArray: "6 8" }} />
         ))}
+
+      {/* The drive in from the starting point, lighter than the route between stops. */}
+      {origin &&
+        originPoint &&
+        stops.length > 0 &&
+        (origin.line ? (
+          <Polyline key="in-road" positions={origin.line} pathOptions={{ color: "#5b7263", weight: 4, opacity: 0.6 }} />
+        ) : (
+          <Polyline
+            key="in-straight"
+            positions={[originPoint, stopPoints[0]]}
+            pathOptions={{ color: "#5b7263", weight: 3, opacity: 0.6, dashArray: "6 8" }}
+          />
+        ))}
+      {origin && originPoint && (
+        <Marker position={originPoint} icon={startIcon()} zIndexOffset={900} title={origin.label}>
+          <Tooltip direction="top">{origin.label}</Tooltip>
+        </Marker>
+      )}
 
       {others.map((p) => (
         <Marker key={p.id} position={[p.coords.lat, p.coords.lng]} icon={dot()} title={p.name}>

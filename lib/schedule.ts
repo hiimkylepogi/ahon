@@ -1,3 +1,4 @@
+import { distanceKm, type LatLng } from "./origins";
 import type { Place, TimeWindow } from "./places";
 import { formatTime } from "./time";
 
@@ -22,7 +23,7 @@ export type ScheduledStop = {
   customStay: boolean;
   arrive: number; // minutes after midnight
   leave: number;
-  legBefore?: Leg; // drive from the previous stop
+  legBefore?: Leg; // drive from the previous stop (first stop: the drive in from the starting point)
   warnings: Warning[];
 };
 
@@ -68,18 +69,21 @@ export const STAY_MIN = 15;
 export const STAY_MAX = 8 * 60;
 export const clampStay = (min: number) => Math.min(STAY_MAX, Math.max(STAY_MIN, Math.round(min / STAY_STEP) * STAY_STEP));
 
-/** `stays`: minutes per place id, chosen by the user. Places not in it use their default stay. */
+/** `legs[i]` is the drive from stop i to stop i+1. `start` is when you leave the starting point and
+ *  `approach` the drive from there to the first stop; with no approach, `start` is the first arrival.
+ *  `stays`: minutes per place id, chosen by the user. Places not in it use their default stay. */
 export function buildSchedule(
   stops: Place[],
   legs: (Leg | undefined)[],
   start: number,
   day: TripDay,
   stays: Record<string, number> = {},
+  approach?: Leg,
 ): ScheduledStop[] {
   const out: ScheduledStop[] = [];
   let clock = start;
   stops.forEach((place, i) => {
-    const legBefore = i > 0 ? legs[i - 1] : undefined;
+    const legBefore = i > 0 ? legs[i - 1] : approach;
     if (legBefore) clock += legBefore.minutes;
     const arrive = clock;
     const customStay = place.id in stays;
@@ -91,13 +95,10 @@ export function buildSchedule(
   return out;
 }
 
-/** Fallback when routing is unavailable: straight-line distance, padded for winding roads, at ~25 km/h. */
-export function estimateLeg(a: Place, b: Place): Leg {
-  const R = 6371;
-  const toRad = (d: number) => (d * Math.PI) / 180;
-  const dLat = toRad(b.coords.lat - a.coords.lat);
-  const dLng = toRad(b.coords.lng - a.coords.lng);
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.coords.lat)) * Math.cos(toRad(b.coords.lat)) * Math.sin(dLng / 2) ** 2;
-  const km = 2 * R * Math.asin(Math.sqrt(h)) * 1.4;
-  return { km, minutes: Math.max(5, (km / 25) * 60), estimated: true };
+/** Fallback when routing is unavailable: straight-line distance padded for winding roads,
+ *  at ~25 km/h around town and ~45 km/h for longer drives that are mostly highway. */
+export function estimateLeg(a: LatLng, b: LatLng): Leg {
+  const km = distanceKm(a, b) * 1.4;
+  const speed = km > 20 ? 45 : 25;
+  return { km, minutes: Math.max(5, (km / speed) * 60), estimated: true };
 }

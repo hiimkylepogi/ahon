@@ -1,14 +1,14 @@
 // The hero's trip-starter bar. A plain GET form, so it works without JavaScript;
-// the planner page reads ?from=&day=&with= to set up the trip.
+// the planner page reads ?from=&day=&with= to set up the trip. from=here asks for the visitor's
+// location on the planner (only when they pick it, so nobody gets a surprise prompt).
 import { getDict, localePath, type Lang } from "@/lib/i18n";
+import { ORIGIN_IDS } from "@/lib/origins";
 import { TRIP_DAYS } from "@/lib/schedule";
-
-const ORIGINS = ["Manila", "Laguna", "Cavite", "Batangas"];
 
 export function TripStarter({ lang }: { lang: Lang }) {
   const t = getDict(lang);
   const fields = [
-    { name: "from", label: t.starter.from, options: ORIGINS.map((o) => [o.toLowerCase(), o]) },
+    { name: "from", label: t.starter.from, options: ORIGIN_IDS.map((o) => [o, t.origins[o]]), initial: "manila" },
     { name: "day", label: t.starter.day, options: TRIP_DAYS.map((d) => [d, t.days[d]]) },
     { name: "with", label: t.starter.with, options: Object.entries(t.starter.withOptions) },
   ];
@@ -24,6 +24,7 @@ export function TripStarter({ lang }: { lang: Lang }) {
           <span className="block text-xs text-white/70">{f.label}</span>
           <select
             name={f.name}
+            defaultValue={f.initial}
             className="mt-0.5 w-full cursor-pointer appearance-none bg-transparent pr-6 text-sm font-medium outline-none focus-visible:underline [&>option]:text-ink"
           >
             {f.options.map(([value, label]) => (

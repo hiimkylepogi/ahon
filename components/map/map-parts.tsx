@@ -20,6 +20,10 @@ export const pin = (n: number, active: boolean) =>
     popupAnchor: [0, -30],
   });
 
+/** The trip's starting point: an ink ring, so it reads as "you start here", not as a stop. */
+export const startIcon = () =>
+  L.divIcon({ className: "", html: `<span class="ahon-start"></span>`, iconSize: [20, 20], iconAnchor: [10, 10], tooltipAnchor: [0, -10] });
+
 /** Small dot for places that are not (yet) part of something, e.g. not in the trip. */
 export const dot = () =>
   L.divIcon({ className: "", html: `<span class="ahon-dot"></span>`, iconSize: [14, 14], iconAnchor: [7, 7], popupAnchor: [0, -8] });
