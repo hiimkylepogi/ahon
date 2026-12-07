@@ -7,8 +7,20 @@ import { Logo, SiteHeader } from "@/components/site-header";
 import { TripStarter } from "@/components/trip-starter";
 import { getDict, isLang, localePath, type Lang } from "@/lib/i18n";
 import { photos } from "@/lib/photos";
-import { PLACE_TYPES } from "@/lib/places";
+import { PLACE_TYPES, places } from "@/lib/places";
 import { sampleTrips } from "@/lib/sample-trips";
+
+// Sample trips without their own photo borrow one from their first stop that has one,
+// skipping photos an earlier card already uses so the rail doesn't repeat itself.
+const placeById = new Map(places.map((p) => [p.id, p]));
+const usedPhotos = new Set(sampleTrips.map((t) => t.photo).filter(Boolean));
+const tripsWithPhotos = sampleTrips.map((trip) => {
+  if (trip.photo) return trip;
+  const withPhoto = trip.stops.map((id) => placeById.get(id)).find((p) => p?.photo && !usedPhotos.has(p.photo));
+  if (!withPhoto) return trip;
+  usedPhotos.add(withPhoto.photo);
+  return { ...trip, photo: withPhoto.photo, photoCredit: withPhoto.photoCredit };
+});
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -27,7 +39,7 @@ function Hero({ lang }: { lang: Lang }) {
   const t = getDict(lang);
   return (
     <section className="relative isolate flex min-h-[640px] flex-col overflow-hidden rounded-3xl sm:min-h-[720px]">
-      <Photo src={photos.hero} alt={t.home.heroAlt} tone="mist" sizes="100vw" priority className="absolute! inset-0 -z-10" />
+      <Photo src={photos.hero?.src} alt={t.home.heroAlt} tone="mist" sizes="100vw" priority className="absolute! inset-0 -z-10" />
       {/* keeps white text readable over a bright sky */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/60 via-ink/25 to-transparent" />
       <div className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-ink/40 to-transparent" />
@@ -55,7 +67,7 @@ function Hero({ lang }: { lang: Lang }) {
           </ul>
         </Reveal>
         <Reveal as="figure" variant="zoom" delay={450} className="ml-auto hidden w-64 overflow-hidden rounded-2xl ring-1 ring-white/30 sm:block">
-          <Photo src={photos.heroInset} alt={t.home.insetAlt} tone="lake" sizes="256px" className="h-36" />
+          <Photo src={photos.heroInset?.src} alt={t.home.insetAlt} tone="lake" sizes="256px" className="h-36" />
         </Reveal>
       </div>
 
@@ -90,7 +102,7 @@ function SampleTrips({ lang }: { lang: Lang }) {
           </span>
         </Link>
       </div>
-      <SampleTripsRail trips={sampleTrips} />
+      <SampleTripsRail trips={tripsWithPhotos} />
     </section>
   );
 }
@@ -147,6 +159,8 @@ function HowItWorks({ lang }: { lang: Lang }) {
   );
 }
 
+const heroCredits = [photos.hero?.credit, photos.heroInset?.credit].filter((c) => c !== undefined);
+
 function Footer({ lang }: { lang: Lang }) {
   const t = getDict(lang);
   return (
@@ -160,6 +174,21 @@ function Footer({ lang }: { lang: Lang }) {
             OpenStreetMap contributors
           </a>
         </p>
+        {/* The hero photos have no room for an on-photo credit, so they're credited here. */}
+        {heroCredits.length > 0 && (
+          <p className="text-xs">
+            {t.home.photosCredit}{" "}
+            {heroCredits.map((c, i) => (
+              <span key={c.url}>
+                {i > 0 && ", "}
+                <a href={c.url} className="underline underline-offset-2 hover:text-ink">
+                  {c.author}
+                </a>{" "}
+                ({c.license})
+              </span>
+            ))}
+          </p>
+        )}
       </div>
     </footer>
   );

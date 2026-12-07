@@ -30,6 +30,8 @@ export function SampleTripsRail({ trips }: { trips: SampleTrip[] }) {
             <Link href={href(`/plan?trip=${trip.id}`)} className="group block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pine">
               <Photo
                 src={trip.photo}
+                credit={trip.photoCredit}
+                creditAsText
                 alt={t.trips[trip.id].title}
                 tone={trip.tone}
                 sizes="240px"

@@ -2,10 +2,14 @@
 // with local knowledge from lib/places.local.ts on top. Fields OSM doesn't have stay undefined
 // ("hindi pa alam") rather than guessed.
 import osm from "@/data/osm/tagaytay.json";
+import commons from "@/data/photos/commons.json";
 import { localInfo } from "./places.local";
 
 export type PlaceType = "cafe" | "viewpoint" | "food" | "attraction" | "church" | "pasalubong";
 export type PriceRange = "$" | "$$" | "$$$";
+
+/** Who took a photo and under which license; shown on the photo, as free licenses require. */
+export type PhotoCredit = { author: string; license: string; url: string };
 
 /** A time window in 24h "HH:MM" format, e.g. { from: "11:00", to: "13:00" }. "24:00" = midnight. */
 export type TimeWindow = { from: string; to: string };
@@ -26,7 +30,8 @@ export type Place = {
   cuisine?: string;
   chain?: string; // brand name for chains (Starbucks, Jollibee…)
   website?: string;
-  photo?: string; // path under /public/places, own or free-license photos only
+  photo?: string; // Commons thumbnail (npm run data:photos) or a path under /public/places; own or free-license only
+  photoCredit?: PhotoCredit; // required for Commons photos; leave out for Kyle's own
   notes?: string;
   osmId?: string; // e.g. "node/123", for the OSM credit link
 };
@@ -64,6 +69,9 @@ export function parseOsmHours(raw?: string): TimeWindow | undefined {
   return { from, to };
 }
 
+type CommonsPhoto = { src: string; page: string; author: string; license: string };
+const commonsPhotos: Record<string, CommonsPhoto | undefined> = commons.photos;
+
 type OsmRow = (typeof osm.places)[number] & Partial<Record<"hours" | "cuisine" | "brand" | "website" | "street", string>>;
 
 function fromOsm(row: OsmRow): Place | null {
@@ -71,6 +79,7 @@ function fromOsm(row: OsmRow): Place | null {
   if (hidden) return null;
   const type = overrides.type ?? (PLACE_CATEGORIES.includes(row.category) ? (row.category as PlaceType) : null);
   if (!type) return null; // hotels and ATMs, unless promoted in places.local.ts
+  const ph = commonsPhotos[row.id];
   return {
     id: row.id,
     name: row.name,
@@ -84,6 +93,7 @@ function fromOsm(row: OsmRow): Place | null {
     chain: row.brand,
     website: row.website,
     osmId: row.osmId,
+    ...(ph && { photo: ph.src, photoCredit: { author: ph.author, license: ph.license, url: ph.page } }),
     ...overrides,
   };
 }

@@ -51,8 +51,8 @@ const fil = {
   home: {
     heroTitle: "Ahon na sa Tagaytay, minus the traffic.",
     heroBody: "Piliin ang spots mo. Kami na bahala sa order, sa busy hours, at kung kailan ka dapat umalis.",
-    heroAlt: "Taal Lake mula sa Tagaytay ridge",
-    insetAlt: "Hamog sa ibabaw ng Taal",
+    heroAlt: "Pagsikat ng araw sa Taal Lake, mula sa Tagaytay ridge",
+    insetAlt: "Bulkang Taal sa dapithapon, tanaw mula sa bangka",
     samplesPill: "Sample trips",
     samplesTitle: "Ready-made na, i-tweak mo na lang",
     samplesBody: "Mga trip na naka-order na para iwas peak hours. Buksan, tanggalin ang ayaw mo, idagdag ang gusto mo.",
@@ -75,6 +75,7 @@ const fil = {
     ] as { time: string; name: string; note?: string; warn?: string }[],
     footerLine: "Gawa ng isang lokal na kabisado ang traffic paakyat.",
     footerCredit: "Place data ©",
+    photosCredit: "Cover photos:",
   },
   rail: {
     meta: (stops: number, hours: number, tag: string) => `${stops} stops · ${hours} oras · ${tag}`,
@@ -202,8 +203,8 @@ const en: Dict = {
   home: {
     heroTitle: "Go up to Tagaytay, minus the traffic.",
     heroBody: "Pick your spots. We'll handle the order, the busy hours, and when you should leave.",
-    heroAlt: "Taal Lake from the Tagaytay ridge",
-    insetAlt: "Fog over Taal",
+    heroAlt: "Sunrise over Taal Lake from the Tagaytay ridge",
+    insetAlt: "Taal Volcano at dusk, seen from a bangka",
     samplesPill: "Sample trips",
     samplesTitle: "Ready-made trips, just tweak them",
     samplesBody: "Trips already ordered to avoid peak hours. Open one, drop what you don't want, add what you do.",
@@ -226,6 +227,7 @@ const en: Dict = {
     ],
     footerLine: "Made by a local who knows the traffic going up by heart.",
     footerCredit: "Place data ©",
+    photosCredit: "Cover photos:",
   },
   rail: {
     meta: (stops, hours, tag) => `${stops} stops · ${hours} hrs · ${tag}`,

@@ -36,7 +36,7 @@ export function PlaceCard({
       }`}
     >
       <div className="relative">
-        <Photo src={place.photo} alt={place.name} tone={TONE[place.type]} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="h-44 rounded-2xl" />
+        <Photo src={place.photo} credit={place.photoCredit} alt={place.name} tone={TONE[place.type]} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="h-44 rounded-2xl" />
         <span
           className={`absolute top-3 left-3 grid h-7 w-7 place-items-center rounded-full text-xs font-semibold transition ${
             active ? "bg-ember text-white" : "bg-white text-ink"

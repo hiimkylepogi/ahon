@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "data:osm": "node scripts/fetch-osm.mjs"
+    "data:osm": "node scripts/fetch-osm.mjs",
+    "data:photos": "node scripts/fetch-photos.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

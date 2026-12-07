@@ -1,4 +1,5 @@
 import type { RidgeTone } from "@/components/ridge-art";
+import type { PhotoCredit } from "./places";
 
 // Ready-made trips for the home page; /plan?trip=<id> opens one in the planner.
 // Titles and tags per language: `trips` in lib/i18n.ts.
@@ -7,7 +8,8 @@ export type SampleTrip = {
   id: string;
   stops: string[]; // place ids, in order
   hours: number;
-  photo?: string;
+  photo?: string; // leave out to use the first stop that has a photo
+  photoCredit?: PhotoCredit;
   tone: RidgeTone;
 };
 

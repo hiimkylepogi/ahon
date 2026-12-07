@@ -25,9 +25,12 @@ export function Explorer({ places, atms, initialFilters }: { places: Place[]; at
   const [showAtms, setShowAtms] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
 
-  // Places with busy hours first: they're the ones Ahon can actually plan around.
+  // Places with busy hours first (they're the ones Ahon can actually plan around), then ones with a photo.
   const matches = useMemo(
-    () => applyFilters(places, filters).sort((a, b) => Number(hasBusyData(b)) - Number(hasBusyData(a))),
+    () =>
+      applyFilters(places, filters).sort(
+        (a, b) => Number(hasBusyData(b)) - Number(hasBusyData(a)) || Number(!!b.photo) - Number(!!a.photo),
+      ),
     [places, filters],
   );
   const shown = matches.slice(0, limit);
